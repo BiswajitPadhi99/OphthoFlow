@@ -1,0 +1,42 @@
+run_tag: mmac_ordinal_v1
+seed: 42
+
+train_csv: ${EYEAI_DATA}/datasets/cfp_multi_disease_datasets/MMAC_classification/train.csv
+val_csv:   ${EYEAI_DATA}/datasets/cfp_multi_disease_datasets/MMAC_classification/val.csv
+test_csv:  ${EYEAI_DATA}/datasets/cfp_multi_disease_datasets/MMAC_classification/id_test.csv
+class_weights_json: ${EYEAI_DATA}/datasets/cfp_multi_disease_datasets/MMAC_classification/class_weights.json
+
+weights_path: ${EYEAI_ROOT}/upstream/RETFound/weights/RETFound_mae_natureCFP/RETFound_mae_natureCFP.pth
+retfound_repo: ${EYEAI_ROOT}/upstream/RETFound
+img_size: 224
+
+pool: cls_patch
+hidden_dim: 512
+dropout: 0.1
+num_classes: 5
+
+label_column: label_idx
+path_column: image_path
+
+class_labels:
+  - grade_0_normal
+  - grade_1_tessellated_fundus
+  - grade_2_diffuse_chorioretinal_atrophy
+  - grade_3_patchy_chorioretinal_atrophy
+  - grade_4_macular_atrophy
+
+loss_type: weighted_ce
+class_weight_scheme: inverse_frequency
+
+batch_size: 512
+num_workers: 8
+max_epochs: 30
+lr: 1.0e-3
+weight_decay: 1.0e-4
+warmup_epochs: 1
+patience: 30
+min_delta: 0.001
+amp: true
+
+output_root: ${EYEAI_ROOT}/tools/training/cfp_multi_class_classification_mmac/outputs
+log_root:    ${EYEAI_ROOT}/tools/training/cfp_multi_class_classification_mmac/logs

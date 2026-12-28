@@ -1,0 +1,20 @@
+tool_name: rnflt_race_classification
+modality: RNFLT
+backbone_id: ResNet-50
+family: resnet
+tool_repo: ${EYEAI_ROOT}/tools/training/rnflt_race_classification
+checkpoint: heads/rnflt_race_classification.pt
+in_channels: 3
+img_size: 224
+input_kind: rgb_imagenet
+resize_mode: stretch
+head:
+  out_dim: 3
+output:
+  type: classification
+  labels: ["asian", "black", "white"]
+source_eval: tools/training/rnflt_race_classification/probe/eval.py
+details:
+  summary: "Classifies self-reported race from an RNFL thickness map using a full-finetune ResNet-50."
+  input: "An RNFL thickness (RNFLT) map rendered as a jet-colormap image."
+  output: "3-class classification over [asian, black, white]; per-class probabilities and predicted label."

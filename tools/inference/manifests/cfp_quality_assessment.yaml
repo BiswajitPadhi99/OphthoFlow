@@ -1,0 +1,20 @@
+tool_name: cfp_quality_assessment
+modality: CFP
+backbone_id: RETFound-CFP
+pool: cls_patch
+head:
+  type: mlp
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 1
+  dropout: 0.1
+  checkpoint: heads/cfp_quality_assessment.pt
+output:
+  type: classification
+  labels: ["bad_quality", "good_quality"]
+  threshold: 0.5
+source_eval: tools/training/cfp_quality_assessment/probe/eval.py
+details:
+  summary: "Assesses image gradability of a color fundus photograph using a frozen RETFound-CFP ViT-L/16 backbone with an MLP classification head."
+  input: "A single color fundus photograph (CFP)."
+  output: "Binary classification over [bad_quality, good_quality]; returns per-class probabilities and the predicted label."

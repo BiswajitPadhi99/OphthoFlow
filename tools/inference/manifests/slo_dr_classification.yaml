@@ -1,0 +1,19 @@
+tool_name: slo_dr_classification
+modality: SLO
+backbone_id: RETFound-CFP
+pool: cls_patch
+head:
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 1
+  dropout: 0.1
+  checkpoint: heads/slo_dr_classification.pt
+output:
+  type: classification
+  labels: ["no_dr", "dr"]
+  threshold: 0.5
+source_eval: tools/training/slo_dr_classification/probe/eval.py
+details:
+  summary: "Detects diabetic retinopathy from an SLO fundus image using a frozen RETFound-CFP ViT-L/16 backbone with an MLP classification head."
+  input: "A single SLO (scanning laser ophthalmoscopy) fundus image."
+  output: "Binary classification over [no_dr, dr]; returns per-class probabilities and the predicted label."

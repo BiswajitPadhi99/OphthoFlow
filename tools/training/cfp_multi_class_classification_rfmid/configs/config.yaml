@@ -1,0 +1,32 @@
+run_name: rfmid_posweight_v1
+imbalance: posweight
+seed: 42
+
+train_csv: ${EYEAI_DATA}/datasets/cfp_multi_disease_datasets/RFMiD_classification/train.csv
+val_csv:   ${EYEAI_DATA}/datasets/cfp_multi_disease_datasets/RFMiD_classification/val.csv
+test_csv:  ${EYEAI_DATA}/datasets/cfp_multi_disease_datasets/RFMiD_classification/id_test.csv
+
+weights_path:  ${EYEAI_ROOT}/upstream/RETFound/weights/RETFound_mae_natureCFP/RETFound_mae_natureCFP.pth
+retfound_repo: ${EYEAI_ROOT}/upstream/RETFound
+img_size: 224
+
+pool: cls_patch
+hidden_dim: 512
+dropout: 0.1
+
+path_column: image_path
+
+batch_size: 512
+num_workers: 8
+max_epochs: 30
+lr: 1.0e-3
+weight_decay: 1.0e-4
+warmup_epochs: 1
+patience: 30
+amp: true
+
+firstepoch_auprc_min_ratio: 1.5
+
+n_bootstrap: 1000
+
+output_root: ${EYEAI_ROOT}/tools/training/cfp_multi_class_classification_rfmid/results

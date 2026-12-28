@@ -1,0 +1,11 @@
+# Runtime state — sessions (artifacts, trace.jsonl) + backend logs; created at run, never source
+runtime/
+
+# Service registry — endpoint files the backends publish at boot (host:port:pid, ephemeral)
+registry/
+# same thing, per-shard: the sharded eval runs each get their own registry dir
+registry_s*/
+
+# Python bytecode caches
+__pycache__/
+*.py[cod]

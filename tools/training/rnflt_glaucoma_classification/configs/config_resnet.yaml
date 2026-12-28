@@ -1,0 +1,33 @@
+run_tag: rnflt_glaucoma_resnet_png_minaug_v1
+seed: 42
+
+train_csv: ${EYEAI_DATA}/datasets/task_datasets/RNFLT_Glaucoma_classification/train.csv
+val_csv:   ${EYEAI_DATA}/datasets/task_datasets/RNFLT_Glaucoma_classification/val.csv
+test_csv:  ${EYEAI_DATA}/datasets/task_datasets/RNFLT_Glaucoma_classification/test.csv
+
+arch: resnet50
+imagenet_weights: IMAGENET1K_V2
+in_channels: 3
+
+label_column: target
+path_column: image_path
+source_column: source_dataset
+expected_source_names: [Harvard_GF]
+
+img_size: 224
+hflip_prob: 0.5
+
+batch_size: 64
+num_workers: 8
+max_epochs: 20
+lr: 5.0e-5
+weight_decay: 0.0
+adam_betas: [0.0, 0.1]
+step_size: 30
+gamma: 0.1
+amp: false
+
+sensitivity_at_specificity_targets: [0.90, 0.95, 0.99]
+
+output_root: ${EYEAI_ROOT}/tools/training/rnflt_glaucoma_classification/outputs
+log_root:    ${EYEAI_ROOT}/tools/training/rnflt_glaucoma_classification/logs

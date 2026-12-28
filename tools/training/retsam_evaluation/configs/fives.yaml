@@ -1,0 +1,22 @@
+dataset_name: fives
+loader_module: dataloader.fives
+loader_class: FivesDataset
+samples_csv: ${EYEAI_DATA}/datasets/segmentation_datasets/fives/samples.csv
+task_type: vessel_binary
+prediction_class: null
+skip_inference: false
+skip_reason: null
+
+checkpoint: ${EYEAI_ROOT}/upstream/RetSAM/ckpt/retsam_v1_for_public.ckpt
+retsam_repo: ${EYEAI_ROOT}/upstream/RetSAM
+output_channels: [2, 3, 2, 4, 5]
+image_size: 640
+
+output_root: ${EYEAI_ROOT}/tools/training/retsam_evaluation/results
+
+bootstrap_n: 1000
+bootstrap_seed: 42
+
+paper_table: 7
+paper_linear_dsc: null
+paper_finetune_dsc: null

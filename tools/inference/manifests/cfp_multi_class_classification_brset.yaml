@@ -1,0 +1,44 @@
+tool_name: cfp_multi_class_classification_brset
+modality: CFP
+backbone_id: RETFound-CFP
+pool: cls_patch
+head:
+  type: mlp
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 12
+  dropout: 0.1
+  checkpoint: heads/cfp_multi_class_classification_brset.pt
+output:
+  type: multilabel
+  labels:
+    - diabetic_retinopathy
+    - macular_edema
+    - scar
+    - choroidal_nevus
+    - age_related_macular_degeneration
+    - retinal_vascular_occlusion
+    - hypertensive_retinopathy
+    - drusen
+    - retinal_hemorrhage
+    - myopic_fundus
+    - increased_cup_disc_ratio
+    - normal
+  threshold:
+    diabetic_retinopathy: 0.881207
+    macular_edema: 0.906488
+    scar: 0.9229
+    choroidal_nevus: 0.938237
+    age_related_macular_degeneration: 0.901401
+    retinal_vascular_occlusion: 0.973944
+    hypertensive_retinopathy: 0.657098
+    drusen: 0.584745
+    retinal_hemorrhage: 0.842475
+    myopic_fundus: 0.964921
+    increased_cup_disc_ratio: 0.486354
+    normal: 0.439417
+source_eval: tools/training/cfp_multi_class_classification_brset/probe/eval.py
+details:
+  summary: "Performs multi-label retinal disease classification from a color fundus photograph using a frozen RETFound-CFP ViT-L/16 backbone with an MLP multilabel head, trained on the BRSET dataset."
+  input: "A single color fundus photograph (CFP)."
+  output: "Multilabel over [diabetic_retinopathy, macular_edema, scar, choroidal_nevus, age_related_macular_degeneration, retinal_vascular_occlusion, hypertensive_retinopathy, drusen, retinal_hemorrhage, myopic_fundus, increased_cup_disc_ratio, normal]; returns a per-label probability and the set of labels predicted positive."

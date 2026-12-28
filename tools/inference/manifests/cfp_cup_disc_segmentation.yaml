@@ -1,0 +1,22 @@
+tool_name: cfp_cup_disc_segmentation
+modality: CFP
+backbone_id: Swin-UNETR
+family: seg
+env: ${EYEAI_ENVS}/ophthoflow/bin/python
+model_type: retsam_zeroshot
+tool_repo: ${EYEAI_ROOT}/tools/training/retsam_evaluation
+retsam_repo: ${EYEAI_ROOT}/upstream/RetSAM
+checkpoint: ${EYEAI_ROOT}/upstream/RetSAM/ckpt/retsam_v1_for_public.ckpt
+output_channels: [2, 3, 2, 4, 5]
+seg_task: od_oc
+output:
+  type: cup_disc_segmentation
+  classes: {0: background, 1: disc, 2: cup}
+reliability:
+  model: RetSAM-zeroshot
+  note: "zero-shot; disc strong, cup weak -> vCDR inherits cup error"
+source_eval: tools/training/retsam_evaluation/inference/run_inference.py
+details:
+  summary: "Segments the optic disc and cup from a color fundus photograph using a zero-shot RetSAM model."
+  input: "A single color fundus photograph (CFP)."
+  output: "A disc/cup label-map mask (classes: background, disc, cup) saved as .npy plus a color overlay PNG, and derived scalars: vertical cup-to-disc ratio, area cup-to-disc ratio, and cup-offset direction."

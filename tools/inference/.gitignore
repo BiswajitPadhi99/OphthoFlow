@@ -1,0 +1,15 @@
+# Evaluation artifacts — 5.2 GB of generated images, segmentation masks and
+# per-tool outputs. Regenerable from the tools; never source.
+eval/
+
+# Runtime logs (per-node footprint/stress captures)
+logs/
+
+# Python bytecode caches
+__pycache__/
+*.py[cod]
+
+# NOTE: heads/ IS tracked on purpose. Every entry there is a SYMLINK into
+# tools/training/<tool>/outputs/..., so git stores the link target, not weights.
+# That makes "which checkpoint is deployed for which tool" reviewable in the
+# diff — which is exactly what the modality_detection v1->v2 swap needs.

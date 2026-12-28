@@ -1,0 +1,23 @@
+run_tag: xoct_zeroshot_aireadi_maestro2_macula6x6_v1
+seed: 0
+
+dataset_csv: ${EYEAI_DATA}/datasets/AI-READI/AI-READI_data.csv
+
+xoct_repo: ${EYEAI_ROOT}/upstream/XOCT
+xoct_checkpoint: ${EYEAI_ROOT}/upstream/XOCT/ckpts/checkpoints_6M/xoct_gn_6M/latest_net_G.pth
+
+target_shape_dhw: [256, 400, 400]
+resize_mode: trilinear
+oct_norm_mode: x255_to_neg1pos1
+axis_resolution_json: outputs/axis_resolution.json
+
+num_patches: [5, 5]
+patch_size: [96, 96]
+
+predictions_dir: ${EYEAI_DATA}/scratch/AI-READI/oct2octa_predictions
+prediction_dtype: float16
+smoke_n: 50
+smoke_seed: 0
+visual_grid_seed: 43
+
+output_dir: outputs

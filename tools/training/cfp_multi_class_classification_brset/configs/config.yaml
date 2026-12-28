@@ -1,0 +1,45 @@
+run_name: brset_multilabel_posweight_v1
+imbalance: posweight
+seed: 42
+
+train_csv: ${EYEAI_DATA}/datasets/cfp_multi_disease_datasets/BRSET_classification/train.csv
+val_csv:   ${EYEAI_DATA}/datasets/cfp_multi_disease_datasets/BRSET_classification/val.csv
+test_csv:  ${EYEAI_DATA}/datasets/cfp_multi_disease_datasets/BRSET_classification/id_test.csv
+class_weights_json: ${EYEAI_DATA}/datasets/cfp_multi_disease_datasets/BRSET_classification/class_weights.json
+
+path_column: image_path
+labels:
+  - diabetic_retinopathy
+  - macular_edema
+  - scar
+  - choroidal_nevus
+  - age_related_macular_degeneration
+  - retinal_vascular_occlusion
+  - hypertensive_retinopathy
+  - drusen
+  - retinal_hemorrhage
+  - myopic_fundus
+  - increased_cup_disc_ratio
+  - normal
+
+weights_path:  ${EYEAI_ROOT}/upstream/RETFound/weights/RETFound_mae_natureCFP/RETFound_mae_natureCFP.pth
+retfound_repo: ${EYEAI_ROOT}/upstream/RETFound
+img_size: 224
+
+pool: cls_patch
+hidden_dim: 512
+dropout: 0.1
+
+batch_size: 512
+num_workers: 8
+max_epochs: 30
+lr: 1.0e-3
+weight_decay: 1.0e-4
+warmup_epochs: 1
+amp: true
+firstepoch_auprc_min_ratio: 1.5
+
+sens_at_spec_targets: [0.95, 0.90]
+n_bootstrap: 1000
+
+output_root: ${EYEAI_ROOT}/tools/training/cfp_multi_class_classification_brset/results

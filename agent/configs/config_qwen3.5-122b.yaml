@@ -1,0 +1,67 @@
+default_model: gpt-4o
+azure_endpoint: https://<azure-resource>.openai.azure.com/
+api_key_env: AZURE_OPENAI_API_KEY
+secrets_file: ${EYEAI_ROOT}/.secrets/azure.env
+runtime_dir: ${EYEAI_ROOT}/agent/runtime
+registry_dir: ${EYEAI_ROOT}/agent/registry/qwen3.5-122b
+llm_timeout_s: 120
+llm_max_retries: 3
+max_tool_steps: 10
+planner_reasoning: true
+refine_checkpoint: true
+sequential_tools: false
+models:
+  gpt-4o:
+    deployment: gpt-4o
+    api_version: 2025-01-01-preview
+  gpt-5.3:
+    deployment: gpt-5.3-chat
+    api_version: 2024-12-01-preview
+  gpt-4o-mini:
+    deployment: gpt-4o-mini
+    api_version: 2024-12-01-preview
+
+  qwen3.5-122b:
+    deployment: qwen3.5-122b
+    base_url: http://<vllm-host>:8000/v1
+    serve:
+      node: <node>
+      path: ${EYEAI_DATA}/hf_models/Qwen3.5-122B-A10B-FP8
+      tp: 4
+      util: 0.60
+      tool_call_parser: qwen3_xml
+  glm-4.6v:
+    deployment: glm-4.6v
+    base_url: http://<vllm-host>:8000/v1
+    serve:
+      node: <node>
+      path: ${EYEAI_DATA}/hf_models/GLM-4.6V
+      tp: 4
+      util: 0.88
+      tool_call_parser: glm47
+  medgemma-27b:
+    deployment: medgemma-27b
+    base_url: http://<vllm-host>:8000/v1
+    serve:
+      node: <node>
+      path: ${EYEAI_DATA}/hf_models/medgemma-27b-it
+      tp: 4
+      util: 0.60
+  llama-4-scout:
+    deployment: llama-4-scout
+    base_url: http://<vllm-host>:8000/v1
+    serve:
+      node: <node>
+      path: ${EYEAI_DATA}/hf_models/Llama-4-Scout-17B-16E-Instruct
+      tp: 4
+      util: 0.88
+      tool_call_parser: llama4_pythonic
+  internvl3.5-38b:
+    deployment: internvl3.5-38b
+    base_url: http://<vllm-host>:8000/v1
+    serve:
+      node: <node>
+      path: ${EYEAI_DATA}/hf_models/InternVL3_5-38B
+      tp: 4
+      util: 0.60
+      trust_remote_code: true

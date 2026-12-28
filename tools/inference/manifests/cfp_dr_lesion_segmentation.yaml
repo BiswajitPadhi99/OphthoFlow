@@ -1,0 +1,22 @@
+tool_name: cfp_dr_lesion_segmentation
+modality: CFP
+backbone_id: Swin-UNETR
+family: seg
+env: ${EYEAI_ENVS}/ophthoflow/bin/python
+model_type: retsam_zeroshot
+tool_repo: ${EYEAI_ROOT}/tools/training/retsam_evaluation
+retsam_repo: ${EYEAI_ROOT}/upstream/RetSAM
+checkpoint: ${EYEAI_ROOT}/upstream/RetSAM/ckpt/retsam_v1_for_public.ckpt
+output_channels: [2, 3, 2, 4, 5]
+seg_task: lesion
+output:
+  type: lesion_segmentation
+  classes: {0: background, 1: hemorrhage, 2: exudate, 3: cotton_wool_spot, 4: drusen}
+reliability:
+  model: RetSAM-zeroshot
+  note: "ONLY exudate benchmarked; HE/CWS/drusen unvalidated; MA absent"
+source_eval: tools/training/retsam_evaluation/inference/run_inference.py
+details:
+  summary: "Segments diabetic retinopathy lesions from a color fundus photograph using a zero-shot RetSAM model."
+  input: "A single color fundus photograph (CFP)."
+  output: "A 5-class lesion label-map (classes: background, hemorrhage, exudate, cotton_wool_spot, drusen) saved as .npy plus a color-coded overlay PNG, and per-lesion-type scalars: presence flag, area as percent of FOV, lesion count band, and image-relative regions involved."

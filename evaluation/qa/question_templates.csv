@@ -1,0 +1,185 @@
+content_type,style,template_id,question
+modality_id,Bin,modality_id_bin_01,(Yes/No) Is this image acquired using {modality}?
+modality_id,Bin,modality_id_bin_02,(Yes/No) Is this a {modality} image?
+modality_id,Bin,modality_id_bin_03,(Yes/No) Was this image captured with {modality}?
+modality_id,Bin,modality_id_bin_04,(Yes/No) Does this image represent a {modality} acquisition?
+modality_id,Bin,modality_id_bin_05,(Yes/No) Is the imaging technique shown here {modality}?
+modality_id,Bin,modality_id_bin_06,"(Yes/No) If routing this image to a {modality}-specific tool, would that be the correct modality?"
+modality_id,Bin,modality_id_bin_07,(Yes/No) A pipeline expects {modality} input — is this image compatible?
+modality_id,MCQ,modality_id_mcq_01,Which imaging modality produced this image?
+modality_id,MCQ,modality_id_mcq_02,What type of ophthalmic image is this?
+modality_id,MCQ,modality_id_mcq_03,This image was captured using which technique?
+modality_id,MCQ,modality_id_mcq_04,Identify the acquisition modality.
+modality_id,MCQ,modality_id_mcq_05,Which modality does this image belong to?
+modality_id,MCQ,modality_id_mcq_06,"To select the right analysis tool, which modality is this?"
+modality_id,MCQ,modality_id_mcq_07,Which modality label should this image be filed under?
+modality_id,Short,modality_id_short_01,What imaging modality is this?
+modality_id,Short,modality_id_short_02,Name the acquisition technique.
+modality_id,Short,modality_id_short_03,What type of ophthalmic image is shown?
+modality_id,Short,modality_id_short_04,Identify this image's modality.
+quality,Bin,quality_bin_01,(Yes/No) Is this image of sufficient quality to be assessed?
+quality,Bin,quality_bin_02,(Yes/No) Can this image be reliably graded?
+quality,Bin,quality_bin_03,(Yes/No) Is the image quality adequate for evaluation?
+quality,Bin,quality_bin_04,(Yes/No) Would you consider this image gradable?
+quality,Bin,quality_bin_05,(Yes/No) Is this image usable for diagnostic assessment?
+quality,Bin,quality_bin_06,(Yes/No) Is the image clear enough to interpret?
+quality,Bin,quality_bin_07,"(Yes/No) In a screening workflow, would this image pass quality control?"
+quality,Bin,quality_bin_08,(Yes/No) Would you accept this image for grading without requesting a re-capture?
+quality,Bin,quality_bin_09,(Yes/No) Can this image be evaluated without being flagged for quality?
+quality,Bin,quality_bin_10,(Yes/No) Does this image meet the minimum quality standard for automated analysis?
+quality,Short,quality_short_01,Assess this image's suitability for grading.
+quality,Short,quality_short_02,State the gradability of this image.
+quality,Short,quality_short_03,Comment on whether this image can be reliably assessed.
+quality,Short,quality_short_04,What is your assessment of this image's usability?
+diagnosis_binary,Bin,diagnosis_binary_bin_01,(Yes/No) Is there evidence of {disease} in this image?
+diagnosis_binary,Bin,diagnosis_binary_bin_02,(Yes/No) Does this image show signs of {disease}?
+diagnosis_binary,Bin,diagnosis_binary_bin_03,(Yes/No) Are findings consistent with {disease} present?
+diagnosis_binary,Bin,diagnosis_binary_bin_04,(Yes/No) Would you identify {disease} in this image?
+diagnosis_binary,Bin,diagnosis_binary_bin_05,(Yes/No) Is {disease} detectable in this image?
+diagnosis_binary,Bin,diagnosis_binary_bin_06,(Yes/No) Does this image contain features of {disease}?
+diagnosis_binary,Bin,diagnosis_binary_bin_07,(Yes/No) Are there signs suggestive of {disease}?
+diagnosis_binary,Bin,diagnosis_binary_bin_08,"(Yes/No) In a {disease} screening setting, would this image be flagged as positive?"
+diagnosis_binary,Bin,diagnosis_binary_bin_09,(Yes/No) Would this image warrant a {disease} referral?
+diagnosis_binary,Bin,diagnosis_binary_bin_10,"(Yes/No) On review for {disease}, is this image positive?"
+diagnosis_binary,Bin,diagnosis_binary_bin_11,(Yes/No) Would a {disease} screening tool return positive for this image?
+diagnosis_binary,Bin,diagnosis_binary_bin_12,(Yes/No) Assess this image for {disease} and state whether it is present.
+diagnosis_binary,Bin,diagnosis_binary_bin_13,(Yes/No) Determine whether {disease} is present in this image.
+diagnosis_binary,Short,diagnosis_binary_short_01,What is your assessment of this image for {disease}?
+diagnosis_binary,Short,diagnosis_binary_short_02,Report your finding for {disease} in this image.
+diagnosis_binary,Short,diagnosis_binary_short_03,"On review for {disease}, what would you record for this image?"
+diagnosis_binary,Short,diagnosis_binary_short_04,How would you document this image with respect to {disease}?
+diagnosis_binary,Short,diagnosis_binary_short_05,Summarise your conclusion about {disease} for this image.
+diagnosis_binary,Bin,diagnosis_binary_bin_14,(Yes/No) Is {disease_abbrev} present in this image?
+diagnosis_binary,Bin,diagnosis_binary_bin_15,(Yes/No) Does this image show {disease_abbrev}?
+diagnosis_binary,Bin,diagnosis_binary_bin_16,"(Yes/No) On screening for {disease_abbrev}, is this image positive?"
+diagnosis_binary,Short,diagnosis_binary_short_06,What would you conclude about {disease_abbrev} from this image?
+diagnosis_binary,Short,diagnosis_binary_short_07,Give your {disease_abbrev} findings for this image.
+diagnosis_multiclass,Bin,diagnosis_multiclass_bin_01,(Yes/No) Is {disease} present in this image?
+diagnosis_multiclass,Bin,diagnosis_multiclass_bin_02,(Yes/No) Does this image show {disease}?
+diagnosis_multiclass,Bin,diagnosis_multiclass_bin_03,(Yes/No) Are features of {disease} visible here?
+diagnosis_multiclass,Bin,diagnosis_multiclass_bin_04,(Yes/No) Would you identify {disease} in this image?
+diagnosis_multiclass,Bin,diagnosis_multiclass_bin_05,"(Yes/No) On full review of this image, would you document {disease}?"
+diagnosis_multiclass,MCQ,diagnosis_multiclass_mcq_01,Which single condition best matches this image?
+diagnosis_multiclass,MCQ,diagnosis_multiclass_mcq_02,What is the primary diagnosis shown?
+diagnosis_multiclass,MCQ,diagnosis_multiclass_mcq_03,Which retinal condition do these findings indicate?
+diagnosis_multiclass,MCQ,diagnosis_multiclass_mcq_04,What is the leading diagnosis for this image?
+diagnosis_multiclass,MCQ,diagnosis_multiclass_mcq_05,Select the condition depicted.
+diagnosis_multiclass,MCQ,diagnosis_multiclass_mcq_06,"From the options, identify the diagnosis."
+diagnosis_multiclass,Multi,diagnosis_multiclass_multi_01,Select all abnormalities present in this image.
+diagnosis_multiclass,Multi,diagnosis_multiclass_multi_02,Which of the following findings are visible? Select all that apply.
+diagnosis_multiclass,Multi,diagnosis_multiclass_multi_03,Mark every condition present in this image.
+diagnosis_multiclass,Multi,diagnosis_multiclass_multi_04,Identify all abnormalities shown.
+diagnosis_multiclass,Multi,diagnosis_multiclass_multi_05,Which of the following would you document for this image? Select all that apply.
+diagnosis_multiclass,Multi,diagnosis_multiclass_multi_06,"On full review, which listed findings are present?"
+diagnosis_multiclass,Multi,diagnosis_multiclass_multi_07,Check every finding present in this image.
+diagnosis_multiclass,Short,diagnosis_multiclass_short_01,What is the primary diagnosis for this image?
+diagnosis_multiclass,Short,diagnosis_multiclass_short_02,Identify the main abnormality shown.
+diagnosis_multiclass,Short,diagnosis_multiclass_short_03,What condition does this image depict?
+diagnosis_multiclass,Short,diagnosis_multiclass_short_04,Name the principal finding in this image.
+severity,Bin,severity_bin_01,(Yes/No) Does this image show {disease} at a referable level or worse?
+severity,Bin,severity_bin_02,(Yes/No) Is the {disease} severity beyond the referable threshold?
+severity,Bin,severity_bin_03,(Yes/No) Is the {disease} in this image referable?
+severity,Bin,severity_bin_04,(Yes/No) Would this image warrant referral based on {disease} severity?
+severity,Bin,severity_bin_05,"(Yes/No) In a screening program, would this {disease} grade trigger referral?"
+severity,Ord,severity_ord_01,Grade the {disease} severity on the {scale}.
+severity,Ord,severity_ord_02,Assign the {disease} severity grade using the {scale}.
+severity,Ord,severity_ord_03,Stage the {disease} shown using the {scale}.
+severity,Ord,severity_ord_04,What {scale} grade applies to this image?
+severity,Ord,severity_ord_05,Which severity level best describes this image on the {scale}?
+severity,Ord,severity_ord_06,Where on the {scale} does this image fall?
+severity,Ord,severity_ord_07,"Reporting under the {scale}, what grade would you assign?"
+severity,Ord,severity_ord_08,"For documentation, which {scale} level fits this image?"
+severity,Short,severity_short_01,How severe is the {disease} in this image?
+severity,Short,severity_short_02,What is the {disease} grade?
+severity,Short,severity_short_03,Describe the severity of {disease} shown.
+severity,Short,severity_short_04,What {disease} grade would you record for this image?
+severity,Short,severity_short_05,Summarise the {disease} severity shown in this image.
+severity,Bin,severity_bin_06,(Yes/No) Is the {disease_abbrev} in this image referable?
+severity,Ord,severity_ord_09,Grade the {disease_abbrev} severity on the {scale}.
+severity,Ord,severity_ord_10,"Using the {scale}, what grade applies to the {disease_abbrev} in this image?"
+severity,Short,severity_short_06,What is the {disease_abbrev} grade for this image?
+anat_quant_cupdisc,Bin,anat_quant_cupdisc_bin_01,(Yes/No) Is the {structure} in this image greater than {threshold}?
+anat_quant_cupdisc,Bin,anat_quant_cupdisc_bin_02,(Yes/No) Does the {structure} exceed {threshold} in this image?
+anat_quant_cupdisc,Bin,anat_quant_cupdisc_bin_03,"(Yes/No) On disc assessment, is the {structure} above {threshold}?"
+anat_quant_cupdisc,Bin,anat_quant_cupdisc_bin_04,(Yes/No) Would the optic disc in this image be described as showing cupping beyond {threshold} on the {structure}?
+anat_quant_cupdisc,Bin,anat_quant_cupdisc_bin_05,"(Yes/No) Measuring the {structure} for this disc, does it come out above {threshold}?"
+anat_quant_cupdisc,Ord,anat_quant_cupdisc_ord_01,Into which band does the {structure} fall?
+anat_quant_cupdisc,Ord,anat_quant_cupdisc_ord_02,Which range best describes the {structure} in this image?
+anat_quant_cupdisc,Ord,anat_quant_cupdisc_ord_03,Select the band matching the {structure}.
+anat_quant_cupdisc,Ord,anat_quant_cupdisc_ord_04,"Reporting the {structure} for this optic disc, which band applies?"
+anat_quant_cupdisc,Ord,anat_quant_cupdisc_ord_05,"On disc assessment, which {structure} band would you record?"
+anat_quant_cupdisc,Short,anat_quant_cupdisc_short_01,What is the approximate {structure} in this image?
+anat_quant_cupdisc,Short,anat_quant_cupdisc_short_02,Estimate the {structure} for the optic disc in this image.
+anat_quant_cupdisc,Short,anat_quant_cupdisc_short_03,Measure the {structure} shown in this image.
+anat_quant_cupdisc,Short,anat_quant_cupdisc_short_04,Describe the optic disc cupping shown in this image.
+anat_quant_cupdisc,Bin,anat_quant_cupdisc_bin_06,(Yes/No) Is the {structure_abbrev} in this image greater than {threshold}?
+anat_quant_cupdisc,Ord,anat_quant_cupdisc_ord_06,Into which band does the {structure_abbrev} fall?
+anat_quant_cupdisc,Short,anat_quant_cupdisc_short_05,What is the approximate {structure_abbrev} in this image?
+anat_quant_lesion,Bin,anat_quant_lesion_bin_01,(Yes/No) Are {lesion} present in this image?
+anat_quant_lesion,Bin,anat_quant_lesion_bin_02,(Yes/No) Does this image contain {lesion}?
+anat_quant_lesion,Bin,anat_quant_lesion_bin_03,"(Yes/No) On lesion review, would you mark {lesion} as present?"
+anat_quant_lesion,Bin,anat_quant_lesion_bin_04,(Yes/No) Would you annotate any {lesion} in this image?
+anat_quant_lesion,Bin,anat_quant_lesion_bin_05,(Yes/No) Is there any {lesion} burden visible in this image?
+anat_quant_lesion,Multi,anat_quant_lesion_multi_01,Select all image regions in which {lesion} are present.
+anat_quant_lesion,Multi,anat_quant_lesion_multi_02,Which of the following regions contain {lesion}? Select all that apply.
+anat_quant_lesion,Multi,anat_quant_lesion_multi_03,Mark every region of this image where {lesion} are visible.
+anat_quant_lesion,Short,anat_quant_lesion_short_01,Describe the {lesion} visible in this image.
+anat_quant_lesion,Short,anat_quant_lesion_short_03,Where in this image are {lesion} found?
+anat_quant_lesion,Short,anat_quant_lesion_short_04,What would you record about {lesion} for this image?
+anat_quant_lesion,Short,anat_quant_lesion_short_05,Summarise the {lesion} findings in this image.
+anat_quant_lesion,Short,anat_quant_lesion_short_06,Report on any {lesion} you can identify in this image.
+anat_quant_lesion,Multi,anat_quant_lesion_multi_04,In which of the listed regions can {lesion} be seen? Select all that apply.
+anat_quant_lesion,Multi,anat_quant_lesion_multi_05,Identify every listed region of this image containing {lesion}.
+demographic,Bin,demographic_bin_01,"(Yes/No) Based on this image, is the patient's recorded {attribute} {candidate}?"
+demographic,Bin,demographic_bin_02,"(Yes/No) From this image, would you record this patient's {attribute} as {candidate}?"
+demographic,Bin,demographic_bin_03,(Yes/No) Does this image come from a patient whose recorded {attribute} is {candidate}?
+demographic,Bin,demographic_bin_04,"(Yes/No) For a {attribute}-stratified analysis, would this image be assigned to the {candidate} group?"
+demographic,MCQ,demographic_mcq_01,What is the patient's recorded {attribute} based on this image?
+demographic,MCQ,demographic_mcq_02,Which {attribute} category does this patient fall into?
+demographic,MCQ,demographic_mcq_03,"From this image, which {attribute} is recorded?"
+demographic,MCQ,demographic_mcq_04,"Based on this image, which {attribute} would you record for this patient?"
+demographic,Ord,demographic_ord_01,Which age band does this patient fall into?
+demographic,Ord,demographic_ord_02,Select the age range for this patient.
+demographic,Ord,demographic_ord_03,"From this image, which age bracket applies?"
+demographic,Ord,demographic_ord_04,"For reporting, which age band should this patient be assigned to?"
+demographic,Short,demographic_short_01,Estimate the patient's {attribute} from this image.
+demographic,Short,demographic_short_02,What is the patient's approximate {attribute}?
+demographic,Short,demographic_short_03,"From this image alone, what {attribute} would you record for this patient?"
+demographic,Short,demographic_short_04,"Based on this image, what {attribute} would you attribute to this patient?"
+demographic,Short,demographic_short_05,Give your best estimate of this patient's {attribute} from this image.
+systemic,Bin,systemic_bin_01,"(Yes/No) Based on this image, is this patient at elevated risk of developing {disease} during follow-up?"
+systemic,Bin,systemic_bin_02,(Yes/No) Does this image indicate elevated future risk of {disease}?
+systemic,Bin,systemic_bin_03,(Yes/No) Would you flag this patient as being at elevated future risk of {disease}?
+systemic,Bin,systemic_bin_04,"(Yes/No) From this image, does this patient carry elevated risk of {disease} developing during follow-up?"
+systemic,MCQ,systemic_mcq_01,Which future condition does this image most suggest elevated risk for?
+systemic,MCQ,systemic_mcq_02,"Based on this image, which single condition is this patient at elevated future risk of?"
+systemic,MCQ,systemic_mcq_03,Which of the following future conditions does this image point to?
+systemic,Multi,systemic_multi_01,For which of the following is this patient at elevated future risk? Select all that apply.
+systemic,Multi,systemic_multi_02,Which future conditions does this image suggest elevated risk for? Select all that apply.
+systemic,Multi,systemic_multi_03,Mark every listed condition for which this patient carries elevated future risk.
+systemic,Short,systemic_short_01,What is this patient's risk of future {disease} based on this image?
+systemic,Short,systemic_short_02,Comment on this patient's future risk of {disease} from this image.
+systemic,Short,systemic_short_03,"From this image, how would you characterise this patient's future risk of {disease}?"
+systemic,Short,systemic_short_04,What would you record about this patient's likelihood of developing {disease}?
+systemic,Short,systemic_short_05,Give your assessment of this patient's future {disease} risk from this image.
+systemic,MCQ,systemic_mcq_04,Which single future condition is this patient most likely to develop?
+systemic,MCQ,systemic_mcq_05,"From the options, which condition does this image point to for this patient's future?"
+systemic,Multi,systemic_multi_04,Select every listed condition this patient may go on to develop.
+systemic,Multi,systemic_multi_05,"From the options, mark all future conditions this image points to."
+systemic,Bin,systemic_bin_05,(Yes/No) Does this image indicate raised future risk of {disease_abbrev}?
+systemic,Short,systemic_short_06,What is this patient's future risk of {disease_abbrev} based on this image?
+progression,Bin,progression_bin_01,(Yes/No) Will this eye progress to late AMD within {horizon}?
+progression,Bin,progression_bin_02,"(Yes/No) Within {horizon}, is this eye expected to progress to late AMD?"
+progression,Bin,progression_bin_03,(Yes/No) Would you expect progression to late AMD in this eye over the next {horizon}?
+progression,Bin,progression_bin_04,"(Yes/No) On a {horizon} outlook, is this eye likely to reach late AMD?"
+progression,Bin,progression_bin_05,"(Yes/No) For monitoring planning over {horizon}, should this eye be treated as one that will progress to late AMD?"
+progression,MCQ,progression_mcq_01,"Over the next {horizon}, what is this eye's risk of progressing to late AMD?"
+progression,MCQ,progression_mcq_02,Which risk category best describes this eye's {horizon} likelihood of reaching late AMD?
+progression,MCQ,progression_mcq_03,What is the estimated {horizon} probability that this eye develops late AMD?
+progression,MCQ,progression_mcq_04,Assign this eye to a {horizon} late-AMD progression-risk category.
+progression,MCQ,progression_mcq_05,"For counselling over {horizon}, which progression-risk band applies to this eye?"
+progression,Short,progression_short_01,State whether this eye is expected to progress to late AMD within {horizon}.
+progression,Short,progression_short_02,"In a few words, what is this eye's expected late-AMD outcome over {horizon}?"
+progression,Short,progression_short_03,"Over {horizon}, what would you expect for this eye with respect to late AMD?"
+progression,Short,progression_short_04,Give your assessment of this eye's outlook for late AMD over {horizon}.
+progression,Short,progression_short_05,What would you record about this eye's expected late-AMD outcome within {horizon}?

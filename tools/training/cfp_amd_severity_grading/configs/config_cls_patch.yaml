@@ -1,0 +1,54 @@
+run_tag: areds_severity_v1
+seed: 42
+
+train_csv: ${EYEAI_DATA}/datasets/AREDS/amd_severity_12class/train.csv
+val_csv:   ${EYEAI_DATA}/datasets/AREDS/amd_severity_12class/val.csv
+test_csv:  ${EYEAI_DATA}/datasets/AREDS/amd_severity_12class/test.csv
+
+weights_path: ${EYEAI_ROOT}/upstream/RETFound/weights/RETFound_mae_natureCFP/RETFound_mae_natureCFP.pth
+retfound_repo: ${EYEAI_ROOT}/upstream/RETFound
+img_size: 224
+
+pool: cls_patch
+hidden_dim: 512
+dropout: 0.1
+num_classes: 12
+
+label_column: label
+path_column: image_path
+field_column: field
+
+field_filter: F2
+
+class_labels:
+  - stage_1_lowest_non_advanced
+  - stage_2
+  - stage_3
+  - stage_4
+  - stage_5
+  - stage_6
+  - stage_7
+  - stage_8
+  - stage_9_highest_non_advanced
+  - stage_10_central_GA
+  - stage_11_neovascular
+  - stage_12_neovascular_and_CGA
+
+loss_type: weighted_ce
+class_weight_scheme: effective_number_beta_0.999
+class_weight_beta: 0.999
+
+batch_size: 512
+num_workers: 8
+max_epochs: 30
+lr: 1.0e-3
+weight_decay: 1.0e-4
+warmup_epochs: 1
+patience: 30
+min_delta: 0.001
+amp: true
+
+sensitivity_at_specificity_targets: [0.90, 0.95, 0.99]
+
+output_root: ${EYEAI_ROOT}/tools/training/cfp_amd_severity_grading/outputs
+log_root:    ${EYEAI_ROOT}/tools/training/cfp_amd_severity_grading/logs

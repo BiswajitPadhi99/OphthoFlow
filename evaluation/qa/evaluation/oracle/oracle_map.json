@@ -1,0 +1,3983 @@
+{
+ "ACRIMA::diagnosis_binary::Bin": {
+  "cell": "ACRIMA::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "ACRIMA",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "cfp_glaucoma_classification",
+  "tool_labels": [
+   "non_glaucomatous",
+   "glaucomatous_or_suspect"
+  ],
+  "tool_output_type": "classification"
+ },
+ "ACRIMA::diagnosis_binary::Short": {
+  "cell": "ACRIMA::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "ACRIMA",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "cfp_glaucoma_classification",
+  "tool_labels": [
+   "non_glaucomatous",
+   "glaucomatous_or_suspect"
+  ],
+  "tool_output_type": "classification"
+ },
+ "AI_READI_age::demographic::MCQ": {
+  "cell": "AI_READI_age::demographic::MCQ",
+  "content_type": "demographic",
+  "dataset": "AI_READI_age",
+  "strategy": "regression",
+  "style": "MCQ",
+  "tool": "oct_age_regression",
+  "tool_output_type": "regression",
+  "unit": "years"
+ },
+ "AI_READI_age::demographic::Ord": {
+  "cell": "AI_READI_age::demographic::Ord",
+  "content_type": "demographic",
+  "dataset": "AI_READI_age",
+  "strategy": "regression",
+  "style": "Ord",
+  "tool": "oct_age_regression",
+  "tool_output_type": "regression",
+  "unit": "years"
+ },
+ "AI_READI_age::demographic::Short": {
+  "cell": "AI_READI_age::demographic::Short",
+  "content_type": "demographic",
+  "dataset": "AI_READI_age",
+  "strategy": "regression",
+  "style": "Short",
+  "tool": "oct_age_regression",
+  "tool_output_type": "regression",
+  "unit": "years"
+ },
+ "AREDS_amd_binary::diagnosis_binary::Bin": {
+  "cell": "AREDS_amd_binary::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "AREDS_amd_binary",
+  "gold_mapping": {
+   "0": "no age-related macular degeneration",
+   "1": "age-related macular degeneration"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "cfp_amd_binary_classification",
+  "tool_labels": [
+   "no_amd",
+   "amd"
+  ],
+  "tool_output_type": "classification"
+ },
+ "AREDS_amd_binary::diagnosis_binary::Short": {
+  "cell": "AREDS_amd_binary::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "AREDS_amd_binary",
+  "gold_mapping": {
+   "0": "no age-related macular degeneration",
+   "1": "age-related macular degeneration"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "cfp_amd_binary_classification",
+  "tool_labels": [
+   "no_amd",
+   "amd"
+  ],
+  "tool_output_type": "classification"
+ },
+ "AREDS_amd_severity_12class::severity::Bin": {
+  "bin_cutoff_index": 6,
+  "cell": "AREDS_amd_severity_12class::severity::Bin",
+  "content_type": "severity",
+  "dataset": "AREDS_amd_severity_12class",
+  "gold_mapping": {
+   "0": "stage 1 (lowest non-advanced)",
+   "1": "stage 2",
+   "10": "stage 11 (neovascular)",
+   "11": "stage 12 (neovascular and central geographic atrophy)",
+   "2": "stage 3",
+   "3": "stage 4",
+   "4": "stage 5",
+   "5": "stage 6",
+   "6": "stage 7",
+   "7": "stage 8",
+   "8": "stage 9 (highest non-advanced)",
+   "9": "stage 10 (central geographic atrophy)"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "cfp_amd_severity_grading",
+  "tool_labels": [
+   "stage_1_lowest_non_advanced",
+   "stage_2",
+   "stage_3",
+   "stage_4",
+   "stage_5",
+   "stage_6",
+   "stage_7",
+   "stage_8",
+   "stage_9_highest_non_advanced",
+   "stage_10_central_GA",
+   "stage_11_neovascular",
+   "stage_12_neovascular_and_CGA"
+  ],
+  "tool_output_type": "classification"
+ },
+ "AREDS_amd_severity_12class::severity::Ord": {
+  "cell": "AREDS_amd_severity_12class::severity::Ord",
+  "content_type": "severity",
+  "dataset": "AREDS_amd_severity_12class",
+  "gold_mapping": {
+   "0": "stage 1 (lowest non-advanced)",
+   "1": "stage 2",
+   "10": "stage 11 (neovascular)",
+   "11": "stage 12 (neovascular and central geographic atrophy)",
+   "2": "stage 3",
+   "3": "stage 4",
+   "4": "stage 5",
+   "5": "stage 6",
+   "6": "stage 7",
+   "7": "stage 8",
+   "8": "stage 9 (highest non-advanced)",
+   "9": "stage 10 (central geographic atrophy)"
+  },
+  "strategy": "by_index",
+  "style": "Ord",
+  "tool": "cfp_amd_severity_grading",
+  "tool_labels": [
+   "stage_1_lowest_non_advanced",
+   "stage_2",
+   "stage_3",
+   "stage_4",
+   "stage_5",
+   "stage_6",
+   "stage_7",
+   "stage_8",
+   "stage_9_highest_non_advanced",
+   "stage_10_central_GA",
+   "stage_11_neovascular",
+   "stage_12_neovascular_and_CGA"
+  ],
+  "tool_output_type": "classification"
+ },
+ "AREDS_amd_severity_12class::severity::Short": {
+  "cell": "AREDS_amd_severity_12class::severity::Short",
+  "content_type": "severity",
+  "dataset": "AREDS_amd_severity_12class",
+  "gold_mapping": {
+   "0": "stage 1 (lowest non-advanced)",
+   "1": "stage 2",
+   "10": "stage 11 (neovascular)",
+   "11": "stage 12 (neovascular and central geographic atrophy)",
+   "2": "stage 3",
+   "3": "stage 4",
+   "4": "stage 5",
+   "5": "stage 6",
+   "6": "stage 7",
+   "7": "stage 8",
+   "8": "stage 9 (highest non-advanced)",
+   "9": "stage 10 (central geographic atrophy)"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "cfp_amd_severity_grading",
+  "tool_labels": [
+   "stage_1_lowest_non_advanced",
+   "stage_2",
+   "stage_3",
+   "stage_4",
+   "stage_5",
+   "stage_6",
+   "stage_7",
+   "stage_8",
+   "stage_9_highest_non_advanced",
+   "stage_10_central_GA",
+   "stage_11_neovascular",
+   "stage_12_neovascular_and_CGA"
+  ],
+  "tool_output_type": "classification"
+ },
+ "AREDS_progression_2yr::progression::Bin": {
+  "cell": "AREDS_progression_2yr::progression::Bin",
+  "content_type": "progression",
+  "coxref": "${EYEAI_ROOT}/tools/inference/reference/cfp_amd_progression_cox_coxref.json",
+  "dataset": "AREDS_progression_2yr",
+  "strategy": "survival",
+  "style": "Bin",
+  "tool": "cfp_amd_progression_cox",
+  "tool_output_type": "survival"
+ },
+ "AREDS_progression_2yr::progression::Short": {
+  "cell": "AREDS_progression_2yr::progression::Short",
+  "content_type": "progression",
+  "coxref": "${EYEAI_ROOT}/tools/inference/reference/cfp_amd_progression_cox_coxref.json",
+  "dataset": "AREDS_progression_2yr",
+  "strategy": "survival",
+  "style": "Short",
+  "tool": "cfp_amd_progression_cox",
+  "tool_output_type": "survival"
+ },
+ "AREDS_progression_4yr::progression::Bin": {
+  "cell": "AREDS_progression_4yr::progression::Bin",
+  "content_type": "progression",
+  "coxref": "${EYEAI_ROOT}/tools/inference/reference/cfp_amd_progression_cox_coxref.json",
+  "dataset": "AREDS_progression_4yr",
+  "strategy": "survival",
+  "style": "Bin",
+  "tool": "cfp_amd_progression_cox",
+  "tool_output_type": "survival"
+ },
+ "AREDS_progression_4yr::progression::MCQ": {
+  "cell": "AREDS_progression_4yr::progression::MCQ",
+  "content_type": "progression",
+  "coxref": "${EYEAI_ROOT}/tools/inference/reference/cfp_amd_progression_cox_coxref.json",
+  "dataset": "AREDS_progression_4yr",
+  "strategy": "survival",
+  "style": "MCQ",
+  "tool": "cfp_amd_progression_cox",
+  "tool_output_type": "survival"
+ },
+ "AREDS_progression_4yr::progression::Short": {
+  "cell": "AREDS_progression_4yr::progression::Short",
+  "content_type": "progression",
+  "coxref": "${EYEAI_ROOT}/tools/inference/reference/cfp_amd_progression_cox_coxref.json",
+  "dataset": "AREDS_progression_4yr",
+  "strategy": "survival",
+  "style": "Short",
+  "tool": "cfp_amd_progression_cox",
+  "tool_output_type": "survival"
+ },
+ "AREDS_progression_6yr::progression::Bin": {
+  "cell": "AREDS_progression_6yr::progression::Bin",
+  "content_type": "progression",
+  "coxref": "${EYEAI_ROOT}/tools/inference/reference/cfp_amd_progression_cox_coxref.json",
+  "dataset": "AREDS_progression_6yr",
+  "strategy": "survival",
+  "style": "Bin",
+  "tool": "cfp_amd_progression_cox",
+  "tool_output_type": "survival"
+ },
+ "AREDS_progression_6yr::progression::MCQ": {
+  "cell": "AREDS_progression_6yr::progression::MCQ",
+  "content_type": "progression",
+  "coxref": "${EYEAI_ROOT}/tools/inference/reference/cfp_amd_progression_cox_coxref.json",
+  "dataset": "AREDS_progression_6yr",
+  "strategy": "survival",
+  "style": "MCQ",
+  "tool": "cfp_amd_progression_cox",
+  "tool_output_type": "survival"
+ },
+ "AREDS_progression_6yr::progression::Short": {
+  "cell": "AREDS_progression_6yr::progression::Short",
+  "content_type": "progression",
+  "coxref": "${EYEAI_ROOT}/tools/inference/reference/cfp_amd_progression_cox_coxref.json",
+  "dataset": "AREDS_progression_6yr",
+  "strategy": "survival",
+  "style": "Short",
+  "tool": "cfp_amd_progression_cox",
+  "tool_output_type": "survival"
+ },
+ "AREDS_progression_8yr::progression::Bin": {
+  "cell": "AREDS_progression_8yr::progression::Bin",
+  "content_type": "progression",
+  "coxref": "${EYEAI_ROOT}/tools/inference/reference/cfp_amd_progression_cox_coxref.json",
+  "dataset": "AREDS_progression_8yr",
+  "strategy": "survival",
+  "style": "Bin",
+  "tool": "cfp_amd_progression_cox",
+  "tool_output_type": "survival"
+ },
+ "AREDS_progression_8yr::progression::MCQ": {
+  "cell": "AREDS_progression_8yr::progression::MCQ",
+  "content_type": "progression",
+  "coxref": "${EYEAI_ROOT}/tools/inference/reference/cfp_amd_progression_cox_coxref.json",
+  "dataset": "AREDS_progression_8yr",
+  "strategy": "survival",
+  "style": "MCQ",
+  "tool": "cfp_amd_progression_cox",
+  "tool_output_type": "survival"
+ },
+ "AREDS_progression_8yr::progression::Short": {
+  "cell": "AREDS_progression_8yr::progression::Short",
+  "content_type": "progression",
+  "coxref": "${EYEAI_ROOT}/tools/inference/reference/cfp_amd_progression_cox_coxref.json",
+  "dataset": "AREDS_progression_8yr",
+  "strategy": "survival",
+  "style": "Short",
+  "tool": "cfp_amd_progression_cox",
+  "tool_output_type": "survival"
+ },
+ "BEH::diagnosis_binary::Bin": {
+  "cell": "BEH::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "BEH",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "cfp_glaucoma_classification",
+  "tool_labels": [
+   "non_glaucomatous",
+   "glaucomatous_or_suspect"
+  ],
+  "tool_output_type": "classification"
+ },
+ "BEH::diagnosis_binary::Short": {
+  "cell": "BEH::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "BEH",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "cfp_glaucoma_classification",
+  "tool_labels": [
+   "non_glaucomatous",
+   "glaucomatous_or_suspect"
+  ],
+  "tool_output_type": "classification"
+ },
+ "BRSET::diagnosis_multiclass::Bin": {
+  "cell": "BRSET::diagnosis_multiclass::Bin",
+  "content_type": "diagnosis_multiclass",
+  "dataset": "BRSET",
+  "gold_mapping": {
+   "age_related_macular_degeneration": "age related macular degeneration",
+   "choroidal_nevus": "choroidal nevus",
+   "diabetic_retinopathy": "diabetic retinopathy",
+   "drusen": "drusen",
+   "hypertensive_retinopathy": "hypertensive retinopathy",
+   "increased_cup_disc_ratio": "increased cup disc ratio",
+   "macular_edema": "macular edema",
+   "myopic_fundus": "myopic fundus",
+   "normal": "normal",
+   "retinal_hemorrhage": "retinal hemorrhage",
+   "retinal_vascular_occlusion": "retinal vascular occlusion",
+   "scar": "scar"
+  },
+  "strategy": "ml_open",
+  "style": "Bin",
+  "threshold": {
+   "age_related_macular_degeneration": 0.901401,
+   "choroidal_nevus": 0.938237,
+   "diabetic_retinopathy": 0.881207,
+   "drusen": 0.584745,
+   "hypertensive_retinopathy": 0.657098,
+   "increased_cup_disc_ratio": 0.486354,
+   "macular_edema": 0.906488,
+   "myopic_fundus": 0.964921,
+   "normal": 0.439417,
+   "retinal_hemorrhage": 0.842475,
+   "retinal_vascular_occlusion": 0.973944,
+   "scar": 0.9229
+  },
+  "tool": "cfp_multi_class_classification_brset",
+  "tool_labels": [
+   "diabetic_retinopathy",
+   "macular_edema",
+   "scar",
+   "choroidal_nevus",
+   "age_related_macular_degeneration",
+   "retinal_vascular_occlusion",
+   "hypertensive_retinopathy",
+   "drusen",
+   "retinal_hemorrhage",
+   "myopic_fundus",
+   "increased_cup_disc_ratio",
+   "normal"
+  ],
+  "tool_output_type": "multilabel"
+ },
+ "BRSET::diagnosis_multiclass::Multi": {
+  "cell": "BRSET::diagnosis_multiclass::Multi",
+  "content_type": "diagnosis_multiclass",
+  "dataset": "BRSET",
+  "gold_mapping": {
+   "age_related_macular_degeneration": "age related macular degeneration",
+   "choroidal_nevus": "choroidal nevus",
+   "diabetic_retinopathy": "diabetic retinopathy",
+   "drusen": "drusen",
+   "hypertensive_retinopathy": "hypertensive retinopathy",
+   "increased_cup_disc_ratio": "increased cup disc ratio",
+   "macular_edema": "macular edema",
+   "myopic_fundus": "myopic fundus",
+   "normal": "normal",
+   "retinal_hemorrhage": "retinal hemorrhage",
+   "retinal_vascular_occlusion": "retinal vascular occlusion",
+   "scar": "scar"
+  },
+  "strategy": "ml_open",
+  "style": "Multi",
+  "threshold": {
+   "age_related_macular_degeneration": 0.901401,
+   "choroidal_nevus": 0.938237,
+   "diabetic_retinopathy": 0.881207,
+   "drusen": 0.584745,
+   "hypertensive_retinopathy": 0.657098,
+   "increased_cup_disc_ratio": 0.486354,
+   "macular_edema": 0.906488,
+   "myopic_fundus": 0.964921,
+   "normal": 0.439417,
+   "retinal_hemorrhage": 0.842475,
+   "retinal_vascular_occlusion": 0.973944,
+   "scar": 0.9229
+  },
+  "tool": "cfp_multi_class_classification_brset",
+  "tool_labels": [
+   "diabetic_retinopathy",
+   "macular_edema",
+   "scar",
+   "choroidal_nevus",
+   "age_related_macular_degeneration",
+   "retinal_vascular_occlusion",
+   "hypertensive_retinopathy",
+   "drusen",
+   "retinal_hemorrhage",
+   "myopic_fundus",
+   "increased_cup_disc_ratio",
+   "normal"
+  ],
+  "tool_output_type": "multilabel"
+ },
+ "BRSET::diagnosis_multiclass::Short": {
+  "cell": "BRSET::diagnosis_multiclass::Short",
+  "content_type": "diagnosis_multiclass",
+  "dataset": "BRSET",
+  "gold_mapping": {
+   "age_related_macular_degeneration": "age related macular degeneration",
+   "choroidal_nevus": "choroidal nevus",
+   "diabetic_retinopathy": "diabetic retinopathy",
+   "drusen": "drusen",
+   "hypertensive_retinopathy": "hypertensive retinopathy",
+   "increased_cup_disc_ratio": "increased cup disc ratio",
+   "macular_edema": "macular edema",
+   "myopic_fundus": "myopic fundus",
+   "normal": "normal",
+   "retinal_hemorrhage": "retinal hemorrhage",
+   "retinal_vascular_occlusion": "retinal vascular occlusion",
+   "scar": "scar"
+  },
+  "strategy": "ml_open",
+  "style": "Short",
+  "threshold": {
+   "age_related_macular_degeneration": 0.901401,
+   "choroidal_nevus": 0.938237,
+   "diabetic_retinopathy": 0.881207,
+   "drusen": 0.584745,
+   "hypertensive_retinopathy": 0.657098,
+   "increased_cup_disc_ratio": 0.486354,
+   "macular_edema": 0.906488,
+   "myopic_fundus": 0.964921,
+   "normal": 0.439417,
+   "retinal_hemorrhage": 0.842475,
+   "retinal_vascular_occlusion": 0.973944,
+   "scar": 0.9229
+  },
+  "tool": "cfp_multi_class_classification_brset",
+  "tool_labels": [
+   "diabetic_retinopathy",
+   "macular_edema",
+   "scar",
+   "choroidal_nevus",
+   "age_related_macular_degeneration",
+   "retinal_vascular_occlusion",
+   "hypertensive_retinopathy",
+   "drusen",
+   "retinal_hemorrhage",
+   "myopic_fundus",
+   "increased_cup_disc_ratio",
+   "normal"
+  ],
+  "tool_output_type": "multilabel"
+ },
+ "CFP_DR::diagnosis_binary::Bin": {
+  "cell": "CFP_DR::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "CFP_DR",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "cfp_dr_classification",
+  "tool_labels": [
+   "no_dr",
+   "dr"
+  ],
+  "tool_output_type": "classification"
+ },
+ "CFP_DR::diagnosis_binary::Short": {
+  "cell": "CFP_DR::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "CFP_DR",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "cfp_dr_classification",
+  "tool_labels": [
+   "no_dr",
+   "dr"
+  ],
+  "tool_output_type": "classification"
+ },
+ "CFP_DR_severity::severity::Bin": {
+  "bin_cutoff_index": 2,
+  "cell": "CFP_DR_severity::severity::Bin",
+  "content_type": "severity",
+  "dataset": "CFP_DR_severity",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "mild non-proliferative diabetic retinopathy",
+   "2": "moderate non-proliferative diabetic retinopathy",
+   "3": "severe non-proliferative diabetic retinopathy",
+   "4": "proliferative diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "cfp_dr_severity_grading",
+  "tool_labels": [
+   "no_DR",
+   "mild",
+   "moderate",
+   "severe",
+   "proliferative"
+  ],
+  "tool_output_type": "classification"
+ },
+ "CFP_DR_severity::severity::Ord": {
+  "cell": "CFP_DR_severity::severity::Ord",
+  "content_type": "severity",
+  "dataset": "CFP_DR_severity",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "mild non-proliferative diabetic retinopathy",
+   "2": "moderate non-proliferative diabetic retinopathy",
+   "3": "severe non-proliferative diabetic retinopathy",
+   "4": "proliferative diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Ord",
+  "tool": "cfp_dr_severity_grading",
+  "tool_labels": [
+   "no_DR",
+   "mild",
+   "moderate",
+   "severe",
+   "proliferative"
+  ],
+  "tool_output_type": "classification"
+ },
+ "CFP_DR_severity::severity::Short": {
+  "cell": "CFP_DR_severity::severity::Short",
+  "content_type": "severity",
+  "dataset": "CFP_DR_severity",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "mild non-proliferative diabetic retinopathy",
+   "2": "moderate non-proliferative diabetic retinopathy",
+   "3": "severe non-proliferative diabetic retinopathy",
+   "4": "proliferative diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "cfp_dr_severity_grading",
+  "tool_labels": [
+   "no_DR",
+   "mild",
+   "moderate",
+   "severe",
+   "proliferative"
+  ],
+  "tool_output_type": "classification"
+ },
+ "CFP_Glaucoma::diagnosis_binary::Bin": {
+  "cell": "CFP_Glaucoma::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "CFP_Glaucoma",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma or suspect"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "cfp_glaucoma_classification",
+  "tool_labels": [
+   "non_glaucomatous",
+   "glaucomatous_or_suspect"
+  ],
+  "tool_output_type": "classification"
+ },
+ "CFP_Glaucoma::diagnosis_binary::Short": {
+  "cell": "CFP_Glaucoma::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "CFP_Glaucoma",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma or suspect"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "cfp_glaucoma_classification",
+  "tool_labels": [
+   "non_glaucomatous",
+   "glaucomatous_or_suspect"
+  ],
+  "tool_output_type": "classification"
+ },
+ "DRIMDB::quality::Bin": {
+  "cell": "DRIMDB::quality::Bin",
+  "content_type": "quality",
+  "dataset": "DRIMDB",
+  "gold_mapping": {
+   "gradable": "gradable",
+   "ungradable": "ungradable"
+  },
+  "strategy": "by_synonym",
+  "style": "Bin",
+  "synonyms": {
+   "bad_quality": "ungradable",
+   "good_quality": "gradable"
+  },
+  "tool": "cfp_quality_assessment",
+  "tool_labels": [
+   "bad_quality",
+   "good_quality"
+  ],
+  "tool_output_type": "classification"
+ },
+ "DRIMDB::quality::Short": {
+  "cell": "DRIMDB::quality::Short",
+  "content_type": "quality",
+  "dataset": "DRIMDB",
+  "gold_mapping": {
+   "gradable": "gradable",
+   "ungradable": "ungradable"
+  },
+  "strategy": "by_synonym",
+  "style": "Short",
+  "synonyms": {
+   "bad_quality": "ungradable",
+   "good_quality": "gradable"
+  },
+  "tool": "cfp_quality_assessment",
+  "tool_labels": [
+   "bad_quality",
+   "good_quality"
+  ],
+  "tool_output_type": "classification"
+ },
+ "DR_APTOS::severity::Bin": {
+  "bin_cutoff_index": 2,
+  "cell": "DR_APTOS::severity::Bin",
+  "content_type": "severity",
+  "dataset": "DR_APTOS",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "mild non-proliferative diabetic retinopathy",
+   "2": "moderate non-proliferative diabetic retinopathy",
+   "3": "severe non-proliferative diabetic retinopathy",
+   "4": "proliferative diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "cfp_dr_severity_grading",
+  "tool_labels": [
+   "no_DR",
+   "mild",
+   "moderate",
+   "severe",
+   "proliferative"
+  ],
+  "tool_output_type": "classification"
+ },
+ "DR_APTOS::severity::Ord": {
+  "cell": "DR_APTOS::severity::Ord",
+  "content_type": "severity",
+  "dataset": "DR_APTOS",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "mild non-proliferative diabetic retinopathy",
+   "2": "moderate non-proliferative diabetic retinopathy",
+   "3": "severe non-proliferative diabetic retinopathy",
+   "4": "proliferative diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Ord",
+  "tool": "cfp_dr_severity_grading",
+  "tool_labels": [
+   "no_DR",
+   "mild",
+   "moderate",
+   "severe",
+   "proliferative"
+  ],
+  "tool_output_type": "classification"
+ },
+ "DR_APTOS::severity::Short": {
+  "cell": "DR_APTOS::severity::Short",
+  "content_type": "severity",
+  "dataset": "DR_APTOS",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "mild non-proliferative diabetic retinopathy",
+   "2": "moderate non-proliferative diabetic retinopathy",
+   "3": "severe non-proliferative diabetic retinopathy",
+   "4": "proliferative diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "cfp_dr_severity_grading",
+  "tool_labels": [
+   "no_DR",
+   "mild",
+   "moderate",
+   "severe",
+   "proliferative"
+  ],
+  "tool_output_type": "classification"
+ },
+ "DR_DeepDRiD::severity::Bin": {
+  "bin_cutoff_index": 2,
+  "cell": "DR_DeepDRiD::severity::Bin",
+  "content_type": "severity",
+  "dataset": "DR_DeepDRiD",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "mild non-proliferative diabetic retinopathy",
+   "2": "moderate non-proliferative diabetic retinopathy",
+   "3": "severe non-proliferative diabetic retinopathy",
+   "4": "proliferative diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "cfp_dr_severity_grading",
+  "tool_labels": [
+   "no_DR",
+   "mild",
+   "moderate",
+   "severe",
+   "proliferative"
+  ],
+  "tool_output_type": "classification"
+ },
+ "DR_DeepDRiD::severity::Ord": {
+  "cell": "DR_DeepDRiD::severity::Ord",
+  "content_type": "severity",
+  "dataset": "DR_DeepDRiD",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "mild non-proliferative diabetic retinopathy",
+   "2": "moderate non-proliferative diabetic retinopathy",
+   "3": "severe non-proliferative diabetic retinopathy",
+   "4": "proliferative diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Ord",
+  "tool": "cfp_dr_severity_grading",
+  "tool_labels": [
+   "no_DR",
+   "mild",
+   "moderate",
+   "severe",
+   "proliferative"
+  ],
+  "tool_output_type": "classification"
+ },
+ "DR_DeepDRiD::severity::Short": {
+  "cell": "DR_DeepDRiD::severity::Short",
+  "content_type": "severity",
+  "dataset": "DR_DeepDRiD",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "mild non-proliferative diabetic retinopathy",
+   "2": "moderate non-proliferative diabetic retinopathy",
+   "3": "severe non-proliferative diabetic retinopathy",
+   "4": "proliferative diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "cfp_dr_severity_grading",
+  "tool_labels": [
+   "no_DR",
+   "mild",
+   "moderate",
+   "severe",
+   "proliferative"
+  ],
+  "tool_output_type": "classification"
+ },
+ "DR_OOD::diagnosis_binary::Bin": {
+  "cell": "DR_OOD::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "DR_OOD",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "cfp_dr_classification",
+  "tool_labels": [
+   "no_dr",
+   "dr"
+  ],
+  "tool_output_type": "classification"
+ },
+ "DR_OOD::diagnosis_binary::Short": {
+  "cell": "DR_OOD::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "DR_OOD",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "cfp_dr_classification",
+  "tool_labels": [
+   "no_dr",
+   "dr"
+  ],
+  "tool_output_type": "classification"
+ },
+ "DR_SUSTech::severity::Bin": {
+  "bin_cutoff_index": 2,
+  "cell": "DR_SUSTech::severity::Bin",
+  "content_type": "severity",
+  "dataset": "DR_SUSTech",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "mild non-proliferative diabetic retinopathy",
+   "2": "moderate non-proliferative diabetic retinopathy",
+   "3": "severe non-proliferative diabetic retinopathy",
+   "4": "proliferative diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "cfp_dr_severity_grading",
+  "tool_labels": [
+   "no_DR",
+   "mild",
+   "moderate",
+   "severe",
+   "proliferative"
+  ],
+  "tool_output_type": "classification"
+ },
+ "DR_SUSTech::severity::Ord": {
+  "cell": "DR_SUSTech::severity::Ord",
+  "content_type": "severity",
+  "dataset": "DR_SUSTech",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "mild non-proliferative diabetic retinopathy",
+   "2": "moderate non-proliferative diabetic retinopathy",
+   "3": "severe non-proliferative diabetic retinopathy",
+   "4": "proliferative diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Ord",
+  "tool": "cfp_dr_severity_grading",
+  "tool_labels": [
+   "no_DR",
+   "mild",
+   "moderate",
+   "severe",
+   "proliferative"
+  ],
+  "tool_output_type": "classification"
+ },
+ "DR_SUSTech::severity::Short": {
+  "cell": "DR_SUSTech::severity::Short",
+  "content_type": "severity",
+  "dataset": "DR_SUSTech",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "mild non-proliferative diabetic retinopathy",
+   "2": "moderate non-proliferative diabetic retinopathy",
+   "3": "severe non-proliferative diabetic retinopathy",
+   "4": "proliferative diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "cfp_dr_severity_grading",
+  "tool_labels": [
+   "no_DR",
+   "mild",
+   "moderate",
+   "severe",
+   "proliferative"
+  ],
+  "tool_output_type": "classification"
+ },
+ "DeepDRiD::quality::Bin": {
+  "cell": "DeepDRiD::quality::Bin",
+  "content_type": "quality",
+  "dataset": "DeepDRiD",
+  "gold_mapping": {
+   "0": "ungradable",
+   "1": "gradable"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "cfp_quality_assessment",
+  "tool_labels": [
+   "bad_quality",
+   "good_quality"
+  ],
+  "tool_output_type": "classification"
+ },
+ "DeepDRiD::quality::Short": {
+  "cell": "DeepDRiD::quality::Short",
+  "content_type": "quality",
+  "dataset": "DeepDRiD",
+  "gold_mapping": {
+   "0": "ungradable",
+   "1": "gradable"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "cfp_quality_assessment",
+  "tool_labels": [
+   "bad_quality",
+   "good_quality"
+  ],
+  "tool_output_type": "classification"
+ },
+ "Drishti_GS::diagnosis_binary::Bin": {
+  "cell": "Drishti_GS::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "Drishti_GS",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "cfp_glaucoma_classification",
+  "tool_labels": [
+   "non_glaucomatous",
+   "glaucomatous_or_suspect"
+  ],
+  "tool_output_type": "classification"
+ },
+ "Drishti_GS::diagnosis_binary::Short": {
+  "cell": "Drishti_GS::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "Drishti_GS",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "cfp_glaucoma_classification",
+  "tool_labels": [
+   "non_glaucomatous",
+   "glaucomatous_or_suspect"
+  ],
+  "tool_output_type": "classification"
+ },
+ "FairDomain_SLO::anat_quant_cupdisc::Bin": {
+  "cell": "FairDomain_SLO::anat_quant_cupdisc::Bin",
+  "content_type": "anat_quant_cupdisc",
+  "dataset": "FairDomain_SLO",
+  "metric": "vertical_cdr",
+  "strategy": "seg_metric",
+  "style": "Bin",
+  "tool": "slo_od_oc_segmentation",
+  "tool_output_type": "od_oc_segmentation"
+ },
+ "FairDomain_SLO::anat_quant_cupdisc::Ord": {
+  "cell": "FairDomain_SLO::anat_quant_cupdisc::Ord",
+  "content_type": "anat_quant_cupdisc",
+  "dataset": "FairDomain_SLO",
+  "metric": "vertical_cdr",
+  "strategy": "seg_metric",
+  "style": "Ord",
+  "tool": "slo_od_oc_segmentation",
+  "tool_output_type": "od_oc_segmentation"
+ },
+ "FairDomain_SLO::anat_quant_cupdisc::Short": {
+  "cell": "FairDomain_SLO::anat_quant_cupdisc::Short",
+  "content_type": "anat_quant_cupdisc",
+  "dataset": "FairDomain_SLO",
+  "metric": "vertical_cdr",
+  "strategy": "seg_metric",
+  "style": "Short",
+  "tool": "slo_od_oc_segmentation",
+  "tool_output_type": "od_oc_segmentation"
+ },
+ "HRF::quality::Bin": {
+  "cell": "HRF::quality::Bin",
+  "content_type": "quality",
+  "dataset": "HRF",
+  "gold_mapping": {
+   "gradable": "gradable",
+   "ungradable": "ungradable"
+  },
+  "strategy": "by_synonym",
+  "style": "Bin",
+  "synonyms": {
+   "bad_quality": "ungradable",
+   "good_quality": "gradable"
+  },
+  "tool": "cfp_quality_assessment",
+  "tool_labels": [
+   "bad_quality",
+   "good_quality"
+  ],
+  "tool_output_type": "classification"
+ },
+ "HRF::quality::Short": {
+  "cell": "HRF::quality::Short",
+  "content_type": "quality",
+  "dataset": "HRF",
+  "gold_mapping": {
+   "gradable": "gradable",
+   "ungradable": "ungradable"
+  },
+  "strategy": "by_synonym",
+  "style": "Short",
+  "synonyms": {
+   "bad_quality": "ungradable",
+   "good_quality": "gradable"
+  },
+  "tool": "cfp_quality_assessment",
+  "tool_labels": [
+   "bad_quality",
+   "good_quality"
+  ],
+  "tool_output_type": "classification"
+ },
+ "HYGD::diagnosis_binary::Bin": {
+  "cell": "HYGD::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "HYGD",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "cfp_glaucoma_classification",
+  "tool_labels": [
+   "non_glaucomatous",
+   "glaucomatous_or_suspect"
+  ],
+  "tool_output_type": "classification"
+ },
+ "HYGD::diagnosis_binary::Short": {
+  "cell": "HYGD::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "HYGD",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "cfp_glaucoma_classification",
+  "tool_labels": [
+   "non_glaucomatous",
+   "glaucomatous_or_suspect"
+  ],
+  "tool_output_type": "classification"
+ },
+ "JSIEC::diagnosis_multiclass::Bin": {
+  "cell": "JSIEC::diagnosis_multiclass::Bin",
+  "content_type": "diagnosis_multiclass",
+  "dataset": "JSIEC",
+  "gold_mapping": {
+   "bietti_crystalline_dystrophy": "bietti crystalline dystrophy",
+   "blurred_fundus_no_pdr": "blurred fundus no pdr",
+   "blurred_fundus_suspected_pdr": "blurred fundus suspected pdr",
+   "branch_retinal_vein_occlusion": "branch retinal vein occlusion",
+   "central_retinal_vein_occlusion": "central retinal vein occlusion",
+   "central_serous_retinopathy": "central serous retinopathy",
+   "chorioretinal_atrophy_coloboma": "chorioretinal atrophy coloboma",
+   "congenital_disc_abnormality": "congenital disc abnormality",
+   "cotton_wool_spots": "cotton wool spots",
+   "diabetic_retinopathy_mild": "diabetic retinopathy mild",
+   "diabetic_retinopathy_moderate_severe": "diabetic retinopathy moderate severe",
+   "dragged_disc": "dragged disc",
+   "epiretinal_membrane": "epiretinal membrane",
+   "fibrosis": "fibrosis",
+   "fundus_neoplasm": "fundus neoplasm",
+   "glaucoma": "glaucoma",
+   "hard_exudates": "hard exudates",
+   "hypertensive_retinopathy": "hypertensive retinopathy",
+   "increased_cup_disc_ratio": "increased cup disc ratio",
+   "laser_scars": "laser scars",
+   "macular_hole": "macular hole",
+   "maculopathy": "maculopathy",
+   "myelinated_nerve_fibers": "myelinated nerve fibers",
+   "normal": "normal",
+   "optic_atrophy": "optic atrophy",
+   "optic_disc_edema": "optic disc edema",
+   "pathological_myopia": "pathological myopia",
+   "peripheral_retinal_degeneration_break": "peripheral retinal degeneration break",
+   "preretinal_hemorrhage": "preretinal hemorrhage",
+   "proliferative_diabetic_retinopathy": "proliferative diabetic retinopathy",
+   "retinal_artery_occlusion": "retinal artery occlusion",
+   "retinitis_pigmentosa": "retinitis pigmentosa",
+   "rhegmatogenous_retinal_detachment": "rhegmatogenous retinal detachment",
+   "silicone_oil_in_eye": "silicone oil in eye",
+   "tessellated_fundus": "tessellated fundus",
+   "tortuous_vessels": "tortuous vessels",
+   "vitreous_particles": "vitreous particles",
+   "vogt_koyanagi_harada_disease": "vogt koyanagi harada disease",
+   "yellow_white_spots_flecks": "yellow white spots flecks"
+  },
+  "strategy": "by_name",
+  "style": "Bin",
+  "tool": "cfp_multi_class_classification_jsiec",
+  "tool_labels": [
+   "bietti_crystalline_dystrophy",
+   "blurred_fundus_no_pdr",
+   "blurred_fundus_suspected_pdr",
+   "branch_retinal_vein_occlusion",
+   "central_retinal_vein_occlusion",
+   "central_serous_retinopathy",
+   "chorioretinal_atrophy_coloboma",
+   "congenital_disc_abnormality",
+   "cotton_wool_spots",
+   "diabetic_retinopathy_mild",
+   "diabetic_retinopathy_moderate_severe",
+   "dragged_disc",
+   "epiretinal_membrane",
+   "fibrosis",
+   "fundus_neoplasm",
+   "glaucoma",
+   "hard_exudates",
+   "hypertensive_retinopathy",
+   "increased_cup_disc_ratio",
+   "laser_scars",
+   "macular_hole",
+   "maculopathy",
+   "myelinated_nerve_fibers",
+   "normal",
+   "optic_atrophy",
+   "optic_disc_edema",
+   "pathological_myopia",
+   "peripheral_retinal_degeneration_break",
+   "preretinal_hemorrhage",
+   "proliferative_diabetic_retinopathy",
+   "retinal_artery_occlusion",
+   "retinitis_pigmentosa",
+   "rhegmatogenous_retinal_detachment",
+   "silicone_oil_in_eye",
+   "tessellated_fundus",
+   "tortuous_vessels",
+   "vitreous_particles",
+   "vogt_koyanagi_harada_disease",
+   "yellow_white_spots_flecks"
+  ],
+  "tool_output_type": "classification",
+  "unmappable_gold_labels": []
+ },
+ "JSIEC::diagnosis_multiclass::MCQ": {
+  "cell": "JSIEC::diagnosis_multiclass::MCQ",
+  "content_type": "diagnosis_multiclass",
+  "dataset": "JSIEC",
+  "gold_mapping": {
+   "bietti_crystalline_dystrophy": "bietti crystalline dystrophy",
+   "blurred_fundus_no_pdr": "blurred fundus no pdr",
+   "blurred_fundus_suspected_pdr": "blurred fundus suspected pdr",
+   "branch_retinal_vein_occlusion": "branch retinal vein occlusion",
+   "central_retinal_vein_occlusion": "central retinal vein occlusion",
+   "central_serous_retinopathy": "central serous retinopathy",
+   "chorioretinal_atrophy_coloboma": "chorioretinal atrophy coloboma",
+   "congenital_disc_abnormality": "congenital disc abnormality",
+   "cotton_wool_spots": "cotton wool spots",
+   "diabetic_retinopathy_mild": "diabetic retinopathy mild",
+   "diabetic_retinopathy_moderate_severe": "diabetic retinopathy moderate severe",
+   "dragged_disc": "dragged disc",
+   "epiretinal_membrane": "epiretinal membrane",
+   "fibrosis": "fibrosis",
+   "fundus_neoplasm": "fundus neoplasm",
+   "glaucoma": "glaucoma",
+   "hard_exudates": "hard exudates",
+   "hypertensive_retinopathy": "hypertensive retinopathy",
+   "increased_cup_disc_ratio": "increased cup disc ratio",
+   "laser_scars": "laser scars",
+   "macular_hole": "macular hole",
+   "maculopathy": "maculopathy",
+   "myelinated_nerve_fibers": "myelinated nerve fibers",
+   "normal": "normal",
+   "optic_atrophy": "optic atrophy",
+   "optic_disc_edema": "optic disc edema",
+   "pathological_myopia": "pathological myopia",
+   "peripheral_retinal_degeneration_break": "peripheral retinal degeneration break",
+   "preretinal_hemorrhage": "preretinal hemorrhage",
+   "proliferative_diabetic_retinopathy": "proliferative diabetic retinopathy",
+   "retinal_artery_occlusion": "retinal artery occlusion",
+   "retinitis_pigmentosa": "retinitis pigmentosa",
+   "rhegmatogenous_retinal_detachment": "rhegmatogenous retinal detachment",
+   "silicone_oil_in_eye": "silicone oil in eye",
+   "tessellated_fundus": "tessellated fundus",
+   "tortuous_vessels": "tortuous vessels",
+   "vitreous_particles": "vitreous particles",
+   "vogt_koyanagi_harada_disease": "vogt koyanagi harada disease",
+   "yellow_white_spots_flecks": "yellow white spots flecks"
+  },
+  "strategy": "by_name",
+  "style": "MCQ",
+  "tool": "cfp_multi_class_classification_jsiec",
+  "tool_labels": [
+   "bietti_crystalline_dystrophy",
+   "blurred_fundus_no_pdr",
+   "blurred_fundus_suspected_pdr",
+   "branch_retinal_vein_occlusion",
+   "central_retinal_vein_occlusion",
+   "central_serous_retinopathy",
+   "chorioretinal_atrophy_coloboma",
+   "congenital_disc_abnormality",
+   "cotton_wool_spots",
+   "diabetic_retinopathy_mild",
+   "diabetic_retinopathy_moderate_severe",
+   "dragged_disc",
+   "epiretinal_membrane",
+   "fibrosis",
+   "fundus_neoplasm",
+   "glaucoma",
+   "hard_exudates",
+   "hypertensive_retinopathy",
+   "increased_cup_disc_ratio",
+   "laser_scars",
+   "macular_hole",
+   "maculopathy",
+   "myelinated_nerve_fibers",
+   "normal",
+   "optic_atrophy",
+   "optic_disc_edema",
+   "pathological_myopia",
+   "peripheral_retinal_degeneration_break",
+   "preretinal_hemorrhage",
+   "proliferative_diabetic_retinopathy",
+   "retinal_artery_occlusion",
+   "retinitis_pigmentosa",
+   "rhegmatogenous_retinal_detachment",
+   "silicone_oil_in_eye",
+   "tessellated_fundus",
+   "tortuous_vessels",
+   "vitreous_particles",
+   "vogt_koyanagi_harada_disease",
+   "yellow_white_spots_flecks"
+  ],
+  "tool_output_type": "classification",
+  "unmappable_gold_labels": []
+ },
+ "JSIEC::diagnosis_multiclass::Short": {
+  "cell": "JSIEC::diagnosis_multiclass::Short",
+  "content_type": "diagnosis_multiclass",
+  "dataset": "JSIEC",
+  "gold_mapping": {
+   "bietti_crystalline_dystrophy": "bietti crystalline dystrophy",
+   "blurred_fundus_no_pdr": "blurred fundus no pdr",
+   "blurred_fundus_suspected_pdr": "blurred fundus suspected pdr",
+   "branch_retinal_vein_occlusion": "branch retinal vein occlusion",
+   "central_retinal_vein_occlusion": "central retinal vein occlusion",
+   "central_serous_retinopathy": "central serous retinopathy",
+   "chorioretinal_atrophy_coloboma": "chorioretinal atrophy coloboma",
+   "congenital_disc_abnormality": "congenital disc abnormality",
+   "cotton_wool_spots": "cotton wool spots",
+   "diabetic_retinopathy_mild": "diabetic retinopathy mild",
+   "diabetic_retinopathy_moderate_severe": "diabetic retinopathy moderate severe",
+   "dragged_disc": "dragged disc",
+   "epiretinal_membrane": "epiretinal membrane",
+   "fibrosis": "fibrosis",
+   "fundus_neoplasm": "fundus neoplasm",
+   "glaucoma": "glaucoma",
+   "hard_exudates": "hard exudates",
+   "hypertensive_retinopathy": "hypertensive retinopathy",
+   "increased_cup_disc_ratio": "increased cup disc ratio",
+   "laser_scars": "laser scars",
+   "macular_hole": "macular hole",
+   "maculopathy": "maculopathy",
+   "myelinated_nerve_fibers": "myelinated nerve fibers",
+   "normal": "normal",
+   "optic_atrophy": "optic atrophy",
+   "optic_disc_edema": "optic disc edema",
+   "pathological_myopia": "pathological myopia",
+   "peripheral_retinal_degeneration_break": "peripheral retinal degeneration break",
+   "preretinal_hemorrhage": "preretinal hemorrhage",
+   "proliferative_diabetic_retinopathy": "proliferative diabetic retinopathy",
+   "retinal_artery_occlusion": "retinal artery occlusion",
+   "retinitis_pigmentosa": "retinitis pigmentosa",
+   "rhegmatogenous_retinal_detachment": "rhegmatogenous retinal detachment",
+   "silicone_oil_in_eye": "silicone oil in eye",
+   "tessellated_fundus": "tessellated fundus",
+   "tortuous_vessels": "tortuous vessels",
+   "vitreous_particles": "vitreous particles",
+   "vogt_koyanagi_harada_disease": "vogt koyanagi harada disease",
+   "yellow_white_spots_flecks": "yellow white spots flecks"
+  },
+  "strategy": "by_name",
+  "style": "Short",
+  "tool": "cfp_multi_class_classification_jsiec",
+  "tool_labels": [
+   "bietti_crystalline_dystrophy",
+   "blurred_fundus_no_pdr",
+   "blurred_fundus_suspected_pdr",
+   "branch_retinal_vein_occlusion",
+   "central_retinal_vein_occlusion",
+   "central_serous_retinopathy",
+   "chorioretinal_atrophy_coloboma",
+   "congenital_disc_abnormality",
+   "cotton_wool_spots",
+   "diabetic_retinopathy_mild",
+   "diabetic_retinopathy_moderate_severe",
+   "dragged_disc",
+   "epiretinal_membrane",
+   "fibrosis",
+   "fundus_neoplasm",
+   "glaucoma",
+   "hard_exudates",
+   "hypertensive_retinopathy",
+   "increased_cup_disc_ratio",
+   "laser_scars",
+   "macular_hole",
+   "maculopathy",
+   "myelinated_nerve_fibers",
+   "normal",
+   "optic_atrophy",
+   "optic_disc_edema",
+   "pathological_myopia",
+   "peripheral_retinal_degeneration_break",
+   "preretinal_hemorrhage",
+   "proliferative_diabetic_retinopathy",
+   "retinal_artery_occlusion",
+   "retinitis_pigmentosa",
+   "rhegmatogenous_retinal_detachment",
+   "silicone_oil_in_eye",
+   "tessellated_fundus",
+   "tortuous_vessels",
+   "vitreous_particles",
+   "vogt_koyanagi_harada_disease",
+   "yellow_white_spots_flecks"
+  ],
+  "tool_output_type": "classification",
+  "unmappable_gold_labels": []
+ },
+ "MURED::diagnosis_multiclass::Bin": {
+  "cell": "MURED::diagnosis_multiclass::Bin",
+  "content_type": "diagnosis_multiclass",
+  "dataset": "MURED",
+  "gold_mapping": {
+   "age_related_macular_degeneration": "age related macular degeneration",
+   "arteriosclerotic_retinopathy": "arteriosclerotic retinopathy",
+   "branch_retinal_vein_occlusion": "branch retinal vein occlusion",
+   "central_retinal_vein_occlusion": "central retinal vein occlusion",
+   "central_serous_retinopathy": "central serous retinopathy",
+   "chorioretinitis": "chorioretinitis",
+   "choroidal_neovascularization": "choroidal neovascularization",
+   "diabetic_retinopathy": "diabetic retinopathy",
+   "drusen": "drusen",
+   "hypertensive_retinopathy": "hypertensive retinopathy",
+   "increased_cup_disc_ratio": "increased cup disc ratio",
+   "laser_scars": "laser scars",
+   "media_haze": "media haze",
+   "myopia": "myopia",
+   "normal": "normal",
+   "optic_disc_edema": "optic disc edema",
+   "optic_disc_pallor": "optic disc pallor",
+   "retinitis": "retinitis",
+   "tessellated_fundus": "tessellated fundus"
+  },
+  "strategy": "ml_open",
+  "style": "Bin",
+  "threshold": {
+   "age_related_macular_degeneration": 0.667798,
+   "arteriosclerotic_retinopathy": 0.468639,
+   "branch_retinal_vein_occlusion": 0.673836,
+   "central_retinal_vein_occlusion": 0.615435,
+   "central_serous_retinopathy": 0.703753,
+   "chorioretinitis": 0.83346,
+   "choroidal_neovascularization": 0.405331,
+   "diabetic_retinopathy": 0.669205,
+   "drusen": 0.507209,
+   "hypertensive_retinopathy": 0.19498,
+   "increased_cup_disc_ratio": 0.548704,
+   "laser_scars": 0.789721,
+   "media_haze": 0.760473,
+   "myopia": 0.725551,
+   "normal": 0.730674,
+   "optic_disc_edema": 0.673729,
+   "optic_disc_pallor": 0.694613,
+   "retinitis": 0.698844,
+   "tessellated_fundus": 0.612136
+  },
+  "tool": "cfp_multi_class_classification_mured",
+  "tool_labels": [
+   "diabetic_retinopathy",
+   "media_haze",
+   "increased_cup_disc_ratio",
+   "tessellated_fundus",
+   "age_related_macular_degeneration",
+   "drusen",
+   "myopia",
+   "branch_retinal_vein_occlusion",
+   "optic_disc_pallor",
+   "central_retinal_vein_occlusion",
+   "choroidal_neovascularization",
+   "retinitis",
+   "optic_disc_edema",
+   "laser_scars",
+   "central_serous_retinopathy",
+   "hypertensive_retinopathy",
+   "arteriosclerotic_retinopathy",
+   "chorioretinitis",
+   "normal"
+  ],
+  "tool_output_type": "multilabel"
+ },
+ "MURED::diagnosis_multiclass::Multi": {
+  "cell": "MURED::diagnosis_multiclass::Multi",
+  "content_type": "diagnosis_multiclass",
+  "dataset": "MURED",
+  "gold_mapping": {
+   "age_related_macular_degeneration": "age related macular degeneration",
+   "arteriosclerotic_retinopathy": "arteriosclerotic retinopathy",
+   "branch_retinal_vein_occlusion": "branch retinal vein occlusion",
+   "central_retinal_vein_occlusion": "central retinal vein occlusion",
+   "central_serous_retinopathy": "central serous retinopathy",
+   "chorioretinitis": "chorioretinitis",
+   "choroidal_neovascularization": "choroidal neovascularization",
+   "diabetic_retinopathy": "diabetic retinopathy",
+   "drusen": "drusen",
+   "hypertensive_retinopathy": "hypertensive retinopathy",
+   "increased_cup_disc_ratio": "increased cup disc ratio",
+   "laser_scars": "laser scars",
+   "media_haze": "media haze",
+   "myopia": "myopia",
+   "normal": "normal",
+   "optic_disc_edema": "optic disc edema",
+   "optic_disc_pallor": "optic disc pallor",
+   "retinitis": "retinitis",
+   "tessellated_fundus": "tessellated fundus"
+  },
+  "strategy": "ml_open",
+  "style": "Multi",
+  "threshold": {
+   "age_related_macular_degeneration": 0.667798,
+   "arteriosclerotic_retinopathy": 0.468639,
+   "branch_retinal_vein_occlusion": 0.673836,
+   "central_retinal_vein_occlusion": 0.615435,
+   "central_serous_retinopathy": 0.703753,
+   "chorioretinitis": 0.83346,
+   "choroidal_neovascularization": 0.405331,
+   "diabetic_retinopathy": 0.669205,
+   "drusen": 0.507209,
+   "hypertensive_retinopathy": 0.19498,
+   "increased_cup_disc_ratio": 0.548704,
+   "laser_scars": 0.789721,
+   "media_haze": 0.760473,
+   "myopia": 0.725551,
+   "normal": 0.730674,
+   "optic_disc_edema": 0.673729,
+   "optic_disc_pallor": 0.694613,
+   "retinitis": 0.698844,
+   "tessellated_fundus": 0.612136
+  },
+  "tool": "cfp_multi_class_classification_mured",
+  "tool_labels": [
+   "diabetic_retinopathy",
+   "media_haze",
+   "increased_cup_disc_ratio",
+   "tessellated_fundus",
+   "age_related_macular_degeneration",
+   "drusen",
+   "myopia",
+   "branch_retinal_vein_occlusion",
+   "optic_disc_pallor",
+   "central_retinal_vein_occlusion",
+   "choroidal_neovascularization",
+   "retinitis",
+   "optic_disc_edema",
+   "laser_scars",
+   "central_serous_retinopathy",
+   "hypertensive_retinopathy",
+   "arteriosclerotic_retinopathy",
+   "chorioretinitis",
+   "normal"
+  ],
+  "tool_output_type": "multilabel"
+ },
+ "MURED::diagnosis_multiclass::Short": {
+  "cell": "MURED::diagnosis_multiclass::Short",
+  "content_type": "diagnosis_multiclass",
+  "dataset": "MURED",
+  "gold_mapping": {
+   "age_related_macular_degeneration": "age related macular degeneration",
+   "arteriosclerotic_retinopathy": "arteriosclerotic retinopathy",
+   "branch_retinal_vein_occlusion": "branch retinal vein occlusion",
+   "central_retinal_vein_occlusion": "central retinal vein occlusion",
+   "central_serous_retinopathy": "central serous retinopathy",
+   "chorioretinitis": "chorioretinitis",
+   "choroidal_neovascularization": "choroidal neovascularization",
+   "diabetic_retinopathy": "diabetic retinopathy",
+   "drusen": "drusen",
+   "hypertensive_retinopathy": "hypertensive retinopathy",
+   "increased_cup_disc_ratio": "increased cup disc ratio",
+   "laser_scars": "laser scars",
+   "media_haze": "media haze",
+   "myopia": "myopia",
+   "normal": "normal",
+   "optic_disc_edema": "optic disc edema",
+   "optic_disc_pallor": "optic disc pallor",
+   "retinitis": "retinitis",
+   "tessellated_fundus": "tessellated fundus"
+  },
+  "strategy": "ml_open",
+  "style": "Short",
+  "threshold": {
+   "age_related_macular_degeneration": 0.667798,
+   "arteriosclerotic_retinopathy": 0.468639,
+   "branch_retinal_vein_occlusion": 0.673836,
+   "central_retinal_vein_occlusion": 0.615435,
+   "central_serous_retinopathy": 0.703753,
+   "chorioretinitis": 0.83346,
+   "choroidal_neovascularization": 0.405331,
+   "diabetic_retinopathy": 0.669205,
+   "drusen": 0.507209,
+   "hypertensive_retinopathy": 0.19498,
+   "increased_cup_disc_ratio": 0.548704,
+   "laser_scars": 0.789721,
+   "media_haze": 0.760473,
+   "myopia": 0.725551,
+   "normal": 0.730674,
+   "optic_disc_edema": 0.673729,
+   "optic_disc_pallor": 0.694613,
+   "retinitis": 0.698844,
+   "tessellated_fundus": 0.612136
+  },
+  "tool": "cfp_multi_class_classification_mured",
+  "tool_labels": [
+   "diabetic_retinopathy",
+   "media_haze",
+   "increased_cup_disc_ratio",
+   "tessellated_fundus",
+   "age_related_macular_degeneration",
+   "drusen",
+   "myopia",
+   "branch_retinal_vein_occlusion",
+   "optic_disc_pallor",
+   "central_retinal_vein_occlusion",
+   "choroidal_neovascularization",
+   "retinitis",
+   "optic_disc_edema",
+   "laser_scars",
+   "central_serous_retinopathy",
+   "hypertensive_retinopathy",
+   "arteriosclerotic_retinopathy",
+   "chorioretinitis",
+   "normal"
+  ],
+  "tool_output_type": "multilabel"
+ },
+ "OCTDL::diagnosis_multiclass::Bin": {
+  "cell": "OCTDL::diagnosis_multiclass::Bin",
+  "content_type": "diagnosis_multiclass",
+  "dataset": "OCTDL",
+  "gold_mapping": {
+   "ERM": "epiretinal membrane",
+   "RAO": "retinal artery occlusion",
+   "RVO": "retinal vein occlusion",
+   "VID": "vitreomacular interface disease"
+  },
+  "strategy": "ml_open",
+  "style": "Bin",
+  "threshold": 0.5,
+  "tool": "oct_multi_disease_classification",
+  "tool_labels": [
+   "ERM",
+   "RVO",
+   "VID",
+   "RAO"
+  ],
+  "tool_output_type": "multilabel"
+ },
+ "OCTDL::diagnosis_multiclass::Multi": {
+  "cell": "OCTDL::diagnosis_multiclass::Multi",
+  "content_type": "diagnosis_multiclass",
+  "dataset": "OCTDL",
+  "gold_mapping": {
+   "ERM": "epiretinal membrane",
+   "RAO": "retinal artery occlusion",
+   "RVO": "retinal vein occlusion",
+   "VID": "vitreomacular interface disease"
+  },
+  "strategy": "ml_open",
+  "style": "Multi",
+  "threshold": 0.5,
+  "tool": "oct_multi_disease_classification",
+  "tool_labels": [
+   "ERM",
+   "RVO",
+   "VID",
+   "RAO"
+  ],
+  "tool_output_type": "multilabel"
+ },
+ "OCTDL::diagnosis_multiclass::Short": {
+  "cell": "OCTDL::diagnosis_multiclass::Short",
+  "content_type": "diagnosis_multiclass",
+  "dataset": "OCTDL",
+  "gold_mapping": {
+   "ERM": "epiretinal membrane",
+   "RAO": "retinal artery occlusion",
+   "RVO": "retinal vein occlusion",
+   "VID": "vitreomacular interface disease"
+  },
+  "strategy": "ml_open",
+  "style": "Short",
+  "threshold": 0.5,
+  "tool": "oct_multi_disease_classification",
+  "tool_labels": [
+   "ERM",
+   "RVO",
+   "VID",
+   "RAO"
+  ],
+  "tool_output_type": "multilabel"
+ },
+ "OCT_AMD::diagnosis_binary::Bin": {
+  "cell": "OCT_AMD::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "OCT_AMD",
+  "gold_mapping": {
+   "0": "normal",
+   "1": "age-related macular degeneration"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "oct_amd_classification",
+  "tool_labels": [
+   "normal",
+   "amd"
+  ],
+  "tool_output_type": "classification"
+ },
+ "OCT_AMD::diagnosis_binary::Short": {
+  "cell": "OCT_AMD::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "OCT_AMD",
+  "gold_mapping": {
+   "0": "normal",
+   "1": "age-related macular degeneration"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "oct_amd_classification",
+  "tool_labels": [
+   "normal",
+   "amd"
+  ],
+  "tool_output_type": "classification"
+ },
+ "OCT_AMD_OOD::diagnosis_binary::Bin": {
+  "cell": "OCT_AMD_OOD::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "OCT_AMD_OOD",
+  "gold_mapping": {
+   "0": "normal",
+   "1": "age-related macular degeneration"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "oct_amd_classification",
+  "tool_labels": [
+   "normal",
+   "amd"
+  ],
+  "tool_output_type": "classification"
+ },
+ "OCT_AMD_OOD::diagnosis_binary::Short": {
+  "cell": "OCT_AMD_OOD::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "OCT_AMD_OOD",
+  "gold_mapping": {
+   "0": "normal",
+   "1": "age-related macular degeneration"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "oct_amd_classification",
+  "tool_labels": [
+   "normal",
+   "amd"
+  ],
+  "tool_output_type": "classification"
+ },
+ "OCT_AMD_severity::severity::Bin": {
+  "bin_cutoff_index": 2,
+  "cell": "OCT_AMD_severity::severity::Bin",
+  "content_type": "severity",
+  "dataset": "OCT_AMD_severity",
+  "gold_mapping": {
+   "0": "normal",
+   "1": "early age-related macular degeneration",
+   "2": "intermediate age-related macular degeneration",
+   "3": "late age-related macular degeneration"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "oct_amd_severity_grading",
+  "tool_labels": [
+   "normal",
+   "early_amd",
+   "intermediate_amd",
+   "late_amd"
+  ],
+  "tool_output_type": "classification"
+ },
+ "OCT_AMD_severity::severity::Ord": {
+  "cell": "OCT_AMD_severity::severity::Ord",
+  "content_type": "severity",
+  "dataset": "OCT_AMD_severity",
+  "gold_mapping": {
+   "0": "normal",
+   "1": "early age-related macular degeneration",
+   "2": "intermediate age-related macular degeneration",
+   "3": "late age-related macular degeneration"
+  },
+  "strategy": "by_index",
+  "style": "Ord",
+  "tool": "oct_amd_severity_grading",
+  "tool_labels": [
+   "normal",
+   "early_amd",
+   "intermediate_amd",
+   "late_amd"
+  ],
+  "tool_output_type": "classification"
+ },
+ "OCT_AMD_severity::severity::Short": {
+  "cell": "OCT_AMD_severity::severity::Short",
+  "content_type": "severity",
+  "dataset": "OCT_AMD_severity",
+  "gold_mapping": {
+   "0": "normal",
+   "1": "early age-related macular degeneration",
+   "2": "intermediate age-related macular degeneration",
+   "3": "late age-related macular degeneration"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "oct_amd_severity_grading",
+  "tool_labels": [
+   "normal",
+   "early_amd",
+   "intermediate_amd",
+   "late_amd"
+  ],
+  "tool_output_type": "classification"
+ },
+ "OCT_DR::diagnosis_binary::Bin": {
+  "cell": "OCT_DR::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "OCT_DR",
+  "gold_mapping": {
+   "0": "no vision-threatening diabetic retinopathy",
+   "1": "vision-threatening diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "oct_dr_classification",
+  "tool_labels": [
+   "non_vtdr",
+   "vtdr"
+  ],
+  "tool_output_type": "classification"
+ },
+ "OCT_DR::diagnosis_binary::Short": {
+  "cell": "OCT_DR::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "OCT_DR",
+  "gold_mapping": {
+   "0": "no vision-threatening diabetic retinopathy",
+   "1": "vision-threatening diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "oct_dr_classification",
+  "tool_labels": [
+   "non_vtdr",
+   "vtdr"
+  ],
+  "tool_output_type": "classification"
+ },
+ "OCT_DR_OOD::diagnosis_binary::Bin": {
+  "cell": "OCT_DR_OOD::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "OCT_DR_OOD",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "oct_dr_classification",
+  "tool_labels": [
+   "non_vtdr",
+   "vtdr"
+  ],
+  "tool_output_type": "classification"
+ },
+ "OCT_DR_OOD::diagnosis_binary::Short": {
+  "cell": "OCT_DR_OOD::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "OCT_DR_OOD",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "oct_dr_classification",
+  "tool_labels": [
+   "non_vtdr",
+   "vtdr"
+  ],
+  "tool_output_type": "classification"
+ },
+ "OCT_Glaucoma::diagnosis_binary::Bin": {
+  "cell": "OCT_Glaucoma::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "OCT_Glaucoma",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "oct_glaucoma_classification",
+  "tool_labels": [
+   "no_glaucoma",
+   "glaucoma"
+  ],
+  "tool_output_type": "classification"
+ },
+ "OCT_Glaucoma::diagnosis_binary::Short": {
+  "cell": "OCT_Glaucoma::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "OCT_Glaucoma",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "oct_glaucoma_classification",
+  "tool_labels": [
+   "no_glaucoma",
+   "glaucoma"
+  ],
+  "tool_output_type": "classification"
+ },
+ "OCT_glaucoma_detection::diagnosis_binary::Bin": {
+  "cell": "OCT_glaucoma_detection::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "OCT_glaucoma_detection",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "oct_glaucoma_classification",
+  "tool_labels": [
+   "no_glaucoma",
+   "glaucoma"
+  ],
+  "tool_output_type": "classification"
+ },
+ "OCT_glaucoma_detection::diagnosis_binary::Short": {
+  "cell": "OCT_glaucoma_detection::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "OCT_glaucoma_detection",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "oct_glaucoma_classification",
+  "tool_labels": [
+   "no_glaucoma",
+   "glaucoma"
+  ],
+  "tool_output_type": "classification"
+ },
+ "ODIR-5k::diagnosis_multiclass::Bin": {
+  "cell": "ODIR-5k::diagnosis_multiclass::Bin",
+  "content_type": "diagnosis_multiclass",
+  "dataset": "ODIR-5k",
+  "gold_mapping": {
+   "age_related_macular_degeneration": "age related macular degeneration",
+   "cataract": "cataract",
+   "diabetic_retinopathy": "diabetic retinopathy",
+   "glaucoma": "glaucoma",
+   "hypertensive_retinopathy": "hypertensive retinopathy",
+   "normal": "normal",
+   "pathological_myopia": "pathological myopia"
+  },
+  "strategy": "by_name",
+  "style": "Bin",
+  "tool": "cfp_multi_class_classification_odir5k",
+  "tool_labels": [
+   "age_related_macular_degeneration",
+   "cataract",
+   "diabetic_retinopathy",
+   "glaucoma",
+   "hypertensive_retinopathy",
+   "normal",
+   "other",
+   "pathological_myopia"
+  ],
+  "tool_output_type": "classification",
+  "unmappable_gold_labels": []
+ },
+ "ODIR-5k::diagnosis_multiclass::MCQ": {
+  "cell": "ODIR-5k::diagnosis_multiclass::MCQ",
+  "content_type": "diagnosis_multiclass",
+  "dataset": "ODIR-5k",
+  "gold_mapping": {
+   "age_related_macular_degeneration": "age related macular degeneration",
+   "cataract": "cataract",
+   "diabetic_retinopathy": "diabetic retinopathy",
+   "glaucoma": "glaucoma",
+   "hypertensive_retinopathy": "hypertensive retinopathy",
+   "normal": "normal",
+   "pathological_myopia": "pathological myopia"
+  },
+  "strategy": "by_name",
+  "style": "MCQ",
+  "tool": "cfp_multi_class_classification_odir5k",
+  "tool_labels": [
+   "age_related_macular_degeneration",
+   "cataract",
+   "diabetic_retinopathy",
+   "glaucoma",
+   "hypertensive_retinopathy",
+   "normal",
+   "other",
+   "pathological_myopia"
+  ],
+  "tool_output_type": "classification",
+  "unmappable_gold_labels": []
+ },
+ "ODIR-5k::diagnosis_multiclass::Short": {
+  "cell": "ODIR-5k::diagnosis_multiclass::Short",
+  "content_type": "diagnosis_multiclass",
+  "dataset": "ODIR-5k",
+  "gold_mapping": {
+   "age_related_macular_degeneration": "age related macular degeneration",
+   "cataract": "cataract",
+   "diabetic_retinopathy": "diabetic retinopathy",
+   "glaucoma": "glaucoma",
+   "hypertensive_retinopathy": "hypertensive retinopathy",
+   "normal": "normal",
+   "pathological_myopia": "pathological myopia"
+  },
+  "strategy": "by_name",
+  "style": "Short",
+  "tool": "cfp_multi_class_classification_odir5k",
+  "tool_labels": [
+   "age_related_macular_degeneration",
+   "cataract",
+   "diabetic_retinopathy",
+   "glaucoma",
+   "hypertensive_retinopathy",
+   "normal",
+   "other",
+   "pathological_myopia"
+  ],
+  "tool_output_type": "classification",
+  "unmappable_gold_labels": []
+ },
+ "OOD::modality_id::Bin": {
+  "cell": "OOD::modality_id::Bin",
+  "content_type": "modality_id",
+  "dataset": "OOD",
+  "gold_mapping": {
+   "CFP": "CFP",
+   "OCT": "OCT",
+   "RNFLT": "RNFLT",
+   "SLO": "SLO"
+  },
+  "strategy": "by_name",
+  "style": "Bin",
+  "tool": "modality_detection",
+  "tool_labels": [
+   "CFP",
+   "OCT",
+   "SLO",
+   "RNFLT"
+  ],
+  "tool_output_type": "classification",
+  "unmappable_gold_labels": []
+ },
+ "OOD::modality_id::MCQ": {
+  "cell": "OOD::modality_id::MCQ",
+  "content_type": "modality_id",
+  "dataset": "OOD",
+  "gold_mapping": {
+   "CFP": "CFP",
+   "OCT": "OCT",
+   "RNFLT": "RNFLT",
+   "SLO": "SLO"
+  },
+  "strategy": "by_name",
+  "style": "MCQ",
+  "tool": "modality_detection",
+  "tool_labels": [
+   "CFP",
+   "OCT",
+   "SLO",
+   "RNFLT"
+  ],
+  "tool_output_type": "classification",
+  "unmappable_gold_labels": []
+ },
+ "OOD::modality_id::Short": {
+  "cell": "OOD::modality_id::Short",
+  "content_type": "modality_id",
+  "dataset": "OOD",
+  "gold_mapping": {
+   "CFP": "CFP",
+   "OCT": "OCT",
+   "RNFLT": "RNFLT",
+   "SLO": "SLO"
+  },
+  "strategy": "by_name",
+  "style": "Short",
+  "tool": "modality_detection",
+  "tool_labels": [
+   "CFP",
+   "OCT",
+   "SLO",
+   "RNFLT"
+  ],
+  "tool_output_type": "classification",
+  "unmappable_gold_labels": []
+ },
+ "PAPILA::diagnosis_binary::Bin": {
+  "cell": "PAPILA::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "PAPILA",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "cfp_glaucoma_classification",
+  "tool_labels": [
+   "non_glaucomatous",
+   "glaucomatous_or_suspect"
+  ],
+  "tool_output_type": "classification"
+ },
+ "PAPILA::diagnosis_binary::Short": {
+  "cell": "PAPILA::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "PAPILA",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "cfp_glaucoma_classification",
+  "tool_labels": [
+   "non_glaucomatous",
+   "glaucomatous_or_suspect"
+  ],
+  "tool_output_type": "classification"
+ },
+ "RFMiD::diagnosis_multiclass::Bin": {
+  "cell": "RFMiD::diagnosis_multiclass::Bin",
+  "content_type": "diagnosis_multiclass",
+  "dataset": "RFMiD",
+  "gold_mapping": {
+   "age_related_macular_degeneration": "age related macular degeneration",
+   "anterior_ischemic_optic_neuropathy": "anterior ischemic optic neuropathy",
+   "asteroid_hyalosis": "asteroid hyalosis",
+   "branch_retinal_vein_occlusion": "branch retinal vein occlusion",
+   "central_retinal_vein_occlusion": "central retinal vein occlusion",
+   "central_serous_retinopathy": "central serous retinopathy",
+   "chorioretinitis": "chorioretinitis",
+   "diabetic_retinopathy": "diabetic retinopathy",
+   "drusen": "drusen",
+   "epiretinal_membrane": "epiretinal membrane",
+   "exudation": "exudation",
+   "increased_cup_disc_ratio": "increased cup disc ratio",
+   "laser_scars": "laser scars",
+   "macular_hole": "macular hole",
+   "macular_scar": "macular scar",
+   "media_haze": "media haze",
+   "myopia": "myopia",
+   "normal": "normal",
+   "optic_disc_edema": "optic disc edema",
+   "optic_disc_pallor": "optic disc pallor",
+   "parafoveal_telangiectasia": "parafoveal telangiectasia",
+   "retinal_pigment_epithelium_changes": "retinal pigment epithelium changes",
+   "retinal_traction": "retinal traction",
+   "retinitis": "retinitis",
+   "tessellated_fundus": "tessellated fundus"
+  },
+  "strategy": "ml_open",
+  "style": "Bin",
+  "threshold": {
+   "age_related_macular_degeneration": 0.812719,
+   "anterior_ischemic_optic_neuropathy": 0.73659,
+   "asteroid_hyalosis": 0.924415,
+   "branch_retinal_vein_occlusion": 0.92164,
+   "central_retinal_vein_occlusion": 0.941331,
+   "central_serous_retinopathy": 0.478666,
+   "chorioretinitis": 0.494438,
+   "diabetic_retinopathy": 0.922062,
+   "drusen": 0.627609,
+   "epiretinal_membrane": 0.303629,
+   "exudation": 0.4542,
+   "increased_cup_disc_ratio": 0.694095,
+   "laser_scars": 0.90813,
+   "macular_hole": 0.492669,
+   "macular_scar": 0.132852,
+   "media_haze": 0.393152,
+   "myopia": 0.921216,
+   "normal": 0.594963,
+   "optic_disc_edema": 0.758689,
+   "optic_disc_pallor": 0.720467,
+   "parafoveal_telangiectasia": 0.860604,
+   "retinal_pigment_epithelium_changes": 0.349644,
+   "retinal_traction": 0.973342,
+   "retinitis": 0.504665,
+   "tessellated_fundus": 0.889529
+  },
+  "tool": "cfp_multi_class_classification_rfmid",
+  "tool_labels": [
+   "diabetic_retinopathy",
+   "age_related_macular_degeneration",
+   "media_haze",
+   "drusen",
+   "myopia",
+   "branch_retinal_vein_occlusion",
+   "tessellated_fundus",
+   "epiretinal_membrane",
+   "laser_scars",
+   "macular_scar",
+   "central_serous_retinopathy",
+   "increased_cup_disc_ratio",
+   "central_retinal_vein_occlusion",
+   "asteroid_hyalosis",
+   "optic_disc_pallor",
+   "optic_disc_edema",
+   "anterior_ischemic_optic_neuropathy",
+   "parafoveal_telangiectasia",
+   "retinal_traction",
+   "retinitis",
+   "chorioretinitis",
+   "exudation",
+   "retinal_pigment_epithelium_changes",
+   "macular_hole",
+   "normal"
+  ],
+  "tool_output_type": "multilabel"
+ },
+ "RFMiD::diagnosis_multiclass::Multi": {
+  "cell": "RFMiD::diagnosis_multiclass::Multi",
+  "content_type": "diagnosis_multiclass",
+  "dataset": "RFMiD",
+  "gold_mapping": {
+   "age_related_macular_degeneration": "age related macular degeneration",
+   "anterior_ischemic_optic_neuropathy": "anterior ischemic optic neuropathy",
+   "asteroid_hyalosis": "asteroid hyalosis",
+   "branch_retinal_vein_occlusion": "branch retinal vein occlusion",
+   "central_retinal_vein_occlusion": "central retinal vein occlusion",
+   "central_serous_retinopathy": "central serous retinopathy",
+   "chorioretinitis": "chorioretinitis",
+   "diabetic_retinopathy": "diabetic retinopathy",
+   "drusen": "drusen",
+   "epiretinal_membrane": "epiretinal membrane",
+   "exudation": "exudation",
+   "increased_cup_disc_ratio": "increased cup disc ratio",
+   "laser_scars": "laser scars",
+   "macular_hole": "macular hole",
+   "macular_scar": "macular scar",
+   "media_haze": "media haze",
+   "myopia": "myopia",
+   "normal": "normal",
+   "optic_disc_edema": "optic disc edema",
+   "optic_disc_pallor": "optic disc pallor",
+   "parafoveal_telangiectasia": "parafoveal telangiectasia",
+   "retinal_pigment_epithelium_changes": "retinal pigment epithelium changes",
+   "retinal_traction": "retinal traction",
+   "retinitis": "retinitis",
+   "tessellated_fundus": "tessellated fundus"
+  },
+  "strategy": "ml_open",
+  "style": "Multi",
+  "threshold": {
+   "age_related_macular_degeneration": 0.812719,
+   "anterior_ischemic_optic_neuropathy": 0.73659,
+   "asteroid_hyalosis": 0.924415,
+   "branch_retinal_vein_occlusion": 0.92164,
+   "central_retinal_vein_occlusion": 0.941331,
+   "central_serous_retinopathy": 0.478666,
+   "chorioretinitis": 0.494438,
+   "diabetic_retinopathy": 0.922062,
+   "drusen": 0.627609,
+   "epiretinal_membrane": 0.303629,
+   "exudation": 0.4542,
+   "increased_cup_disc_ratio": 0.694095,
+   "laser_scars": 0.90813,
+   "macular_hole": 0.492669,
+   "macular_scar": 0.132852,
+   "media_haze": 0.393152,
+   "myopia": 0.921216,
+   "normal": 0.594963,
+   "optic_disc_edema": 0.758689,
+   "optic_disc_pallor": 0.720467,
+   "parafoveal_telangiectasia": 0.860604,
+   "retinal_pigment_epithelium_changes": 0.349644,
+   "retinal_traction": 0.973342,
+   "retinitis": 0.504665,
+   "tessellated_fundus": 0.889529
+  },
+  "tool": "cfp_multi_class_classification_rfmid",
+  "tool_labels": [
+   "diabetic_retinopathy",
+   "age_related_macular_degeneration",
+   "media_haze",
+   "drusen",
+   "myopia",
+   "branch_retinal_vein_occlusion",
+   "tessellated_fundus",
+   "epiretinal_membrane",
+   "laser_scars",
+   "macular_scar",
+   "central_serous_retinopathy",
+   "increased_cup_disc_ratio",
+   "central_retinal_vein_occlusion",
+   "asteroid_hyalosis",
+   "optic_disc_pallor",
+   "optic_disc_edema",
+   "anterior_ischemic_optic_neuropathy",
+   "parafoveal_telangiectasia",
+   "retinal_traction",
+   "retinitis",
+   "chorioretinitis",
+   "exudation",
+   "retinal_pigment_epithelium_changes",
+   "macular_hole",
+   "normal"
+  ],
+  "tool_output_type": "multilabel"
+ },
+ "RFMiD::diagnosis_multiclass::Short": {
+  "cell": "RFMiD::diagnosis_multiclass::Short",
+  "content_type": "diagnosis_multiclass",
+  "dataset": "RFMiD",
+  "gold_mapping": {
+   "age_related_macular_degeneration": "age related macular degeneration",
+   "anterior_ischemic_optic_neuropathy": "anterior ischemic optic neuropathy",
+   "asteroid_hyalosis": "asteroid hyalosis",
+   "branch_retinal_vein_occlusion": "branch retinal vein occlusion",
+   "central_retinal_vein_occlusion": "central retinal vein occlusion",
+   "central_serous_retinopathy": "central serous retinopathy",
+   "chorioretinitis": "chorioretinitis",
+   "diabetic_retinopathy": "diabetic retinopathy",
+   "drusen": "drusen",
+   "epiretinal_membrane": "epiretinal membrane",
+   "exudation": "exudation",
+   "increased_cup_disc_ratio": "increased cup disc ratio",
+   "laser_scars": "laser scars",
+   "macular_hole": "macular hole",
+   "macular_scar": "macular scar",
+   "media_haze": "media haze",
+   "myopia": "myopia",
+   "normal": "normal",
+   "optic_disc_edema": "optic disc edema",
+   "optic_disc_pallor": "optic disc pallor",
+   "parafoveal_telangiectasia": "parafoveal telangiectasia",
+   "retinal_pigment_epithelium_changes": "retinal pigment epithelium changes",
+   "retinal_traction": "retinal traction",
+   "retinitis": "retinitis",
+   "tessellated_fundus": "tessellated fundus"
+  },
+  "strategy": "ml_open",
+  "style": "Short",
+  "threshold": {
+   "age_related_macular_degeneration": 0.812719,
+   "anterior_ischemic_optic_neuropathy": 0.73659,
+   "asteroid_hyalosis": 0.924415,
+   "branch_retinal_vein_occlusion": 0.92164,
+   "central_retinal_vein_occlusion": 0.941331,
+   "central_serous_retinopathy": 0.478666,
+   "chorioretinitis": 0.494438,
+   "diabetic_retinopathy": 0.922062,
+   "drusen": 0.627609,
+   "epiretinal_membrane": 0.303629,
+   "exudation": 0.4542,
+   "increased_cup_disc_ratio": 0.694095,
+   "laser_scars": 0.90813,
+   "macular_hole": 0.492669,
+   "macular_scar": 0.132852,
+   "media_haze": 0.393152,
+   "myopia": 0.921216,
+   "normal": 0.594963,
+   "optic_disc_edema": 0.758689,
+   "optic_disc_pallor": 0.720467,
+   "parafoveal_telangiectasia": 0.860604,
+   "retinal_pigment_epithelium_changes": 0.349644,
+   "retinal_traction": 0.973342,
+   "retinitis": 0.504665,
+   "tessellated_fundus": 0.889529
+  },
+  "tool": "cfp_multi_class_classification_rfmid",
+  "tool_labels": [
+   "diabetic_retinopathy",
+   "age_related_macular_degeneration",
+   "media_haze",
+   "drusen",
+   "myopia",
+   "branch_retinal_vein_occlusion",
+   "tessellated_fundus",
+   "epiretinal_membrane",
+   "laser_scars",
+   "macular_scar",
+   "central_serous_retinopathy",
+   "increased_cup_disc_ratio",
+   "central_retinal_vein_occlusion",
+   "asteroid_hyalosis",
+   "optic_disc_pallor",
+   "optic_disc_edema",
+   "anterior_ischemic_optic_neuropathy",
+   "parafoveal_telangiectasia",
+   "retinal_traction",
+   "retinitis",
+   "chorioretinitis",
+   "exudation",
+   "retinal_pigment_epithelium_changes",
+   "macular_hole",
+   "normal"
+  ],
+  "tool_output_type": "multilabel"
+ },
+ "RIM_ONE_r2::diagnosis_binary::Bin": {
+  "cell": "RIM_ONE_r2::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "RIM_ONE_r2",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma or suspect"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "cfp_glaucoma_classification",
+  "tool_labels": [
+   "non_glaucomatous",
+   "glaucomatous_or_suspect"
+  ],
+  "tool_output_type": "classification"
+ },
+ "RIM_ONE_r2::diagnosis_binary::Short": {
+  "cell": "RIM_ONE_r2::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "RIM_ONE_r2",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma or suspect"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "cfp_glaucoma_classification",
+  "tool_labels": [
+   "non_glaucomatous",
+   "glaucomatous_or_suspect"
+  ],
+  "tool_output_type": "classification"
+ },
+ "RIM_ONE_r3::diagnosis_binary::Bin": {
+  "cell": "RIM_ONE_r3::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "RIM_ONE_r3",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "cfp_glaucoma_classification",
+  "tool_labels": [
+   "non_glaucomatous",
+   "glaucomatous_or_suspect"
+  ],
+  "tool_output_type": "classification"
+ },
+ "RIM_ONE_r3::diagnosis_binary::Short": {
+  "cell": "RIM_ONE_r3::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "RIM_ONE_r3",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "cfp_glaucoma_classification",
+  "tool_labels": [
+   "non_glaucomatous",
+   "glaucomatous_or_suspect"
+  ],
+  "tool_output_type": "classification"
+ },
+ "RNFLT_Glaucoma::diagnosis_binary::Bin": {
+  "cell": "RNFLT_Glaucoma::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "RNFLT_Glaucoma",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "referable glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "rnflt_glaucoma_classification",
+  "tool_labels": [
+   "no_glaucoma",
+   "referable_glaucoma"
+  ],
+  "tool_output_type": "classification"
+ },
+ "RNFLT_Glaucoma::diagnosis_binary::Short": {
+  "cell": "RNFLT_Glaucoma::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "RNFLT_Glaucoma",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "referable glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "rnflt_glaucoma_classification",
+  "tool_labels": [
+   "no_glaucoma",
+   "referable_glaucoma"
+  ],
+  "tool_output_type": "classification"
+ },
+ "RNFLT_age::demographic::MCQ": {
+  "cell": "RNFLT_age::demographic::MCQ",
+  "content_type": "demographic",
+  "dataset": "RNFLT_age",
+  "strategy": "regression",
+  "style": "MCQ",
+  "tool": "rnflt_age_regression",
+  "tool_output_type": "regression",
+  "unit": "years"
+ },
+ "RNFLT_age::demographic::Ord": {
+  "cell": "RNFLT_age::demographic::Ord",
+  "content_type": "demographic",
+  "dataset": "RNFLT_age",
+  "strategy": "regression",
+  "style": "Ord",
+  "tool": "rnflt_age_regression",
+  "tool_output_type": "regression",
+  "unit": "years"
+ },
+ "RNFLT_age::demographic::Short": {
+  "cell": "RNFLT_age::demographic::Short",
+  "content_type": "demographic",
+  "dataset": "RNFLT_age",
+  "strategy": "regression",
+  "style": "Short",
+  "tool": "rnflt_age_regression",
+  "tool_output_type": "regression",
+  "unit": "years"
+ },
+ "RNFLT_race::demographic::MCQ": {
+  "cell": "RNFLT_race::demographic::MCQ",
+  "content_type": "demographic",
+  "dataset": "RNFLT_race",
+  "gold_mapping": {
+   "0": "Asian",
+   "1": "Black",
+   "2": "White"
+  },
+  "strategy": "by_index",
+  "style": "MCQ",
+  "tool": "rnflt_race_classification",
+  "tool_labels": [
+   "asian",
+   "black",
+   "white"
+  ],
+  "tool_output_type": "classification"
+ },
+ "RNFLT_race::demographic::Short": {
+  "cell": "RNFLT_race::demographic::Short",
+  "content_type": "demographic",
+  "dataset": "RNFLT_race",
+  "gold_mapping": {
+   "0": "Asian",
+   "1": "Black",
+   "2": "White"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "rnflt_race_classification",
+  "tool_labels": [
+   "asian",
+   "black",
+   "white"
+  ],
+  "tool_output_type": "classification"
+ },
+ "RNFLT_sex::demographic::Bin": {
+  "cell": "RNFLT_sex::demographic::Bin",
+  "content_type": "demographic",
+  "dataset": "RNFLT_sex",
+  "gold_mapping": {
+   "0": "female",
+   "1": "male"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "rnflt_sex_classification",
+  "tool_labels": [
+   "female",
+   "male"
+  ],
+  "tool_output_type": "classification"
+ },
+ "RNFLT_sex::demographic::MCQ": {
+  "cell": "RNFLT_sex::demographic::MCQ",
+  "content_type": "demographic",
+  "dataset": "RNFLT_sex",
+  "gold_mapping": {
+   "0": "female",
+   "1": "male"
+  },
+  "strategy": "by_index",
+  "style": "MCQ",
+  "tool": "rnflt_sex_classification",
+  "tool_labels": [
+   "female",
+   "male"
+  ],
+  "tool_output_type": "classification"
+ },
+ "RNFLT_sex::demographic::Short": {
+  "cell": "RNFLT_sex::demographic::Short",
+  "content_type": "demographic",
+  "dataset": "RNFLT_sex",
+  "gold_mapping": {
+   "0": "female",
+   "1": "male"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "rnflt_sex_classification",
+  "tool_labels": [
+   "female",
+   "male"
+  ],
+  "tool_output_type": "classification"
+ },
+ "SLO_AMD::diagnosis_binary::Bin": {
+  "cell": "SLO_AMD::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "SLO_AMD",
+  "gold_mapping": {
+   "0": "normal",
+   "1": "age-related macular degeneration"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "slo_amd_classification",
+  "tool_labels": [
+   "normal",
+   "amd"
+  ],
+  "tool_output_type": "classification"
+ },
+ "SLO_AMD::diagnosis_binary::Short": {
+  "cell": "SLO_AMD::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "SLO_AMD",
+  "gold_mapping": {
+   "0": "normal",
+   "1": "age-related macular degeneration"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "slo_amd_classification",
+  "tool_labels": [
+   "normal",
+   "amd"
+  ],
+  "tool_output_type": "classification"
+ },
+ "SLO_AMD_severity::severity::Bin": {
+  "bin_cutoff_index": 2,
+  "cell": "SLO_AMD_severity::severity::Bin",
+  "content_type": "severity",
+  "dataset": "SLO_AMD_severity",
+  "gold_mapping": {
+   "0": "normal",
+   "1": "early age-related macular degeneration",
+   "2": "intermediate age-related macular degeneration",
+   "3": "late age-related macular degeneration"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "slo_amd_severity_grading",
+  "tool_labels": [
+   "normal",
+   "early_amd",
+   "intermediate_amd",
+   "late_amd"
+  ],
+  "tool_output_type": "classification"
+ },
+ "SLO_AMD_severity::severity::Ord": {
+  "cell": "SLO_AMD_severity::severity::Ord",
+  "content_type": "severity",
+  "dataset": "SLO_AMD_severity",
+  "gold_mapping": {
+   "0": "normal",
+   "1": "early age-related macular degeneration",
+   "2": "intermediate age-related macular degeneration",
+   "3": "late age-related macular degeneration"
+  },
+  "strategy": "by_index",
+  "style": "Ord",
+  "tool": "slo_amd_severity_grading",
+  "tool_labels": [
+   "normal",
+   "early_amd",
+   "intermediate_amd",
+   "late_amd"
+  ],
+  "tool_output_type": "classification"
+ },
+ "SLO_AMD_severity::severity::Short": {
+  "cell": "SLO_AMD_severity::severity::Short",
+  "content_type": "severity",
+  "dataset": "SLO_AMD_severity",
+  "gold_mapping": {
+   "0": "normal",
+   "1": "early age-related macular degeneration",
+   "2": "intermediate age-related macular degeneration",
+   "3": "late age-related macular degeneration"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "slo_amd_severity_grading",
+  "tool_labels": [
+   "normal",
+   "early_amd",
+   "intermediate_amd",
+   "late_amd"
+  ],
+  "tool_output_type": "classification"
+ },
+ "SLO_DR::diagnosis_binary::Bin": {
+  "cell": "SLO_DR::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "SLO_DR",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "slo_dr_classification",
+  "tool_labels": [
+   "no_dr",
+   "dr"
+  ],
+  "tool_output_type": "classification"
+ },
+ "SLO_DR::diagnosis_binary::Short": {
+  "cell": "SLO_DR::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "SLO_DR",
+  "gold_mapping": {
+   "0": "no diabetic retinopathy",
+   "1": "diabetic retinopathy"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "slo_dr_classification",
+  "tool_labels": [
+   "no_dr",
+   "dr"
+  ],
+  "tool_output_type": "classification"
+ },
+ "SLO_Glaucoma::diagnosis_binary::Bin": {
+  "cell": "SLO_Glaucoma::diagnosis_binary::Bin",
+  "content_type": "diagnosis_binary",
+  "dataset": "SLO_Glaucoma",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "slo_glaucoma_classification",
+  "tool_labels": [
+   "no_glaucoma",
+   "glaucoma"
+  ],
+  "tool_output_type": "classification"
+ },
+ "SLO_Glaucoma::diagnosis_binary::Short": {
+  "cell": "SLO_Glaucoma::diagnosis_binary::Short",
+  "content_type": "diagnosis_binary",
+  "dataset": "SLO_Glaucoma",
+  "gold_mapping": {
+   "0": "no glaucoma",
+   "1": "glaucoma"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "slo_glaucoma_classification",
+  "tool_labels": [
+   "no_glaucoma",
+   "glaucoma"
+  ],
+  "tool_output_type": "classification"
+ },
+ "SLO_age::demographic::MCQ": {
+  "cell": "SLO_age::demographic::MCQ",
+  "content_type": "demographic",
+  "dataset": "SLO_age",
+  "strategy": "regression",
+  "style": "MCQ",
+  "tool": "slo_age_regression",
+  "tool_output_type": "regression",
+  "unit": "years"
+ },
+ "SLO_age::demographic::Ord": {
+  "cell": "SLO_age::demographic::Ord",
+  "content_type": "demographic",
+  "dataset": "SLO_age",
+  "strategy": "regression",
+  "style": "Ord",
+  "tool": "slo_age_regression",
+  "tool_output_type": "regression",
+  "unit": "years"
+ },
+ "SLO_age::demographic::Short": {
+  "cell": "SLO_age::demographic::Short",
+  "content_type": "demographic",
+  "dataset": "SLO_age",
+  "strategy": "regression",
+  "style": "Short",
+  "tool": "slo_age_regression",
+  "tool_output_type": "regression",
+  "unit": "years"
+ },
+ "SLO_race::demographic::MCQ": {
+  "cell": "SLO_race::demographic::MCQ",
+  "content_type": "demographic",
+  "dataset": "SLO_race",
+  "gold_mapping": {
+   "0": "Asian",
+   "1": "Black",
+   "2": "White"
+  },
+  "strategy": "by_index",
+  "style": "MCQ",
+  "tool": "slo_race_classification",
+  "tool_labels": [
+   "asian",
+   "black",
+   "white"
+  ],
+  "tool_output_type": "classification"
+ },
+ "SLO_race::demographic::Short": {
+  "cell": "SLO_race::demographic::Short",
+  "content_type": "demographic",
+  "dataset": "SLO_race",
+  "gold_mapping": {
+   "0": "Asian",
+   "1": "Black",
+   "2": "White"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "slo_race_classification",
+  "tool_labels": [
+   "asian",
+   "black",
+   "white"
+  ],
+  "tool_output_type": "classification"
+ },
+ "SLO_sex::demographic::Bin": {
+  "cell": "SLO_sex::demographic::Bin",
+  "content_type": "demographic",
+  "dataset": "SLO_sex",
+  "gold_mapping": {
+   "0": "female",
+   "1": "male"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "slo_sex_classification",
+  "tool_labels": [
+   "female",
+   "male"
+  ],
+  "tool_output_type": "classification"
+ },
+ "SLO_sex::demographic::MCQ": {
+  "cell": "SLO_sex::demographic::MCQ",
+  "content_type": "demographic",
+  "dataset": "SLO_sex",
+  "gold_mapping": {
+   "0": "female",
+   "1": "male"
+  },
+  "strategy": "by_index",
+  "style": "MCQ",
+  "tool": "slo_sex_classification",
+  "tool_labels": [
+   "female",
+   "male"
+  ],
+  "tool_output_type": "classification"
+ },
+ "SLO_sex::demographic::Short": {
+  "cell": "SLO_sex::demographic::Short",
+  "content_type": "demographic",
+  "dataset": "SLO_sex",
+  "gold_mapping": {
+   "0": "female",
+   "1": "male"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "slo_sex_classification",
+  "tool_labels": [
+   "female",
+   "male"
+  ],
+  "tool_output_type": "classification"
+ },
+ "UKB_age_cfp::demographic::MCQ": {
+  "cell": "UKB_age_cfp::demographic::MCQ",
+  "content_type": "demographic",
+  "dataset": "UKB_age_cfp",
+  "strategy": "regression",
+  "style": "MCQ",
+  "tool": "cfp_age_regression",
+  "tool_output_type": "regression",
+  "unit": "years"
+ },
+ "UKB_age_cfp::demographic::Ord": {
+  "cell": "UKB_age_cfp::demographic::Ord",
+  "content_type": "demographic",
+  "dataset": "UKB_age_cfp",
+  "strategy": "regression",
+  "style": "Ord",
+  "tool": "cfp_age_regression",
+  "tool_output_type": "regression",
+  "unit": "years"
+ },
+ "UKB_age_cfp::demographic::Short": {
+  "cell": "UKB_age_cfp::demographic::Short",
+  "content_type": "demographic",
+  "dataset": "UKB_age_cfp",
+  "strategy": "regression",
+  "style": "Short",
+  "tool": "cfp_age_regression",
+  "tool_output_type": "regression",
+  "unit": "years"
+ },
+ "UKB_age_oct::demographic::MCQ": {
+  "cell": "UKB_age_oct::demographic::MCQ",
+  "content_type": "demographic",
+  "dataset": "UKB_age_oct",
+  "strategy": "regression",
+  "style": "MCQ",
+  "tool": "oct_age_regression",
+  "tool_output_type": "regression",
+  "unit": "years"
+ },
+ "UKB_age_oct::demographic::Ord": {
+  "cell": "UKB_age_oct::demographic::Ord",
+  "content_type": "demographic",
+  "dataset": "UKB_age_oct",
+  "strategy": "regression",
+  "style": "Ord",
+  "tool": "oct_age_regression",
+  "tool_output_type": "regression",
+  "unit": "years"
+ },
+ "UKB_age_oct::demographic::Short": {
+  "cell": "UKB_age_oct::demographic::Short",
+  "content_type": "demographic",
+  "dataset": "UKB_age_oct",
+  "strategy": "regression",
+  "style": "Short",
+  "tool": "oct_age_regression",
+  "tool_output_type": "regression",
+  "unit": "years"
+ },
+ "UKB_ethnicity_cfp::demographic::Bin": {
+  "cell": "UKB_ethnicity_cfp::demographic::Bin",
+  "collapses_to": [
+   "White",
+   "non-White"
+  ],
+  "content_type": "demographic",
+  "dataset": "UKB_ethnicity_cfp",
+  "gold_mapping": {
+   "1": "White",
+   "2": "non-White",
+   "3": "non-White",
+   "4": "non-White",
+   "5": "non-White",
+   "6": "non-White"
+  },
+  "offset": 1,
+  "strategy": "collapse_ukb",
+  "style": "Bin",
+  "tool": "cfp_ethnicity_classification",
+  "tool_labels": [
+   "white",
+   "mixed",
+   "asian",
+   "black",
+   "chinese",
+   "other"
+  ],
+  "tool_output_type": "classification"
+ },
+ "UKB_ethnicity_cfp::demographic::MCQ": {
+  "cell": "UKB_ethnicity_cfp::demographic::MCQ",
+  "collapses_to": [
+   "White",
+   "non-White"
+  ],
+  "content_type": "demographic",
+  "dataset": "UKB_ethnicity_cfp",
+  "gold_mapping": {
+   "1": "White",
+   "2": "non-White",
+   "3": "non-White",
+   "4": "non-White",
+   "5": "non-White",
+   "6": "non-White"
+  },
+  "offset": 1,
+  "strategy": "collapse_ukb",
+  "style": "MCQ",
+  "tool": "cfp_ethnicity_classification",
+  "tool_labels": [
+   "white",
+   "mixed",
+   "asian",
+   "black",
+   "chinese",
+   "other"
+  ],
+  "tool_output_type": "classification"
+ },
+ "UKB_ethnicity_cfp::demographic::Short": {
+  "cell": "UKB_ethnicity_cfp::demographic::Short",
+  "collapses_to": [
+   "White",
+   "non-White"
+  ],
+  "content_type": "demographic",
+  "dataset": "UKB_ethnicity_cfp",
+  "gold_mapping": {
+   "1": "White",
+   "2": "non-White",
+   "3": "non-White",
+   "4": "non-White",
+   "5": "non-White",
+   "6": "non-White"
+  },
+  "offset": 1,
+  "strategy": "collapse_ukb",
+  "style": "Short",
+  "tool": "cfp_ethnicity_classification",
+  "tool_labels": [
+   "white",
+   "mixed",
+   "asian",
+   "black",
+   "chinese",
+   "other"
+  ],
+  "tool_output_type": "classification"
+ },
+ "UKB_ethnicity_oct::demographic::Bin": {
+  "cell": "UKB_ethnicity_oct::demographic::Bin",
+  "collapses_to": [
+   "White",
+   "non-White"
+  ],
+  "content_type": "demographic",
+  "dataset": "UKB_ethnicity_oct",
+  "gold_mapping": {
+   "1": "White",
+   "2": "non-White",
+   "3": "non-White",
+   "4": "non-White",
+   "5": "non-White",
+   "6": "non-White"
+  },
+  "offset": 1,
+  "strategy": "collapse_ukb",
+  "style": "Bin",
+  "tool": "oct_ethnicity_classification",
+  "tool_labels": [
+   "white",
+   "mixed",
+   "asian",
+   "black",
+   "chinese",
+   "other"
+  ],
+  "tool_output_type": "classification"
+ },
+ "UKB_ethnicity_oct::demographic::MCQ": {
+  "cell": "UKB_ethnicity_oct::demographic::MCQ",
+  "collapses_to": [
+   "White",
+   "non-White"
+  ],
+  "content_type": "demographic",
+  "dataset": "UKB_ethnicity_oct",
+  "gold_mapping": {
+   "1": "White",
+   "2": "non-White",
+   "3": "non-White",
+   "4": "non-White",
+   "5": "non-White",
+   "6": "non-White"
+  },
+  "offset": 1,
+  "strategy": "collapse_ukb",
+  "style": "MCQ",
+  "tool": "oct_ethnicity_classification",
+  "tool_labels": [
+   "white",
+   "mixed",
+   "asian",
+   "black",
+   "chinese",
+   "other"
+  ],
+  "tool_output_type": "classification"
+ },
+ "UKB_ethnicity_oct::demographic::Short": {
+  "cell": "UKB_ethnicity_oct::demographic::Short",
+  "collapses_to": [
+   "White",
+   "non-White"
+  ],
+  "content_type": "demographic",
+  "dataset": "UKB_ethnicity_oct",
+  "gold_mapping": {
+   "1": "White",
+   "2": "non-White",
+   "3": "non-White",
+   "4": "non-White",
+   "5": "non-White",
+   "6": "non-White"
+  },
+  "offset": 1,
+  "strategy": "collapse_ukb",
+  "style": "Short",
+  "tool": "oct_ethnicity_classification",
+  "tool_labels": [
+   "white",
+   "mixed",
+   "asian",
+   "black",
+   "chinese",
+   "other"
+  ],
+  "tool_output_type": "classification"
+ },
+ "UKB_quality_cfp::quality::Bin": {
+  "cell": "UKB_quality_cfp::quality::Bin",
+  "content_type": "quality",
+  "dataset": "UKB_quality_cfp",
+  "gold_mapping": {
+   "0": "ungradable",
+   "1": "gradable"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "cfp_quality_assessment",
+  "tool_labels": [
+   "bad_quality",
+   "good_quality"
+  ],
+  "tool_output_type": "classification"
+ },
+ "UKB_quality_cfp::quality::Short": {
+  "cell": "UKB_quality_cfp::quality::Short",
+  "content_type": "quality",
+  "dataset": "UKB_quality_cfp",
+  "gold_mapping": {
+   "0": "ungradable",
+   "1": "gradable"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "cfp_quality_assessment",
+  "tool_labels": [
+   "bad_quality",
+   "good_quality"
+  ],
+  "tool_output_type": "classification"
+ },
+ "UKB_quality_oct::quality::Bin": {
+  "cell": "UKB_quality_oct::quality::Bin",
+  "content_type": "quality",
+  "dataset": "UKB_quality_oct",
+  "gold_mapping": {
+   "0": "ungradable",
+   "1": "gradable"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "oct_quality_assessment",
+  "tool_labels": [
+   "bad",
+   "good"
+  ],
+  "tool_output_type": "classification"
+ },
+ "UKB_quality_oct::quality::Short": {
+  "cell": "UKB_quality_oct::quality::Short",
+  "content_type": "quality",
+  "dataset": "UKB_quality_oct",
+  "gold_mapping": {
+   "0": "ungradable",
+   "1": "gradable"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "oct_quality_assessment",
+  "tool_labels": [
+   "bad",
+   "good"
+  ],
+  "tool_output_type": "classification"
+ },
+ "UKB_sex_cfp::demographic::Bin": {
+  "cell": "UKB_sex_cfp::demographic::Bin",
+  "content_type": "demographic",
+  "dataset": "UKB_sex_cfp",
+  "gold_mapping": {
+   "0": "female",
+   "1": "male"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "cfp_sex_classification",
+  "tool_labels": [
+   "female",
+   "male"
+  ],
+  "tool_output_type": "classification"
+ },
+ "UKB_sex_cfp::demographic::MCQ": {
+  "cell": "UKB_sex_cfp::demographic::MCQ",
+  "content_type": "demographic",
+  "dataset": "UKB_sex_cfp",
+  "gold_mapping": {
+   "0": "female",
+   "1": "male"
+  },
+  "strategy": "by_index",
+  "style": "MCQ",
+  "tool": "cfp_sex_classification",
+  "tool_labels": [
+   "female",
+   "male"
+  ],
+  "tool_output_type": "classification"
+ },
+ "UKB_sex_cfp::demographic::Short": {
+  "cell": "UKB_sex_cfp::demographic::Short",
+  "content_type": "demographic",
+  "dataset": "UKB_sex_cfp",
+  "gold_mapping": {
+   "0": "female",
+   "1": "male"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "cfp_sex_classification",
+  "tool_labels": [
+   "female",
+   "male"
+  ],
+  "tool_output_type": "classification"
+ },
+ "UKB_sex_oct::demographic::Bin": {
+  "cell": "UKB_sex_oct::demographic::Bin",
+  "content_type": "demographic",
+  "dataset": "UKB_sex_oct",
+  "gold_mapping": {
+   "0": "female",
+   "1": "male"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "oct_sex_classification",
+  "tool_labels": [
+   "female",
+   "male"
+  ],
+  "tool_output_type": "classification"
+ },
+ "UKB_sex_oct::demographic::MCQ": {
+  "cell": "UKB_sex_oct::demographic::MCQ",
+  "content_type": "demographic",
+  "dataset": "UKB_sex_oct",
+  "gold_mapping": {
+   "0": "female",
+   "1": "male"
+  },
+  "strategy": "by_index",
+  "style": "MCQ",
+  "tool": "oct_sex_classification",
+  "tool_labels": [
+   "female",
+   "male"
+  ],
+  "tool_output_type": "classification"
+ },
+ "UKB_sex_oct::demographic::Short": {
+  "cell": "UKB_sex_oct::demographic::Short",
+  "content_type": "demographic",
+  "dataset": "UKB_sex_oct",
+  "gold_mapping": {
+   "0": "female",
+   "1": "male"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "oct_sex_classification",
+  "tool_labels": [
+   "female",
+   "male"
+  ],
+  "tool_output_type": "classification"
+ },
+ "UKB_systemic_cfp_copd::systemic::Bin": {
+  "cell": "UKB_systemic_cfp_copd::systemic::Bin",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_cfp_copd",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Bin",
+  "target": "copd",
+  "threshold": 0.5,
+  "tool": "cfp_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_cfp_copd::systemic::Short": {
+  "cell": "UKB_systemic_cfp_copd::systemic::Short",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_cfp_copd",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Short",
+  "target": "copd",
+  "threshold": 0.5,
+  "tool": "cfp_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_cfp_cross::systemic::MCQ": {
+  "cell": "UKB_systemic_cfp_cross::systemic::MCQ",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_cfp_cross",
+  "gold_mapping": {
+   "copd": "chronic obstructive pulmonary disease",
+   "dementia": "dementia",
+   "esrd": "end-stage renal disease",
+   "mi": "myocardial infarction",
+   "parkinsonism": "parkinsonism",
+   "stroke": "stroke"
+  },
+  "strategy": "ml_open",
+  "style": "MCQ",
+  "threshold": 0.5,
+  "tool": "cfp_systemic_disease_prognosis_singlebinary",
+  "tool_labels": [
+   "copd",
+   "dementia",
+   "esrd",
+   "mi",
+   "parkinsonism",
+   "stroke"
+  ],
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_cfp_cross::systemic::Multi": {
+  "cell": "UKB_systemic_cfp_cross::systemic::Multi",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_cfp_cross",
+  "gold_mapping": {
+   "copd": "chronic obstructive pulmonary disease",
+   "dementia": "dementia",
+   "esrd": "end-stage renal disease",
+   "mi": "myocardial infarction",
+   "parkinsonism": "parkinsonism",
+   "stroke": "stroke"
+  },
+  "strategy": "ml_open",
+  "style": "Multi",
+  "threshold": 0.5,
+  "tool": "cfp_systemic_disease_prognosis_singlebinary",
+  "tool_labels": [
+   "copd",
+   "dementia",
+   "esrd",
+   "mi",
+   "parkinsonism",
+   "stroke"
+  ],
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_cfp_dementia::systemic::Bin": {
+  "cell": "UKB_systemic_cfp_dementia::systemic::Bin",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_cfp_dementia",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Bin",
+  "target": "dementia",
+  "threshold": 0.5,
+  "tool": "cfp_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_cfp_dementia::systemic::Short": {
+  "cell": "UKB_systemic_cfp_dementia::systemic::Short",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_cfp_dementia",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Short",
+  "target": "dementia",
+  "threshold": 0.5,
+  "tool": "cfp_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_cfp_esrd::systemic::Bin": {
+  "cell": "UKB_systemic_cfp_esrd::systemic::Bin",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_cfp_esrd",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Bin",
+  "target": "esrd",
+  "threshold": 0.5,
+  "tool": "cfp_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_cfp_esrd::systemic::Short": {
+  "cell": "UKB_systemic_cfp_esrd::systemic::Short",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_cfp_esrd",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Short",
+  "target": "esrd",
+  "threshold": 0.5,
+  "tool": "cfp_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_cfp_mi::systemic::Bin": {
+  "cell": "UKB_systemic_cfp_mi::systemic::Bin",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_cfp_mi",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Bin",
+  "target": "mi",
+  "threshold": 0.5,
+  "tool": "cfp_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_cfp_mi::systemic::Short": {
+  "cell": "UKB_systemic_cfp_mi::systemic::Short",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_cfp_mi",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Short",
+  "target": "mi",
+  "threshold": 0.5,
+  "tool": "cfp_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_cfp_parkinsonism::systemic::Bin": {
+  "cell": "UKB_systemic_cfp_parkinsonism::systemic::Bin",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_cfp_parkinsonism",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Bin",
+  "target": "parkinsonism",
+  "threshold": 0.5,
+  "tool": "cfp_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_cfp_parkinsonism::systemic::Short": {
+  "cell": "UKB_systemic_cfp_parkinsonism::systemic::Short",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_cfp_parkinsonism",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Short",
+  "target": "parkinsonism",
+  "threshold": 0.5,
+  "tool": "cfp_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_cfp_stroke::systemic::Bin": {
+  "cell": "UKB_systemic_cfp_stroke::systemic::Bin",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_cfp_stroke",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Bin",
+  "target": "stroke",
+  "threshold": 0.5,
+  "tool": "cfp_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_cfp_stroke::systemic::Short": {
+  "cell": "UKB_systemic_cfp_stroke::systemic::Short",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_cfp_stroke",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Short",
+  "target": "stroke",
+  "threshold": 0.5,
+  "tool": "cfp_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_oct_copd::systemic::Bin": {
+  "cell": "UKB_systemic_oct_copd::systemic::Bin",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_oct_copd",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Bin",
+  "target": "copd",
+  "threshold": 0.5,
+  "tool": "oct_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_oct_copd::systemic::Short": {
+  "cell": "UKB_systemic_oct_copd::systemic::Short",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_oct_copd",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Short",
+  "target": "copd",
+  "threshold": 0.5,
+  "tool": "oct_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_oct_cross::systemic::MCQ": {
+  "cell": "UKB_systemic_oct_cross::systemic::MCQ",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_oct_cross",
+  "gold_mapping": {
+   "copd": "chronic obstructive pulmonary disease",
+   "dementia": "dementia",
+   "esrd": "end-stage renal disease",
+   "mi": "myocardial infarction",
+   "parkinsonism": "parkinsonism",
+   "stroke": "stroke"
+  },
+  "strategy": "ml_open",
+  "style": "MCQ",
+  "threshold": 0.5,
+  "tool": "oct_systemic_disease_prognosis_singlebinary",
+  "tool_labels": [
+   "copd",
+   "dementia",
+   "esrd",
+   "mi",
+   "parkinsonism",
+   "stroke"
+  ],
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_oct_cross::systemic::Multi": {
+  "cell": "UKB_systemic_oct_cross::systemic::Multi",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_oct_cross",
+  "gold_mapping": {
+   "copd": "chronic obstructive pulmonary disease",
+   "dementia": "dementia",
+   "esrd": "end-stage renal disease",
+   "mi": "myocardial infarction",
+   "parkinsonism": "parkinsonism",
+   "stroke": "stroke"
+  },
+  "strategy": "ml_open",
+  "style": "Multi",
+  "threshold": 0.5,
+  "tool": "oct_systemic_disease_prognosis_singlebinary",
+  "tool_labels": [
+   "copd",
+   "dementia",
+   "esrd",
+   "mi",
+   "parkinsonism",
+   "stroke"
+  ],
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_oct_dementia::systemic::Bin": {
+  "cell": "UKB_systemic_oct_dementia::systemic::Bin",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_oct_dementia",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Bin",
+  "target": "dementia",
+  "threshold": 0.5,
+  "tool": "oct_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_oct_dementia::systemic::Short": {
+  "cell": "UKB_systemic_oct_dementia::systemic::Short",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_oct_dementia",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Short",
+  "target": "dementia",
+  "threshold": 0.5,
+  "tool": "oct_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_oct_esrd::systemic::Bin": {
+  "cell": "UKB_systemic_oct_esrd::systemic::Bin",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_oct_esrd",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Bin",
+  "target": "esrd",
+  "threshold": 0.5,
+  "tool": "oct_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_oct_esrd::systemic::Short": {
+  "cell": "UKB_systemic_oct_esrd::systemic::Short",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_oct_esrd",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Short",
+  "target": "esrd",
+  "threshold": 0.5,
+  "tool": "oct_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_oct_mi::systemic::Bin": {
+  "cell": "UKB_systemic_oct_mi::systemic::Bin",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_oct_mi",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Bin",
+  "target": "mi",
+  "threshold": 0.5,
+  "tool": "oct_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_oct_mi::systemic::Short": {
+  "cell": "UKB_systemic_oct_mi::systemic::Short",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_oct_mi",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Short",
+  "target": "mi",
+  "threshold": 0.5,
+  "tool": "oct_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_oct_parkinsonism::systemic::Bin": {
+  "cell": "UKB_systemic_oct_parkinsonism::systemic::Bin",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_oct_parkinsonism",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Bin",
+  "target": "parkinsonism",
+  "threshold": 0.5,
+  "tool": "oct_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_oct_parkinsonism::systemic::Short": {
+  "cell": "UKB_systemic_oct_parkinsonism::systemic::Short",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_oct_parkinsonism",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Short",
+  "target": "parkinsonism",
+  "threshold": 0.5,
+  "tool": "oct_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_oct_stroke::systemic::Bin": {
+  "cell": "UKB_systemic_oct_stroke::systemic::Bin",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_oct_stroke",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Bin",
+  "target": "stroke",
+  "threshold": 0.5,
+  "tool": "oct_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "UKB_systemic_oct_stroke::systemic::Short": {
+  "cell": "UKB_systemic_oct_stroke::systemic::Short",
+  "content_type": "systemic",
+  "dataset": "UKB_systemic_oct_stroke",
+  "outcome_map": {
+   "0": "not at elevated risk",
+   "1": "elevated risk"
+  },
+  "strategy": "ml_fixed",
+  "style": "Short",
+  "target": "stroke",
+  "threshold": 0.5,
+  "tool": "oct_systemic_disease_prognosis_singlebinary",
+  "tool_output_type": "multilabel"
+ },
+ "chaksu::anat_quant_cupdisc::Bin": {
+  "cell": "chaksu::anat_quant_cupdisc::Bin",
+  "content_type": "anat_quant_cupdisc",
+  "dataset": "chaksu",
+  "metric": "vertical_cdr",
+  "strategy": "seg_metric",
+  "style": "Bin",
+  "tool": "cfp_cup_disc_segmentation",
+  "tool_output_type": "cup_disc_segmentation"
+ },
+ "chaksu::anat_quant_cupdisc::Ord": {
+  "cell": "chaksu::anat_quant_cupdisc::Ord",
+  "content_type": "anat_quant_cupdisc",
+  "dataset": "chaksu",
+  "metric": "vertical_cdr",
+  "strategy": "seg_metric",
+  "style": "Ord",
+  "tool": "cfp_cup_disc_segmentation",
+  "tool_output_type": "cup_disc_segmentation"
+ },
+ "chaksu::anat_quant_cupdisc::Short": {
+  "cell": "chaksu::anat_quant_cupdisc::Short",
+  "content_type": "anat_quant_cupdisc",
+  "dataset": "chaksu",
+  "metric": "vertical_cdr",
+  "strategy": "seg_metric",
+  "style": "Short",
+  "tool": "cfp_cup_disc_segmentation",
+  "tool_output_type": "cup_disc_segmentation"
+ },
+ "e_ophtha_EX::anat_quant_lesion::Bin": {
+  "cell": "e_ophtha_EX::anat_quant_lesion::Bin",
+  "content_type": "anat_quant_lesion",
+  "dataset": "e_ophtha_EX",
+  "metric": "vertical_cdr",
+  "strategy": "seg_metric",
+  "style": "Bin",
+  "tool": "cfp_dr_lesion_segmentation",
+  "tool_output_type": "lesion_segmentation"
+ },
+ "e_ophtha_EX::anat_quant_lesion::Multi": {
+  "cell": "e_ophtha_EX::anat_quant_lesion::Multi",
+  "content_type": "anat_quant_lesion",
+  "dataset": "e_ophtha_EX",
+  "metric": "vertical_cdr",
+  "strategy": "seg_metric",
+  "style": "Multi",
+  "tool": "cfp_dr_lesion_segmentation",
+  "tool_output_type": "lesion_segmentation"
+ },
+ "e_ophtha_EX::anat_quant_lesion::Short": {
+  "cell": "e_ophtha_EX::anat_quant_lesion::Short",
+  "content_type": "anat_quant_lesion",
+  "dataset": "e_ophtha_EX",
+  "metric": "vertical_cdr",
+  "strategy": "seg_metric",
+  "style": "Short",
+  "tool": "cfp_dr_lesion_segmentation",
+  "tool_output_type": "lesion_segmentation"
+ },
+ "g1020::anat_quant_cupdisc::Bin": {
+  "cell": "g1020::anat_quant_cupdisc::Bin",
+  "content_type": "anat_quant_cupdisc",
+  "dataset": "g1020",
+  "metric": "vertical_cdr",
+  "strategy": "seg_metric",
+  "style": "Bin",
+  "tool": "cfp_cup_disc_segmentation",
+  "tool_output_type": "cup_disc_segmentation"
+ },
+ "g1020::anat_quant_cupdisc::Ord": {
+  "cell": "g1020::anat_quant_cupdisc::Ord",
+  "content_type": "anat_quant_cupdisc",
+  "dataset": "g1020",
+  "metric": "vertical_cdr",
+  "strategy": "seg_metric",
+  "style": "Ord",
+  "tool": "cfp_cup_disc_segmentation",
+  "tool_output_type": "cup_disc_segmentation"
+ },
+ "g1020::anat_quant_cupdisc::Short": {
+  "cell": "g1020::anat_quant_cupdisc::Short",
+  "content_type": "anat_quant_cupdisc",
+  "dataset": "g1020",
+  "metric": "vertical_cdr",
+  "strategy": "seg_metric",
+  "style": "Short",
+  "tool": "cfp_cup_disc_segmentation",
+  "tool_output_type": "cup_disc_segmentation"
+ },
+ "hei_med::anat_quant_lesion::Bin": {
+  "cell": "hei_med::anat_quant_lesion::Bin",
+  "content_type": "anat_quant_lesion",
+  "dataset": "hei_med",
+  "metric": "vertical_cdr",
+  "strategy": "seg_metric",
+  "style": "Bin",
+  "tool": "cfp_dr_lesion_segmentation",
+  "tool_output_type": "lesion_segmentation"
+ },
+ "hei_med::anat_quant_lesion::Multi": {
+  "cell": "hei_med::anat_quant_lesion::Multi",
+  "content_type": "anat_quant_lesion",
+  "dataset": "hei_med",
+  "metric": "vertical_cdr",
+  "strategy": "seg_metric",
+  "style": "Multi",
+  "tool": "cfp_dr_lesion_segmentation",
+  "tool_output_type": "lesion_segmentation"
+ },
+ "hei_med::anat_quant_lesion::Short": {
+  "cell": "hei_med::anat_quant_lesion::Short",
+  "content_type": "anat_quant_lesion",
+  "dataset": "hei_med",
+  "metric": "vertical_cdr",
+  "strategy": "seg_metric",
+  "style": "Short",
+  "tool": "cfp_dr_lesion_segmentation",
+  "tool_output_type": "lesion_segmentation"
+ },
+ "modality_detection::modality_id::Bin": {
+  "cell": "modality_detection::modality_id::Bin",
+  "content_type": "modality_id",
+  "dataset": "modality_detection",
+  "gold_mapping": {
+   "0": "CFP",
+   "1": "OCT",
+   "2": "SLO",
+   "3": "RNFLT"
+  },
+  "strategy": "by_index",
+  "style": "Bin",
+  "tool": "modality_detection",
+  "tool_labels": [
+   "CFP",
+   "OCT",
+   "SLO",
+   "RNFLT"
+  ],
+  "tool_output_type": "classification"
+ },
+ "modality_detection::modality_id::MCQ": {
+  "cell": "modality_detection::modality_id::MCQ",
+  "content_type": "modality_id",
+  "dataset": "modality_detection",
+  "gold_mapping": {
+   "0": "CFP",
+   "1": "OCT",
+   "2": "SLO",
+   "3": "RNFLT"
+  },
+  "strategy": "by_index",
+  "style": "MCQ",
+  "tool": "modality_detection",
+  "tool_labels": [
+   "CFP",
+   "OCT",
+   "SLO",
+   "RNFLT"
+  ],
+  "tool_output_type": "classification"
+ },
+ "modality_detection::modality_id::Short": {
+  "cell": "modality_detection::modality_id::Short",
+  "content_type": "modality_id",
+  "dataset": "modality_detection",
+  "gold_mapping": {
+   "0": "CFP",
+   "1": "OCT",
+   "2": "SLO",
+   "3": "RNFLT"
+  },
+  "strategy": "by_index",
+  "style": "Short",
+  "tool": "modality_detection",
+  "tool_labels": [
+   "CFP",
+   "OCT",
+   "SLO",
+   "RNFLT"
+  ],
+  "tool_output_type": "classification"
+ },
+ "origa::anat_quant_cupdisc::Bin": {
+  "cell": "origa::anat_quant_cupdisc::Bin",
+  "content_type": "anat_quant_cupdisc",
+  "dataset": "origa",
+  "metric": "vertical_cdr",
+  "strategy": "seg_metric",
+  "style": "Bin",
+  "tool": "cfp_cup_disc_segmentation",
+  "tool_output_type": "cup_disc_segmentation"
+ },
+ "origa::anat_quant_cupdisc::Ord": {
+  "cell": "origa::anat_quant_cupdisc::Ord",
+  "content_type": "anat_quant_cupdisc",
+  "dataset": "origa",
+  "metric": "vertical_cdr",
+  "strategy": "seg_metric",
+  "style": "Ord",
+  "tool": "cfp_cup_disc_segmentation",
+  "tool_output_type": "cup_disc_segmentation"
+ },
+ "origa::anat_quant_cupdisc::Short": {
+  "cell": "origa::anat_quant_cupdisc::Short",
+  "content_type": "anat_quant_cupdisc",
+  "dataset": "origa",
+  "metric": "vertical_cdr",
+  "strategy": "seg_metric",
+  "style": "Short",
+  "tool": "cfp_cup_disc_segmentation",
+  "tool_output_type": "cup_disc_segmentation"
+ }
+}

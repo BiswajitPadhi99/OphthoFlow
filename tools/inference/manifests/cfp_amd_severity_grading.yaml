@@ -1,0 +1,32 @@
+tool_name: cfp_amd_severity_grading
+modality: CFP
+backbone_id: RETFound-CFP
+pool: cls_patch
+head:
+  type: mlp
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 12
+  dropout: 0.1
+  checkpoint: heads/cfp_amd_severity_grading.pt
+output:
+  type: classification
+  labels:
+    - stage_1_lowest_non_advanced
+    - stage_2
+    - stage_3
+    - stage_4
+    - stage_5
+    - stage_6
+    - stage_7
+    - stage_8
+    - stage_9_highest_non_advanced
+    - stage_10_central_GA
+    - stage_11_neovascular
+    - stage_12_neovascular_and_CGA
+  threshold: 0.5
+source_eval: tools/training/cfp_amd_severity_grading/probe/eval.py
+details:
+  summary: "Grades AMD severity from a color fundus photograph using a frozen RETFound-CFP ViT-L/16 backbone with an MLP classification head."
+  input: "A single color fundus photograph (CFP)."
+  output: "12-class classification over [stage_1_lowest_non_advanced, stage_2, stage_3, stage_4, stage_5, stage_6, stage_7, stage_8, stage_9_highest_non_advanced, stage_10_central_GA, stage_11_neovascular, stage_12_neovascular_and_CGA] (AREDS 12-step scale); returns per-class probabilities and the predicted label."

@@ -1,0 +1,20 @@
+tool_name: oct_sex_classification
+modality: OCT
+backbone_id: RETFound-OCT
+pool: cls_patch
+head:
+  type: mlp
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 1
+  dropout: 0.1
+  checkpoint: heads/oct_sex_classification.pt
+output:
+  type: classification
+  labels: ["female", "male"]
+  threshold: 0.5
+source_eval: tools/training/oct_sex_classification/probe/eval.py
+details:
+  summary: "Predicts biological sex from an OCT image using a frozen RETFound-OCT ViT-L/16 backbone with an MLP classification head."
+  input: "A single OCT image."
+  output: "Binary classification over [female, male]; returns per-class probabilities and the predicted label."

@@ -1,0 +1,53 @@
+tool_name,path,modality,family,backbone,task,description,include
+cfp2oct_generation,tools/training/cfp2oct_generation,CFP,gan,pix2pix,generation (CFP->OCT),Generates a synthetic OCT image from a CFP fundus image (pix2pix),yes
+cfp_age_regression,tools/training/cfp_age_regression,CFP,probe,RETFound-CFP,regression (age),Predicts subject age in years from a CFP fundus image,yes
+cfp_amd_binary_classification,tools/training/cfp_amd_binary_classification,CFP,probe,RETFound-CFP,classification (AMD binary),Detects presence of age-related macular degeneration (AMD) from a CFP fundus image,yes
+cfp_amd_progression_cox,tools/training/cfp_amd_progression_cox,CFP,probe,RETFound-CFP,survival (Cox time-to-event),"Estimates risk of progression to late AMD from a CFP fundus image (Cox survival). Returns a calibrated absolute probability and a risk band at 2/4/6/8 years, a progress/no-progress decision per horizon, and the eye's percentile against an AREDS reference cohort (base rates 3.4%/7.8%/14.6%/28.3%). It ranks risk; it does NOT predict when an individual eye will convert.",yes
+cfp_amd_severity_grading,tools/training/cfp_amd_severity_grading,CFP,probe,RETFound-CFP,classification (12-class severity),Grades AMD severity on a 12-step scale from a CFP fundus image,yes
+cfp_dr_classification,tools/training/cfp_dr_classification,CFP,probe,RETFound-CFP,classification (DR),Detects diabetic retinopathy from a CFP fundus image,yes
+cfp_dr_severity_grading,tools/training/cfp_dr_severity_grading,CFP,probe,RETFound-CFP,classification (5-class DR severity),Grades diabetic retinopathy severity on the 5-class ICDR scale from a CFP fundus image,yes
+cfp_ethnicity_classification,tools/training/cfp_ethnicity_classification,CFP,probe,RETFound-CFP,classification (ethnicity 6-class),Predicts self-reported ethnicity (6 classes) from a CFP fundus image,yes
+cfp_glaucoma_classification,tools/training/cfp_glaucoma_classification,CFP,probe,RETFound-CFP,classification (glaucoma),Detects referable glaucoma from a CFP fundus image,yes
+cfp_multi_class_classification_brset,tools/training/cfp_multi_class_classification_brset,CFP,probe,RETFound-CFP,classification (multi-label BRSET),Multi-label detection over 12 common retinal findings,yes
+cfp_multi_class_classification_jsiec,tools/training/cfp_multi_class_classification_jsiec,CFP,probe,RETFound-CFP,classification (multi-class JSIEC),Single-label retinal diagnosis over a broad 39-category atlas spanning common and rare/atypical entities,yes
+cfp_multi_class_classification_mmac,tools/training/cfp_multi_class_classification_mmac,CFP,probe,RETFound-CFP,classification (multi-class MMAC),Single-label myopic-maculopathy grading over 5 ordered severity grades,yes
+cfp_multi_class_classification_mured,tools/training/cfp_multi_class_classification_mured,CFP,probe,RETFound-CFP,classification (multi-label MURED),Multi-label retinal-disease detection over 19 conditions,yes
+cfp_multi_class_classification_odir5k,tools/training/cfp_multi_class_classification_odir5k,CFP,probe,RETFound-CFP,classification (multi-class ODIR-5k),Single-label classification over 8 common ocular-disease categories,yes
+cfp_multi_class_classification_retina_database,tools/training/cfp_multi_class_classification_retina_database,CFP,probe,RETFound-CFP,classification (mixed: 3 binary + 3-class glaucoma Retina_db),Mixed-head classification from a CFP fundus image: 3 independent binary labels plus a 3-class glaucoma grade (Retina Database),yes
+cfp_multi_class_classification_rfmid,tools/training/cfp_multi_class_classification_rfmid,CFP,probe,RETFound-CFP,classification (multi-label RFMiD),Multi-label retinal-disease detection over 25 conditions (broadest multi-label panel),yes
+cfp_multi_disease_classification,tools/training/cfp_multi_disease_classification,CFP,probe,RETFound-CFP,classification (multi-label 4-target),Multi-label detection of four specific conditions HR/MYA/RVO/ERM,yes
+cfp_quality_assessment,tools/training/cfp_quality_assessment,CFP,probe,RETFound-CFP,classification (image quality),Assesses CFP fundus image quality (gradable vs ungradable),yes
+cfp_sex_classification,tools/training/cfp_sex_classification,CFP,probe,RETFound-CFP,classification (sex),Predicts biological sex from a CFP fundus image,yes
+cfp_systemic_disease_prognosis_singlebinary,tools/training/cfp_systemic_disease_prognosis_singlebinary,CFP,probe,RETFound-CFP,classification (6 per-disease binary),Per-disease binary prognosis of 6 systemic diseases (COPD/Dementia/ESRD/MI/Parkinsonism/Stroke) from a CFP fundus image,yes
+modality_detection,tools/training/modality_detection,multi (CFP/OCT/SLO/RNFLT),resnet,ResNet-50,classification (modality 5-class),"Classifies the imaging modality (CFP/OCT/SLO/RNFLT) of an input image, or returns non_retinal if it is not a retinal image the toolbox can read",yes
+oct2octa_generation,tools/training/oct2octa_generation,OCT,gan,pix2pix,generation (OCT->OCTA),Generates a synthetic OCTA image from an OCT input,yes
+oct2rnflt_generation,tools/training/oct2rnflt_generation,OCT,gan,pix2pix,generation (OCT->RNFLT),Generates an RNFL thickness map from an OCT B-scan,yes
+oct2slo_generation,tools/training/oct2slo_generation,OCT,gan,pix2pix,generation (OCT<->SLO),Bidirectional OCT and SLO image translation (pix2pix),yes
+oct_age_regression,tools/training/oct_age_regression,OCT,probe,RETFound-OCT,regression (age),Predicts subject age in years from an OCT image,yes
+oct_amd_classification,tools/training/oct_amd_classification,OCT,probe,RETFound-OCT,classification (AMD),Detects AMD from an OCT image,yes
+oct_amd_severity_grading,tools/training/oct_amd_severity_grading,OCT,probe,RETFound-OCT,classification (4-class severity),Grades AMD severity on a 4-class scale from an OCT image,yes
+oct_dr_classification,tools/training/oct_dr_classification,OCT,probe,RETFound-OCT,classification (DR),Detects diabetic retinopathy from an OCT image,yes
+oct_ethnicity_classification,tools/training/oct_ethnicity_classification,OCT,probe,RETFound-OCT,classification (ethnicity 6-class),Predicts self-reported ethnicity (6 classes) from an OCT image,yes
+oct_glaucoma_classification,tools/training/oct_glaucoma_classification,OCT,probe,RETFound-OCT,classification (glaucoma),Detects glaucoma from an OCT image,yes
+oct_multi_disease_classification,tools/training/oct_multi_disease_classification,OCT,probe,RETFound-OCT,classification (multi-disease),Multi-disease classification from an OCT image,yes
+oct_quality_assessment,tools/training/oct_quality_assessment,OCT,probe,RETFound-OCT,classification (image quality),Assesses OCT image quality (gradable vs ungradable),yes
+oct_sex_classification,tools/training/oct_sex_classification,OCT,probe,RETFound-OCT,classification (sex),Predicts biological sex from an OCT image,yes
+oct_systemic_disease_prognosis_singlebinary,tools/training/oct_systemic_disease_prognosis_singlebinary,OCT,probe,RETFound-OCT,classification (6 per-disease binary),Per-disease binary prognosis of 6 systemic diseases (COPD/Dementia/ESRD/MI/Parkinsonism/Stroke) from an OCT image,yes
+retsam_evaluation,tools/training/retsam_evaluation,multi,utility,n/a,eval_harness (segmentation),RetSAM zero-shot segmentation evaluation harness,yes
+rnflt_age_regression,tools/training/rnflt_age_regression,RNFLT,resnet,ResNet-50,regression (age),Predicts subject age from an RNFL thickness map,yes
+rnflt_glaucoma_classification,tools/training/rnflt_glaucoma_classification,RNFLT,resnet,ResNet-50,classification (glaucoma),Detects glaucoma from an RNFL thickness map,yes
+rnflt_race_classification,tools/training/rnflt_race_classification,RNFLT,resnet,ResNet-50,classification (race),Predicts race from an RNFL thickness map,yes
+rnflt_sex_classification,tools/training/rnflt_sex_classification,RNFLT,resnet,ResNet-50,classification (sex),Predicts biological sex from an RNFL thickness map,yes
+slo_age_regression,tools/training/slo_age_regression,SLO,probe,RETFound-CFP,regression (age),Predicts subject age from an SLO fundus image,yes
+slo_amd_classification,tools/training/slo_amd_classification,SLO,probe,RETFound-CFP,classification (AMD),Detects AMD from an SLO fundus image,yes
+slo_amd_severity_grading,tools/training/slo_amd_severity_grading,SLO,probe,RETFound-CFP,classification (severity),Grades AMD severity from an SLO fundus image,yes
+slo_dr_classification,tools/training/slo_dr_classification,SLO,probe,RETFound-CFP,classification (DR),Detects diabetic retinopathy from an SLO fundus image,yes
+slo_glaucoma_classification,tools/training/slo_glaucoma_classification,SLO,probe,RETFound-CFP,classification (glaucoma),Detects glaucoma from an SLO fundus image,yes
+slo_od_oc_segmentation,tools/training/slo_od_oc_segmentation,SLO,seg,Swin-UNETR,segmentation (OD/OC),Segments optic disc and cup from an SLO fundus image,yes
+slo_race_classification,tools/training/slo_race_classification,SLO,probe,RETFound-CFP,classification (race),Predicts race from an SLO fundus image,yes
+slo_sex_classification,tools/training/slo_sex_classification,SLO,probe,RETFound-CFP,classification (sex),Predicts biological sex from an SLO fundus image,yes
+cfp_cup_disc_segmentation,tools/training/retsam_evaluation,CFP,seg,Swin-UNETR,segmentation (OD/OC),Segments optic disc and cup from a color fundus photo (zero-shot RetSAM),yes
+cfp_vessel_segmentation,tools/training/retsam_evaluation,CFP,seg,Swin-UNETR,segmentation (vessel),Segments retinal vessels from a color fundus photo (zero-shot RetSAM),yes
+cfp_dr_lesion_segmentation,tools/training/retsam_evaluation,CFP,seg,Swin-UNETR,segmentation (DR lesion),Segments DR lesions (hemorrhage/exudate/cotton-wool/drusen) from a color fundus photo (zero-shot RetSAM),yes
+oct2cfp_generation,tools/training/cfp2oct_generation,OCT,gan,pix2pix,generation (OCT->CFP),Generates a synthetic CFP fundus image from an OCT image (pix2pix),yes
+slo2oct_generation,tools/training/oct2slo_generation,SLO,gan,pix2pix,generation (SLO->OCT),Generates a synthetic OCT central B-scan from an SLO fundus image (pix2pix),yes

@@ -1,0 +1,32 @@
+tool_name: oct_systemic_disease_prognosis_singlebinary
+modality: OCT
+backbone_id: RETFound-OCT
+pool: cls_patch
+head:
+  type: mlp
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 1
+  dropout: 0.1
+  checkpoints:
+    copd:          heads/oct_systemic_disease_prognosis_singlebinary/copd.pt
+    dementia:      heads/oct_systemic_disease_prognosis_singlebinary/dementia.pt
+    esrd:          heads/oct_systemic_disease_prognosis_singlebinary/esrd.pt
+    mi:            heads/oct_systemic_disease_prognosis_singlebinary/mi.pt
+    parkinsonism:  heads/oct_systemic_disease_prognosis_singlebinary/parkinsonism.pt
+    stroke:        heads/oct_systemic_disease_prognosis_singlebinary/stroke.pt
+output:
+  type: multilabel
+  labels:
+    - copd
+    - dementia
+    - esrd
+    - mi
+    - parkinsonism
+    - stroke
+  threshold: 0.5
+source_eval: tools/training/oct_systemic_disease_prognosis_singlebinary/probe/eval.py
+details:
+  summary: "Predicts onset risk for six systemic diseases from an OCT image using a frozen RETFound-OCT ViT-L/16 backbone with six independent MLP binary heads."
+  input: "A single OCT image."
+  output: "Multi-label classification over [copd, dementia, esrd, mi, parkinsonism, stroke]; returns per-disease probabilities and the predicted positive labels."

@@ -1,0 +1,24 @@
+tool_name: oct_multi_disease_classification
+modality: OCT
+backbone_id: RETFound-OCT
+pool: cls_patch
+head:
+  type: mlp
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 4
+  dropout: 0.1
+  checkpoint: heads/oct_multi_disease_classification.pt
+output:
+  type: multilabel
+  labels:
+    - ERM
+    - RVO
+    - VID
+    - RAO
+  threshold: 0.5
+source_eval: tools/training/oct_multi_disease_classification/probe/eval.py
+details:
+  summary: "Performs multi-label disease detection from an OCT image using a frozen RETFound-OCT ViT-L/16 backbone with an MLP classification head."
+  input: "A single OCT image."
+  output: "Multi-label classification over [ERM, RVO, VID, RAO]; returns per-target probabilities and the predicted positive labels."

@@ -1,0 +1,27 @@
+tool_name: cfp_multi_class_classification_odir5k
+modality: CFP
+backbone_id: RETFound-CFP
+pool: cls_patch
+head:
+  type: mlp
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 8
+  dropout: 0.1
+  checkpoint: heads/cfp_multi_class_classification_odir5k.pt
+output:
+  type: classification
+  labels:
+    - age_related_macular_degeneration
+    - cataract
+    - diabetic_retinopathy
+    - glaucoma
+    - hypertensive_retinopathy
+    - normal
+    - other
+    - pathological_myopia
+source_eval: tools/training/cfp_multi_class_classification_odir5k/probe/eval.py
+details:
+  summary: "Classifies a color fundus photograph into one of 8 ocular disease categories using a frozen RETFound-CFP ViT-L/16 backbone with an MLP classification head, trained on the ODIR-5k dataset."
+  input: "A single color fundus photograph (CFP)."
+  output: "8-class single-label classification over [age_related_macular_degeneration, cataract, diabetic_retinopathy, glaucoma, hypertensive_retinopathy, normal, other, pathological_myopia]; returns per-class probabilities and the predicted label."

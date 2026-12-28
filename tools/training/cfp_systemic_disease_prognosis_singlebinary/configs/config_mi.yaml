@@ -1,0 +1,44 @@
+run_tag: singlebinary_mi_v1
+disease: mi
+seed: 42
+
+train_csv: ${EYEAI_DATA}/datasets/UKB/systemic_disease_prognosis/cfp/train.csv
+val_csv:   ${EYEAI_DATA}/datasets/UKB/systemic_disease_prognosis/cfp/val.csv
+test_csv:  ${EYEAI_DATA}/datasets/UKB/systemic_disease_prognosis/cfp/id_test.csv
+
+val_features_cache: ${EYEAI_ROOT}/tools/training/cfp_systemic_disease_prognosis_singlebinary/outputs/val_features
+
+weights_path: ${EYEAI_ROOT}/upstream/RETFound/weights/RETFound_mae_natureCFP/RETFound_mae_natureCFP.pth
+retfound_repo: ${EYEAI_ROOT}/upstream/RETFound
+img_size: 224
+
+pool: cls_patch
+hidden_dim: 512
+dropout: 0.1
+num_outputs: 1
+
+path_column: filepath
+years_column: years_to_data_freeze
+
+sampler: balanced_weighted
+
+loss_type: bce
+
+bootstrap_min_test_positives: 100
+sens_at_spec_diseases: [copd, mi, stroke]
+sens_at_spec_targets: [0.90, 0.95, 0.99]
+
+batch_size: 512
+num_workers: 8
+max_epochs: 30
+lr: 1.0e-3
+weight_decay: 1.0e-4
+warmup_epochs: 1
+patience: 30
+min_delta: 0.001
+amp: true
+
+first_epoch_sanity_val_auroc: 0.55
+
+output_root: ${EYEAI_ROOT}/tools/training/cfp_systemic_disease_prognosis_singlebinary/outputs
+log_root:    ${EYEAI_ROOT}/tools/training/cfp_systemic_disease_prognosis_singlebinary/logs

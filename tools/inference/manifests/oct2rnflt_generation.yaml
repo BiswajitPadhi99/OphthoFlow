@@ -1,0 +1,27 @@
+tool_name: oct2rnflt_generation
+modality: OCT
+backbone_id: pix2pix
+family: gan
+env: ${EYEAI_ENVS}/ophthoflow/bin/python
+tool_repo: ${EYEAI_ROOT}/tools/training/oct2rnflt_generation
+pix2pix_repo: ${EYEAI_ROOT}/upstream/pytorch-CycleGAN-and-pix2pix
+run_tag: oct2rnflt_p2p_v1
+direction: AtoB
+netG: unet_256
+norm: batch
+load_size: 256
+checkpoint: heads/oct2rnflt_generation.pth
+output:
+  type: oct2rnflt_generation
+  target_modality: RNFLT
+  note: "jet-RGB visualization; no raw micron RNFLT values"
+capability:
+  arch: pix2pix
+  resolution: 256
+  best_epoch: 200
+  test_metrics: {LPIPS: 0.257, SSIM: 0.667, PSNR: 14.83, FID: 25.09}
+source_eval: tools/training/oct2rnflt_generation/probe/eval.py
+details:
+  summary: "Generates a synthetic RNFL thickness map from an OCT image using a pix2pix image-to-image translation model."
+  input: "A single OCT image."
+  output: "A synthesized RNFL thickness map rendered as a jet-colormap RGB image (PNG + raw .npy array)."

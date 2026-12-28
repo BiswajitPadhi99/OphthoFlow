@@ -1,0 +1,21 @@
+tool_name: modality_detection
+modality: "multi (CFP/OCT/SLO/RNFLT)"
+backbone_id: ResNet-50
+family: resnet
+tool_repo: ${EYEAI_ROOT}/tools/training/modality_detection
+checkpoint: heads/modality_detection.pt
+in_channels: 3
+img_size: 224
+input_kind: rgb_imagenet
+head:
+  out_dim: 5
+output:
+  type: classification
+  labels: ["CFP", "OCT", "SLO", "RNFLT", "non_retinal"]
+  reject_label: non_retinal
+  reject_threshold: 0.8
+source_eval: tools/training/modality_detection/probe/eval_reject.py
+details:
+  summary: "Classifies the imaging modality of an input retinal image using a full-finetune ResNet-50."
+  input: "A single image. Supported modalities are CFP, OCT, SLO and RNFLT colormap images; anything else is reported as non_retinal."
+  output: "5-class classification over [CFP, OCT, SLO, RNFLT, non_retinal]; per-class probabilities and the predicted modality label. Returns `non_retinal` when the image is not a retinal image of a supported modality, i.e. the tool can REFUSE an input rather than forcing it into one of the four modalities."

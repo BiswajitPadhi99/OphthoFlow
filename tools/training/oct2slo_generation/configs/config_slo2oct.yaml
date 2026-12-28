@@ -1,0 +1,25 @@
+run_tag: slo2oct_p2p_v1
+direction: AtoB
+seed: 42
+
+combined_ab_root: ${EYEAI_DATA}/scratch/Harvard_Fairvision/OCT_SLO/AB_combined
+split_manifest: splits/split_manifest.csv
+visual_sample_ids: splits/visual_sample_ids.txt
+id_test_visual_sample_ids: splits/id_test_visual_sample_ids.txt
+
+pix2pix_repo: ${EYEAI_ROOT}/upstream/pytorch-CycleGAN-and-pix2pix
+outputs_root: ${EYEAI_ROOT}/tools/training/oct2slo_generation/outputs
+log_root: ${EYEAI_ROOT}/tools/training/oct2slo_generation/logs
+
+load_size: 286
+crop_size: 256
+batch_size: 16
+n_epochs: 100
+n_epochs_decay: 100
+lr: 2.0e-4
+lambda_L1: 100
+norm: batch
+gan_mode: vanilla
+
+lpips_net: alex
+bootstrap_n: 1000

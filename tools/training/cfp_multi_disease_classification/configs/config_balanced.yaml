@@ -1,0 +1,36 @@
+run_name: multidisease_balanced_v1
+imbalance: balanced
+seed: 42
+
+train_csv: ${EYEAI_DATA}/datasets/task_datasets/CFP_multi_disease_classification/train.csv
+val_csv:   ${EYEAI_DATA}/datasets/task_datasets/CFP_multi_disease_classification/val.csv
+test_csv:  ${EYEAI_DATA}/datasets/task_datasets/CFP_multi_disease_classification/id_test.csv
+
+weights_path:  ${EYEAI_ROOT}/upstream/RETFound/weights/RETFound_mae_natureCFP/RETFound_mae_natureCFP.pth
+retfound_repo: ${EYEAI_ROOT}/upstream/RETFound
+img_size: 224
+
+pool: cls_patch
+hidden_dim: 512
+dropout: 0.1
+
+path_column: image_path
+source_column: source_dataset
+targets: [HR, MYA, RVO, ERM]
+source_names: [BRSET, JSIEC, ODIR-5k, RFMiD]
+
+batch_size: 512
+num_workers: 8
+max_epochs: 30
+lr: 1.0e-3
+weight_decay: 1.0e-4
+warmup_epochs: 1
+patience: 30
+amp: true
+
+firstepoch_auprc_min_ratio: 1.5
+
+sens_at_spec_targets: [0.95, 0.90]
+n_bootstrap: 1000
+
+output_root: ${EYEAI_ROOT}/tools/training/cfp_multi_disease_classification/results

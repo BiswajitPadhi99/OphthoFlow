@@ -1,0 +1,24 @@
+tool_name: cfp_multi_class_classification_mmac
+modality: CFP
+backbone_id: RETFound-CFP
+pool: cls_patch
+head:
+  type: mlp
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 5
+  dropout: 0.1
+  checkpoint: heads/cfp_multi_class_classification_mmac.pt
+output:
+  type: classification
+  labels:
+    - normal
+    - tessellated_fundus
+    - diffuse_chorioretinal_atrophy
+    - patchy_chorioretinal_atrophy
+    - macular_atrophy
+source_eval: tools/training/cfp_multi_class_classification_mmac/probe/eval.py
+details:
+  summary: "Grades myopic maculopathy severity from a color fundus photograph using a frozen RETFound-CFP ViT-L/16 backbone with an MLP classification head, trained on the MMAC dataset."
+  input: "A single color fundus photograph (CFP)."
+  output: "5-class classification over [normal, tessellated_fundus, diffuse_chorioretinal_atrophy, patchy_chorioretinal_atrophy, macular_atrophy]; returns per-class probabilities and the predicted label."

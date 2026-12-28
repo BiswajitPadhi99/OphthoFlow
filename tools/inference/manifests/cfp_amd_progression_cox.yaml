@@ -1,0 +1,21 @@
+tool_name: cfp_amd_progression_cox
+modality: CFP
+backbone_id: RETFound-CFP
+pool: cls_patch
+head:
+  type: mlp
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 1
+  dropout: 0.1
+  checkpoint: heads/cfp_amd_progression_cox.pt
+output:
+  type: survival
+  labels: ["2yr", "4yr", "6yr", "8yr"]
+  threshold: per-horizon, Youden-tuned on val
+  reference: reference/cfp_amd_progression_cox_coxref.json
+source_eval: tools/training/cfp_amd_progression_cox/probe/eval.py
+details:
+  summary: "Estimates time-to-event risk of late AMD progression from a color fundus photograph using a frozen RETFound-CFP ViT-L/16 backbone with an MLP Cox survival head."
+  input: "A single color fundus photograph (CFP)."
+  output: "Survival: a relative risk score for progression to late AMD (higher = higher risk), plus a calibrated absolute probability, a risk band and a progress/no-progress decision at each of 2/4/6/8 years, and the eye's percentile against a reference cohort."

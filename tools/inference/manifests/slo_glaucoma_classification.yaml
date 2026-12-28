@@ -1,0 +1,19 @@
+tool_name: slo_glaucoma_classification
+modality: SLO
+backbone_id: RETFound-CFP
+pool: cls_patch
+head:
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 1
+  dropout: 0.1
+  checkpoint: heads/slo_glaucoma_classification.pt
+output:
+  type: classification
+  labels: ["no_glaucoma", "glaucoma"]
+  threshold: 0.5
+source_eval: tools/training/slo_glaucoma_classification/probe/eval.py
+details:
+  summary: "Detects glaucoma from an SLO fundus image using a frozen RETFound-CFP ViT-L/16 backbone with an MLP classification head."
+  input: "A single SLO (scanning laser ophthalmoscopy) fundus image."
+  output: "Binary classification over [no_glaucoma, glaucoma]; returns per-class probabilities and the predicted label."

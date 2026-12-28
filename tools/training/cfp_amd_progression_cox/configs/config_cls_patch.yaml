@@ -1,0 +1,39 @@
+run_tag: areds_cox_v1
+seed: 42
+
+train_csv: ${EYEAI_DATA}/datasets/AREDS/amd_progression_cox/train.csv
+val_csv:   ${EYEAI_DATA}/datasets/AREDS/amd_progression_cox/val.csv
+test_csv:  ${EYEAI_DATA}/datasets/AREDS/amd_progression_cox/test.csv
+
+weights_path: ${EYEAI_ROOT}/upstream/RETFound/weights/RETFound_mae_natureCFP/RETFound_mae_natureCFP.pth
+retfound_repo: ${EYEAI_ROOT}/upstream/RETFound
+img_size: 224
+
+pool: cls_patch
+hidden_dim: 512
+dropout: 0.1
+
+event_column: event
+duration_column: delta
+path_column: image_path
+pid_column: pid
+eye_column: eye
+
+batch_size: 512
+num_workers: 8
+max_epochs: 30
+lr: 1.0e-3
+weight_decay: 1.0e-4
+warmup_epochs: 1
+patience: 30
+min_delta: 0.001
+amp: true
+
+loss_type: cox_ph
+
+eval_aggregations: [per_image, eye_mean, eye_max]
+bootstrap_n: 1000
+fit_baseline_hazard: false
+
+output_root: ${EYEAI_ROOT}/tools/training/cfp_amd_progression_cox/outputs
+log_root:    ${EYEAI_ROOT}/tools/training/cfp_amd_progression_cox/logs

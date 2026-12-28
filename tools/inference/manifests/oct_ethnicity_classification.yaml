@@ -1,0 +1,26 @@
+tool_name: oct_ethnicity_classification
+modality: OCT
+backbone_id: RETFound-OCT
+pool: cls_patch
+head:
+  type: mlp
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 6
+  dropout: 0.1
+  checkpoint: heads/oct_ethnicity_classification.pt
+output:
+  type: classification
+  labels:
+    - white
+    - mixed
+    - asian
+    - black
+    - chinese
+    - other
+  threshold: 0.5
+source_eval: tools/training/oct_ethnicity_classification/probe/eval.py
+details:
+  summary: "Predicts self-reported ethnicity from an OCT image using a frozen RETFound-OCT ViT-L/16 backbone with an MLP classification head."
+  input: "A single OCT image."
+  output: "Multi-class classification over [white, mixed, asian, black, chinese, other]; returns per-class probabilities and the predicted label."

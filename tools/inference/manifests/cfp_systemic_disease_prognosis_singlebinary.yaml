@@ -1,0 +1,26 @@
+tool_name: cfp_systemic_disease_prognosis_singlebinary
+modality: CFP
+backbone_id: RETFound-CFP
+pool: cls_patch
+head:
+  type: mlp
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 1
+  dropout: 0.1
+  checkpoints:
+    copd:          heads/cfp_systemic_disease_prognosis_singlebinary/copd.pt
+    dementia:      heads/cfp_systemic_disease_prognosis_singlebinary/dementia.pt
+    esrd:          heads/cfp_systemic_disease_prognosis_singlebinary/esrd.pt
+    mi:            heads/cfp_systemic_disease_prognosis_singlebinary/mi.pt
+    parkinsonism:  heads/cfp_systemic_disease_prognosis_singlebinary/parkinsonism.pt
+    stroke:        heads/cfp_systemic_disease_prognosis_singlebinary/stroke.pt
+output:
+  type: multilabel
+  labels: [copd, dementia, esrd, mi, parkinsonism, stroke]
+  threshold: 0.5
+source_eval: tools/training/cfp_systemic_disease_prognosis_singlebinary/probe/eval.py
+details:
+  summary: "Predicts incident risk for six systemic diseases from a color fundus photograph using a frozen RETFound-CFP ViT-L/16 backbone with per-disease MLP binary heads."
+  input: "A single color fundus photograph (CFP)."
+  output: "Multilabel over [copd, dementia, esrd, mi, parkinsonism, stroke]; returns a per-disease probability and the set of diseases predicted positive."

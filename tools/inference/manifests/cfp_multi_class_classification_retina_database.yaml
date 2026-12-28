@@ -1,0 +1,26 @@
+tool_name: cfp_multi_class_classification_retina_database
+modality: CFP
+backbone_id: RETFound-CFP
+pool: cls_patch
+head:
+  type: mlp
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 6
+  dropout: 0.1
+  checkpoint: heads/cfp_multi_class_classification_retina_database.pt
+output:
+  type: multilabel
+  labels:
+    - diabetic_retinopathy
+    - macular_edema
+    - normal
+    - glaucoma_negative
+    - glaucoma_suspicious
+    - glaucoma_definite
+  threshold: 0.5
+source_eval: tools/training/cfp_multi_class_classification_retina_database/probe/eval.py
+details:
+  summary: "Performs mixed-head retinal classification from a color fundus photograph using a frozen RETFound-CFP ViT-L/16 backbone with an MLP mixed head, trained on the Retina Database dataset."
+  input: "A single color fundus photograph (CFP)."
+  output: "Mixed head with 6 output logits: logits[0:3] decoded as 3 independent binary labels via sigmoid [diabetic_retinopathy, macular_edema, normal]; logits[3:6] decoded as a 3-class glaucoma grade via softmax+argmax [glaucoma_negative, glaucoma_suspicious, glaucoma_definite]; returns per-label binary probabilities and predicted glaucoma grade."

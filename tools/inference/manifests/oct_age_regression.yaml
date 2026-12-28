@@ -1,0 +1,22 @@
+tool_name: oct_age_regression
+modality: OCT
+backbone_id: RETFound-OCT
+pool: cls_patch
+head:
+  type: mlp
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 1
+  dropout: 0.1
+  checkpoint: heads/oct_age_regression.pt
+output:
+  type: regression
+  unit: years
+  denorm:
+    mean: 56.789822401245026
+    std: 8.132010337956402
+source_eval: tools/training/oct_age_regression/probe/eval.py
+details:
+  summary: "Estimates age from an OCT image using a frozen RETFound-OCT ViT-L/16 backbone with an MLP regression head."
+  input: "A single OCT image."
+  output: "Regression: predicted age in years."

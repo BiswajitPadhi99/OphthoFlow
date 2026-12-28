@@ -1,0 +1,20 @@
+tool_name: cfp_amd_binary_classification
+modality: CFP
+backbone_id: RETFound-CFP
+pool: cls_patch
+head:
+  type: mlp
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 1
+  dropout: 0.1
+  checkpoint: heads/cfp_amd_binary_classification.pt
+output:
+  type: classification
+  labels: ["no_amd", "amd"]
+  threshold: 0.5
+source_eval: tools/training/cfp_amd_binary_classification/probe/eval.py
+details:
+  summary: "Classifies the presence of age-related macular degeneration (AMD) from a color fundus photograph using a frozen RETFound-CFP ViT-L/16 backbone with an MLP classification head."
+  input: "A single color fundus photograph (CFP)."
+  output: "Binary classification over [no_amd, amd]; returns per-class probabilities and the predicted label."

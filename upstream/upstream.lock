@@ -1,0 +1,50 @@
+{
+  "repos": [
+    {
+      "name": "RETFound",
+      "dir": "RETFound",
+      "url": "https://github.com/rmaphoh/RETFound.git",
+      "commit": "ae9a9ecf37857cf47b8aa9f87cd6f710d75db287",
+      "added": []
+    },
+    {
+      "name": "llava",
+      "dir": "llava",
+      "url": "https://github.com/haotian-liu/llava",
+      "commit": "c121f0432da27facab705978f83c4ada465e46fd",
+      "added": [
+        "setup_env.sh",
+        "install_flashattn.sh"
+      ]
+    },
+    {
+      "name": "pytorch-CycleGAN-and-pix2pix",
+      "dir": "pytorch-CycleGAN-and-pix2pix",
+      "url": "https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix.git",
+      "commit": "2a7afba2895d52556dd5dfe07e8555ef657ced6f",
+      "added": [],
+      "patch": "patches/pytorch-CycleGAN-and-pix2pix.patch"
+    },
+    {
+      "name": "RetSAM",
+      "dir": "RetSAM",
+      "url": "https://github.com/Wzhjerry/RetSAM.git",
+      "commit": "a78d16324ea3f98e95de3bfd34aab0527e3bcfb9",
+      "added": []
+    },
+    {
+      "name": "XOCT",
+      "dir": "XOCT",
+      "url": "https://github.com/uci-cbcl/XOCT.git",
+      "commit": "7d5596b4422e303e64616e8ce85c7620c4e3a133",
+      "added": []
+    },
+    {
+      "name": "Harvard-GF",
+      "dir": "Harvard-GF",
+      "url": "https://github.com/Harvard-Ophthalmology-AI-Lab/Harvard-GF.git",
+      "commit": "aec8f707f50226af0be3babeba158e54bc9e499e",
+      "added": []
+    }
+  ]
+}

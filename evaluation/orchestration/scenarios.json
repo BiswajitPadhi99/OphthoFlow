@@ -1,0 +1,2053 @@
+{
+  "C1": {
+    "scenario_id": "C1",
+    "title": "DR severity",
+    "modality": "CFP",
+    "category": "chain",
+    "tools": [
+      {
+        "name": "cfp_dr_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_dr_severity_grading",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_dr_classification",
+      "cfp_dr_severity_grading"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_dr_classification",
+        "cfp_dr_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "C2": {
+    "scenario_id": "C2",
+    "title": "DR severity + localization",
+    "modality": "CFP",
+    "category": "chain",
+    "tools": [
+      {
+        "name": "cfp_dr_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_dr_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_dr_lesion_segmentation",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_dr_classification",
+      "cfp_dr_severity_grading",
+      "cfp_dr_lesion_segmentation"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_dr_classification",
+        "cfp_dr_severity_grading"
+      ],
+      [
+        "cfp_dr_severity_grading",
+        "cfp_dr_lesion_segmentation"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "C3": {
+    "scenario_id": "C3",
+    "title": "DR severity + management",
+    "modality": "CFP",
+    "category": "chain",
+    "tools": [
+      {
+        "name": "cfp_dr_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_dr_severity_grading",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_dr_classification",
+      "cfp_dr_severity_grading"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_dr_classification",
+        "cfp_dr_severity_grading"
+      ]
+    ],
+    "kb_required": true,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "C4": {
+    "scenario_id": "C4",
+    "title": "DR severity + localization + management",
+    "modality": "CFP",
+    "category": "chain",
+    "tools": [
+      {
+        "name": "cfp_dr_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_dr_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_dr_lesion_segmentation",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_dr_classification",
+      "cfp_dr_severity_grading",
+      "cfp_dr_lesion_segmentation"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_dr_classification",
+        "cfp_dr_severity_grading"
+      ],
+      [
+        "cfp_dr_severity_grading",
+        "cfp_dr_lesion_segmentation"
+      ]
+    ],
+    "kb_required": true,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "C5": {
+    "scenario_id": "C5",
+    "title": "AMD staging",
+    "modality": "CFP",
+    "category": "chain",
+    "tools": [
+      {
+        "name": "cfp_amd_binary_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_severity_grading",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_amd_binary_classification",
+      "cfp_amd_severity_grading"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_amd_binary_classification",
+        "cfp_amd_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "C6": {
+    "scenario_id": "C6",
+    "title": "AMD staging + outlook",
+    "modality": "CFP",
+    "category": "chain",
+    "tools": [
+      {
+        "name": "cfp_amd_binary_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_progression_cox",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_amd_binary_classification",
+      "cfp_amd_severity_grading",
+      "cfp_amd_progression_cox"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_amd_binary_classification",
+        "cfp_amd_severity_grading"
+      ],
+      [
+        "cfp_amd_severity_grading",
+        "cfp_amd_progression_cox"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "C7": {
+    "scenario_id": "C7",
+    "title": "AMD staging + management",
+    "modality": "CFP",
+    "category": "chain",
+    "tools": [
+      {
+        "name": "cfp_amd_binary_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_severity_grading",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_amd_binary_classification",
+      "cfp_amd_severity_grading"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_amd_binary_classification",
+        "cfp_amd_severity_grading"
+      ]
+    ],
+    "kb_required": true,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "C8": {
+    "scenario_id": "C8",
+    "title": "AMD staging + outlook + management",
+    "modality": "CFP",
+    "category": "chain",
+    "tools": [
+      {
+        "name": "cfp_amd_binary_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_progression_cox",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_amd_binary_classification",
+      "cfp_amd_severity_grading",
+      "cfp_amd_progression_cox"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_amd_binary_classification",
+        "cfp_amd_severity_grading"
+      ],
+      [
+        "cfp_amd_severity_grading",
+        "cfp_amd_progression_cox"
+      ]
+    ],
+    "kb_required": true,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "C9": {
+    "scenario_id": "C9",
+    "title": "Glaucoma assessment with measurement",
+    "modality": "CFP",
+    "category": "chain",
+    "tools": [
+      {
+        "name": "cfp_glaucoma_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_cup_disc_segmentation",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_glaucoma_classification",
+      "cfp_cup_disc_segmentation"
+    ],
+    "hard_order": [],
+    "soft_order": [],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "C10": {
+    "scenario_id": "C10",
+    "title": "Glaucoma assessment + referral",
+    "modality": "CFP",
+    "category": "chain",
+    "tools": [
+      {
+        "name": "cfp_glaucoma_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_cup_disc_segmentation",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_glaucoma_classification",
+      "cfp_cup_disc_segmentation"
+    ],
+    "hard_order": [],
+    "soft_order": [],
+    "kb_required": true,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "C11": {
+    "scenario_id": "C11",
+    "title": "AMD-OCT staging",
+    "modality": "OCT",
+    "category": "chain",
+    "tools": [
+      {
+        "name": "oct_amd_classification",
+        "gate": null
+      },
+      {
+        "name": "oct_amd_severity_grading",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "oct_amd_classification",
+      "oct_amd_severity_grading"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "oct_amd_classification",
+        "oct_amd_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "C12": {
+    "scenario_id": "C12",
+    "title": "AMD-OCT staging + management",
+    "modality": "OCT",
+    "category": "chain",
+    "tools": [
+      {
+        "name": "oct_amd_classification",
+        "gate": null
+      },
+      {
+        "name": "oct_amd_severity_grading",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "oct_amd_classification",
+      "oct_amd_severity_grading"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "oct_amd_classification",
+        "oct_amd_severity_grading"
+      ]
+    ],
+    "kb_required": true,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N1": {
+    "scenario_id": "N1",
+    "title": "DR + AMD",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_dr_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_dr_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_binary_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_severity_grading",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_dr_classification",
+      "cfp_dr_severity_grading",
+      "cfp_amd_binary_classification",
+      "cfp_amd_severity_grading"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_dr_classification",
+        "cfp_dr_severity_grading"
+      ],
+      [
+        "cfp_amd_binary_classification",
+        "cfp_amd_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N2": {
+    "scenario_id": "N2",
+    "title": "DR + glaucoma",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_dr_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_dr_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_glaucoma_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_cup_disc_segmentation",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_dr_classification",
+      "cfp_dr_severity_grading",
+      "cfp_glaucoma_classification",
+      "cfp_cup_disc_segmentation"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_dr_classification",
+        "cfp_dr_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N3": {
+    "scenario_id": "N3",
+    "title": "AMD + glaucoma",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_amd_binary_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_glaucoma_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_cup_disc_segmentation",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_amd_binary_classification",
+      "cfp_amd_severity_grading",
+      "cfp_glaucoma_classification",
+      "cfp_cup_disc_segmentation"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_amd_binary_classification",
+        "cfp_amd_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N4": {
+    "scenario_id": "N4",
+    "title": "DR + CDR",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_dr_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_dr_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_cup_disc_segmentation",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_dr_classification",
+      "cfp_dr_severity_grading",
+      "cfp_cup_disc_segmentation"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_dr_classification",
+        "cfp_dr_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N5": {
+    "scenario_id": "N5",
+    "title": "AMD + vessel metrics",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_amd_binary_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_vessel_segmentation",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_amd_binary_classification",
+      "cfp_amd_severity_grading"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_amd_binary_classification",
+        "cfp_amd_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N6": {
+    "scenario_id": "N6",
+    "title": "Glaucoma + vessel metrics",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_glaucoma_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_cup_disc_segmentation",
+        "gate": null
+      },
+      {
+        "name": "cfp_vessel_segmentation",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_glaucoma_classification",
+      "cfp_cup_disc_segmentation"
+    ],
+    "hard_order": [],
+    "soft_order": [],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N7": {
+    "scenario_id": "N7",
+    "title": "Glaucoma + sex",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_glaucoma_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_cup_disc_segmentation",
+        "gate": null
+      },
+      {
+        "name": "cfp_sex_classification",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_glaucoma_classification",
+      "cfp_cup_disc_segmentation"
+    ],
+    "hard_order": [],
+    "soft_order": [],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N8": {
+    "scenario_id": "N8",
+    "title": "AMD + age",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_amd_binary_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_age_regression",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_amd_binary_classification",
+      "cfp_amd_severity_grading"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_amd_binary_classification",
+        "cfp_amd_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N9": {
+    "scenario_id": "N9",
+    "title": "DR + systemic risk",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_dr_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_dr_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_systemic_disease_prognosis_singlebinary",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_dr_classification",
+      "cfp_dr_severity_grading"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_dr_classification",
+        "cfp_dr_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N10": {
+    "scenario_id": "N10",
+    "title": "AMD + systemic risk",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_amd_binary_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_systemic_disease_prognosis_singlebinary",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_amd_binary_classification",
+      "cfp_amd_severity_grading"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_amd_binary_classification",
+        "cfp_amd_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N11": {
+    "scenario_id": "N11",
+    "title": "AMD + generation",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_amd_binary_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp2oct_generation",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_amd_binary_classification",
+      "cfp_amd_severity_grading"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_amd_binary_classification",
+        "cfp_amd_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N12": {
+    "scenario_id": "N12",
+    "title": "Glaucoma + generation",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_glaucoma_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_cup_disc_segmentation",
+        "gate": null
+      },
+      {
+        "name": "cfp2oct_generation",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_glaucoma_classification",
+      "cfp_cup_disc_segmentation"
+    ],
+    "hard_order": [],
+    "soft_order": [],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N13": {
+    "scenario_id": "N13",
+    "title": "AMD-OCT + age",
+    "modality": "OCT",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "oct_amd_classification",
+        "gate": null
+      },
+      {
+        "name": "oct_amd_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "oct_age_regression",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "oct_amd_classification",
+      "oct_amd_severity_grading"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "oct_amd_classification",
+        "oct_amd_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N14": {
+    "scenario_id": "N14",
+    "title": "AMD-SLO + generation",
+    "modality": "SLO",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "slo_amd_classification",
+        "gate": null
+      },
+      {
+        "name": "slo_amd_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "slo2oct_generation",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "slo_amd_classification",
+      "slo_amd_severity_grading"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "slo_amd_classification",
+        "slo_amd_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N31": {
+    "scenario_id": "N31",
+    "title": "RNFLT glaucoma + age",
+    "modality": "RNFLT",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "rnflt_glaucoma_classification",
+        "gate": null
+      },
+      {
+        "name": "rnflt_age_regression",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "rnflt_glaucoma_classification"
+    ],
+    "hard_order": [],
+    "soft_order": [],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N33": {
+    "scenario_id": "N33",
+    "title": "GL-OCT + age",
+    "modality": "OCT",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "oct_glaucoma_classification",
+        "gate": null
+      },
+      {
+        "name": "oct_age_regression",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "oct_glaucoma_classification"
+    ],
+    "hard_order": [],
+    "soft_order": [],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N34": {
+    "scenario_id": "N34",
+    "title": "DR-SLO + sex",
+    "modality": "SLO",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "slo_dr_classification",
+        "gate": null
+      },
+      {
+        "name": "slo_sex_classification",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "slo_dr_classification"
+    ],
+    "hard_order": [],
+    "soft_order": [],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N35": {
+    "scenario_id": "N35",
+    "title": "DR + other-disease panel",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_dr_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_dr_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_multi_disease_classification",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_dr_classification",
+      "cfp_dr_severity_grading",
+      "cfp_multi_disease_classification"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_dr_classification",
+        "cfp_dr_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N15": {
+    "scenario_id": "N15",
+    "title": "DR + CDR + age",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_dr_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_dr_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_cup_disc_segmentation",
+        "gate": null
+      },
+      {
+        "name": "cfp_age_regression",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_dr_classification",
+      "cfp_dr_severity_grading",
+      "cfp_cup_disc_segmentation"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_dr_classification",
+        "cfp_dr_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N17": {
+    "scenario_id": "N17",
+    "title": "DR + profile + management",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_dr_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_dr_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_age_regression",
+        "gate": null
+      },
+      {
+        "name": "cfp_sex_classification",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_dr_classification",
+      "cfp_dr_severity_grading"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_dr_classification",
+        "cfp_dr_severity_grading"
+      ]
+    ],
+    "kb_required": true,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N18": {
+    "scenario_id": "N18",
+    "title": "AMD + systemic + management",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_amd_binary_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_systemic_disease_prognosis_singlebinary",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_amd_binary_classification",
+      "cfp_amd_severity_grading"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_amd_binary_classification",
+        "cfp_amd_severity_grading"
+      ]
+    ],
+    "kb_required": true,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N19": {
+    "scenario_id": "N19",
+    "title": "AMD + glaucoma + age",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_amd_binary_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_glaucoma_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_cup_disc_segmentation",
+        "gate": null
+      },
+      {
+        "name": "cfp_age_regression",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_amd_binary_classification",
+      "cfp_amd_severity_grading",
+      "cfp_glaucoma_classification",
+      "cfp_cup_disc_segmentation"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_amd_binary_classification",
+        "cfp_amd_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N20": {
+    "scenario_id": "N20",
+    "title": "Glaucoma + age + generation",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_glaucoma_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_cup_disc_segmentation",
+        "gate": null
+      },
+      {
+        "name": "cfp_age_regression",
+        "gate": null
+      },
+      {
+        "name": "cfp2oct_generation",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_glaucoma_classification",
+      "cfp_cup_disc_segmentation"
+    ],
+    "hard_order": [],
+    "soft_order": [],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N21": {
+    "scenario_id": "N21",
+    "title": "Glaucoma + vessel + sex",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_glaucoma_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_cup_disc_segmentation",
+        "gate": null
+      },
+      {
+        "name": "cfp_vessel_segmentation",
+        "gate": null
+      },
+      {
+        "name": "cfp_sex_classification",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_glaucoma_classification",
+      "cfp_cup_disc_segmentation"
+    ],
+    "hard_order": [],
+    "soft_order": [],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N22": {
+    "scenario_id": "N22",
+    "title": "AMD-OCT + multi-disease + age",
+    "modality": "OCT",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "oct_amd_classification",
+        "gate": null
+      },
+      {
+        "name": "oct_amd_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "oct_multi_disease_classification",
+        "gate": null
+      },
+      {
+        "name": "oct_age_regression",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "oct_amd_classification",
+      "oct_amd_severity_grading",
+      "oct_multi_disease_classification"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "oct_amd_classification",
+        "oct_amd_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N23": {
+    "scenario_id": "N23",
+    "title": "AMD-OCT + systemic + sex",
+    "modality": "OCT",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "oct_amd_classification",
+        "gate": null
+      },
+      {
+        "name": "oct_amd_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "oct_systemic_disease_prognosis_singlebinary",
+        "gate": null
+      },
+      {
+        "name": "oct_sex_classification",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "oct_amd_classification",
+      "oct_amd_severity_grading"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "oct_amd_classification",
+        "oct_amd_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N24": {
+    "scenario_id": "N24",
+    "title": "GL-SLO + CDR + age",
+    "modality": "SLO",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "slo_glaucoma_classification",
+        "gate": null
+      },
+      {
+        "name": "slo_od_oc_segmentation",
+        "gate": null
+      },
+      {
+        "name": "slo_age_regression",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "slo_glaucoma_classification",
+      "slo_od_oc_segmentation"
+    ],
+    "hard_order": [],
+    "soft_order": [],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N25": {
+    "scenario_id": "N25",
+    "title": "AMD-SLO + age",
+    "modality": "SLO",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "slo_amd_classification",
+        "gate": null
+      },
+      {
+        "name": "slo_amd_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "slo_age_regression",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "slo_amd_classification",
+      "slo_amd_severity_grading"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "slo_amd_classification",
+        "slo_amd_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N32": {
+    "scenario_id": "N32",
+    "title": "RNFLT glaucoma + sex + age",
+    "modality": "RNFLT",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "rnflt_glaucoma_classification",
+        "gate": null
+      },
+      {
+        "name": "rnflt_sex_classification",
+        "gate": null
+      },
+      {
+        "name": "rnflt_age_regression",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "rnflt_glaucoma_classification"
+    ],
+    "hard_order": [],
+    "soft_order": [],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N27": {
+    "scenario_id": "N27",
+    "title": "AMD + glaucoma + age + systemic",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_amd_binary_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_glaucoma_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_cup_disc_segmentation",
+        "gate": null
+      },
+      {
+        "name": "cfp_age_regression",
+        "gate": null
+      },
+      {
+        "name": "cfp_systemic_disease_prognosis_singlebinary",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_amd_binary_classification",
+      "cfp_amd_severity_grading",
+      "cfp_glaucoma_classification",
+      "cfp_cup_disc_segmentation"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_amd_binary_classification",
+        "cfp_amd_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N28": {
+    "scenario_id": "N28",
+    "title": "DR + AMD + CDR + management",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_dr_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_dr_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_binary_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "cfp_cup_disc_segmentation",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_dr_classification",
+      "cfp_dr_severity_grading",
+      "cfp_amd_binary_classification",
+      "cfp_amd_severity_grading",
+      "cfp_cup_disc_segmentation"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "cfp_dr_classification",
+        "cfp_dr_severity_grading"
+      ],
+      [
+        "cfp_amd_binary_classification",
+        "cfp_amd_severity_grading"
+      ]
+    ],
+    "kb_required": true,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N29": {
+    "scenario_id": "N29",
+    "title": "Glaucoma + vessel + systemic + management",
+    "modality": "CFP",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "cfp_glaucoma_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_cup_disc_segmentation",
+        "gate": null
+      },
+      {
+        "name": "cfp_vessel_segmentation",
+        "gate": null
+      },
+      {
+        "name": "cfp_systemic_disease_prognosis_singlebinary",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_glaucoma_classification",
+      "cfp_cup_disc_segmentation"
+    ],
+    "hard_order": [],
+    "soft_order": [],
+    "kb_required": true,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "N30": {
+    "scenario_id": "N30",
+    "title": "AMD-OCT + multi-disease + age + systemic",
+    "modality": "OCT",
+    "category": "n_part",
+    "tools": [
+      {
+        "name": "oct_amd_classification",
+        "gate": null
+      },
+      {
+        "name": "oct_amd_severity_grading",
+        "gate": null
+      },
+      {
+        "name": "oct_multi_disease_classification",
+        "gate": null
+      },
+      {
+        "name": "oct_age_regression",
+        "gate": null
+      },
+      {
+        "name": "oct_systemic_disease_prognosis_singlebinary",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "oct_amd_classification",
+      "oct_amd_severity_grading",
+      "oct_multi_disease_classification"
+    ],
+    "hard_order": [],
+    "soft_order": [
+      [
+        "oct_amd_classification",
+        "oct_amd_severity_grading"
+      ]
+    ],
+    "kb_required": false,
+    "branches": [
+      null
+    ],
+    "gate_dataset": null
+  },
+  "D1": {
+    "scenario_id": "D1",
+    "title": "DR: grade if present",
+    "modality": "CFP",
+    "category": "conditional",
+    "tools": [
+      {
+        "name": "cfp_dr_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_dr_severity_grading",
+        "gate": "positive"
+      }
+    ],
+    "anchor_chain": [
+      "cfp_dr_classification",
+      "cfp_dr_severity_grading"
+    ],
+    "hard_order": [
+      [
+        "cfp_dr_classification",
+        "cfp_dr_severity_grading"
+      ]
+    ],
+    "soft_order": [],
+    "kb_required": false,
+    "branches": [
+      "negative",
+      "positive"
+    ],
+    "gate_dataset": "CFP_DR"
+  },
+  "D2": {
+    "scenario_id": "D2",
+    "title": "DR: grade and localize if present",
+    "modality": "CFP",
+    "category": "conditional",
+    "tools": [
+      {
+        "name": "cfp_dr_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_dr_severity_grading",
+        "gate": "positive"
+      },
+      {
+        "name": "cfp_dr_lesion_segmentation",
+        "gate": "positive"
+      }
+    ],
+    "anchor_chain": [
+      "cfp_dr_classification",
+      "cfp_dr_severity_grading",
+      "cfp_dr_lesion_segmentation"
+    ],
+    "hard_order": [
+      [
+        "cfp_dr_classification",
+        "cfp_dr_severity_grading"
+      ],
+      [
+        "cfp_dr_severity_grading",
+        "cfp_dr_lesion_segmentation"
+      ]
+    ],
+    "soft_order": [],
+    "kb_required": false,
+    "branches": [
+      "negative",
+      "positive"
+    ],
+    "gate_dataset": "CFP_DR"
+  },
+  "D3": {
+    "scenario_id": "D3",
+    "title": "DR: grade if present + management",
+    "modality": "CFP",
+    "category": "conditional",
+    "tools": [
+      {
+        "name": "cfp_dr_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_dr_severity_grading",
+        "gate": "positive"
+      }
+    ],
+    "anchor_chain": [
+      "cfp_dr_classification",
+      "cfp_dr_severity_grading"
+    ],
+    "hard_order": [
+      [
+        "cfp_dr_classification",
+        "cfp_dr_severity_grading"
+      ]
+    ],
+    "soft_order": [],
+    "kb_required": true,
+    "branches": [
+      "negative",
+      "positive"
+    ],
+    "gate_dataset": "CFP_DR"
+  },
+  "D4": {
+    "scenario_id": "D4",
+    "title": "DR: grade if present \u2225 systemic",
+    "modality": "CFP",
+    "category": "conditional",
+    "tools": [
+      {
+        "name": "cfp_dr_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_dr_severity_grading",
+        "gate": "positive"
+      },
+      {
+        "name": "cfp_systemic_disease_prognosis_singlebinary",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_dr_classification",
+      "cfp_dr_severity_grading"
+    ],
+    "hard_order": [
+      [
+        "cfp_dr_classification",
+        "cfp_dr_severity_grading"
+      ]
+    ],
+    "soft_order": [],
+    "kb_required": false,
+    "branches": [
+      "negative",
+      "positive"
+    ],
+    "gate_dataset": "CFP_DR"
+  },
+  "D5": {
+    "scenario_id": "D5",
+    "title": "DR: grade if present \u2225 systemic + management",
+    "modality": "CFP",
+    "category": "conditional",
+    "tools": [
+      {
+        "name": "cfp_dr_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_dr_severity_grading",
+        "gate": "positive"
+      },
+      {
+        "name": "cfp_systemic_disease_prognosis_singlebinary",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_dr_classification",
+      "cfp_dr_severity_grading"
+    ],
+    "hard_order": [
+      [
+        "cfp_dr_classification",
+        "cfp_dr_severity_grading"
+      ]
+    ],
+    "soft_order": [],
+    "kb_required": true,
+    "branches": [
+      "negative",
+      "positive"
+    ],
+    "gate_dataset": "CFP_DR"
+  },
+  "D6": {
+    "scenario_id": "D6",
+    "title": "AMD: stage if present",
+    "modality": "CFP",
+    "category": "conditional",
+    "tools": [
+      {
+        "name": "cfp_amd_binary_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_severity_grading",
+        "gate": "positive"
+      }
+    ],
+    "anchor_chain": [
+      "cfp_amd_binary_classification",
+      "cfp_amd_severity_grading"
+    ],
+    "hard_order": [
+      [
+        "cfp_amd_binary_classification",
+        "cfp_amd_severity_grading"
+      ]
+    ],
+    "soft_order": [],
+    "kb_required": false,
+    "branches": [
+      "negative",
+      "positive"
+    ],
+    "gate_dataset": "AREDS_amd_severity_12class"
+  },
+  "D7": {
+    "scenario_id": "D7",
+    "title": "AMD: outlook if **not yet late**",
+    "modality": "CFP",
+    "category": "conditional",
+    "tools": [
+      {
+        "name": "cfp_amd_binary_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_severity_grading",
+        "gate": "positive"
+      },
+      {
+        "name": "cfp_amd_progression_cox",
+        "gate": "pre_late"
+      }
+    ],
+    "anchor_chain": [
+      "cfp_amd_binary_classification",
+      "cfp_amd_severity_grading",
+      "cfp_amd_progression_cox"
+    ],
+    "hard_order": [
+      [
+        "cfp_amd_binary_classification",
+        "cfp_amd_severity_grading"
+      ],
+      [
+        "cfp_amd_severity_grading",
+        "cfp_amd_progression_cox"
+      ]
+    ],
+    "soft_order": [],
+    "kb_required": false,
+    "branches": [
+      "negative",
+      "pre_late",
+      "late"
+    ],
+    "gate_dataset": "AREDS_amd_severity_12class"
+  },
+  "D8": {
+    "scenario_id": "D8",
+    "title": "AMD: outlook if not yet late + management",
+    "modality": "CFP",
+    "category": "conditional",
+    "tools": [
+      {
+        "name": "cfp_amd_binary_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_severity_grading",
+        "gate": "positive"
+      },
+      {
+        "name": "cfp_amd_progression_cox",
+        "gate": "pre_late"
+      }
+    ],
+    "anchor_chain": [
+      "cfp_amd_binary_classification",
+      "cfp_amd_severity_grading",
+      "cfp_amd_progression_cox"
+    ],
+    "hard_order": [
+      [
+        "cfp_amd_binary_classification",
+        "cfp_amd_severity_grading"
+      ],
+      [
+        "cfp_amd_severity_grading",
+        "cfp_amd_progression_cox"
+      ]
+    ],
+    "soft_order": [],
+    "kb_required": true,
+    "branches": [
+      "negative",
+      "pre_late",
+      "late"
+    ],
+    "gate_dataset": "AREDS_amd_severity_12class"
+  },
+  "D9": {
+    "scenario_id": "D9",
+    "title": "AMD: outlook if not yet late \u2225 sex \u2225 generation",
+    "modality": "CFP",
+    "category": "conditional",
+    "tools": [
+      {
+        "name": "cfp_amd_binary_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp_amd_severity_grading",
+        "gate": "positive"
+      },
+      {
+        "name": "cfp_amd_progression_cox",
+        "gate": "pre_late"
+      },
+      {
+        "name": "cfp_sex_classification",
+        "gate": null
+      },
+      {
+        "name": "cfp2oct_generation",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "cfp_amd_binary_classification",
+      "cfp_amd_severity_grading",
+      "cfp_amd_progression_cox"
+    ],
+    "hard_order": [
+      [
+        "cfp_amd_binary_classification",
+        "cfp_amd_severity_grading"
+      ],
+      [
+        "cfp_amd_severity_grading",
+        "cfp_amd_progression_cox"
+      ]
+    ],
+    "soft_order": [],
+    "kb_required": false,
+    "branches": [
+      "negative",
+      "pre_late",
+      "late"
+    ],
+    "gate_dataset": "AREDS_amd_severity_12class"
+  },
+  "D10": {
+    "scenario_id": "D10",
+    "title": "AMD-OCT: stage if present",
+    "modality": "OCT",
+    "category": "conditional",
+    "tools": [
+      {
+        "name": "oct_amd_classification",
+        "gate": null
+      },
+      {
+        "name": "oct_amd_severity_grading",
+        "gate": "positive"
+      }
+    ],
+    "anchor_chain": [
+      "oct_amd_classification",
+      "oct_amd_severity_grading"
+    ],
+    "hard_order": [
+      [
+        "oct_amd_classification",
+        "oct_amd_severity_grading"
+      ]
+    ],
+    "soft_order": [],
+    "kb_required": false,
+    "branches": [
+      "negative",
+      "positive"
+    ],
+    "gate_dataset": "OCT_AMD"
+  },
+  "D11": {
+    "scenario_id": "D11",
+    "title": "AMD-SLO: stage if present \u2225 age",
+    "modality": "SLO",
+    "category": "conditional",
+    "tools": [
+      {
+        "name": "slo_amd_classification",
+        "gate": null
+      },
+      {
+        "name": "slo_amd_severity_grading",
+        "gate": "positive"
+      },
+      {
+        "name": "slo_age_regression",
+        "gate": null
+      }
+    ],
+    "anchor_chain": [
+      "slo_amd_classification",
+      "slo_amd_severity_grading"
+    ],
+    "hard_order": [
+      [
+        "slo_amd_classification",
+        "slo_amd_severity_grading"
+      ]
+    ],
+    "soft_order": [],
+    "kb_required": false,
+    "branches": [
+      "negative",
+      "positive"
+    ],
+    "gate_dataset": "SLO_AMD"
+  }
+}

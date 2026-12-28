@@ -1,0 +1,27 @@
+run_tag: quality_v1
+seed: 42
+
+train_csv: ${EYEAI_DATA}/datasets/UKB/quality/oct/train.csv
+val_csv:   ${EYEAI_DATA}/datasets/UKB/quality/oct/val.csv
+test_csv:  ${EYEAI_DATA}/datasets/UKB/quality/oct/id_test.csv
+
+weights_path: ${EYEAI_ROOT}/upstream/RETFound/weights/RETFound_mae_natureOCT/RETFound_mae_natureOCT.pth
+retfound_repo: ${EYEAI_ROOT}/upstream/RETFound
+img_size: 224
+
+pool: cls_patch
+hidden_dim: 512
+dropout: 0.1
+
+batch_size: 512
+num_workers: 8
+max_epochs: 30
+lr: 1.0e-3
+weight_decay: 1.0e-4
+warmup_epochs: 1
+patience: 30
+min_delta: 0.001
+amp: true
+
+output_root: ${EYEAI_ROOT}/tools/training/oct_quality_assessment/outputs
+log_root:    ${EYEAI_ROOT}/tools/training/oct_quality_assessment/logs

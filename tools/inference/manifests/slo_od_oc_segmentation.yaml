@@ -1,0 +1,22 @@
+tool_name: slo_od_oc_segmentation
+modality: SLO
+backbone_id: Swin-UNETR
+family: seg
+env: ${EYEAI_ENVS}/ophthoflow/bin/python
+model_type: swin_unetr_multitask
+tool_repo: ${EYEAI_ROOT}/tools/training/retsam_evaluation
+retsam_repo: ${EYEAI_ROOT}/upstream/RetSAM
+checkpoint: heads/slo_od_oc_segmentation.pt
+output_channels: [2, 3, 2, 4, 5]
+seg_task: od_oc
+output:
+  type: od_oc_segmentation
+  classes: {0: background, 1: disc, 2: cup}
+reliability:
+  model: SwinUNETR-finetuned
+  note: "fine-tuned on FairDomain-SLO held-out; full-FT shipped"
+source_eval: tools/training/slo_od_oc_segmentation/scripts/slurm_eval.sh
+details:
+  summary: "Segments the optic disc and cup from an SLO fundus image using a fine-tuned Swin-UNETR model."
+  input: "A single SLO (scanning laser ophthalmoscopy) fundus image."
+  output: "A disc/cup label-map mask (classes: background, disc, cup) saved as .npy plus a color overlay PNG, and derived scalars: vertical cup-to-disc ratio, area cup-to-disc ratio, and cup-offset direction."

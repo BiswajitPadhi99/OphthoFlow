@@ -1,0 +1,20 @@
+tool_name: cfp_multi_disease_classification
+modality: CFP
+backbone_id: RETFound-CFP
+pool: cls_patch
+head:
+  type: mlp
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 4
+  dropout: 0.1
+  checkpoint: heads/cfp_multi_disease_classification.pt
+output:
+  type: multilabel
+  labels: [HR, MYA, RVO, ERM]
+  threshold: 0.5
+source_eval: tools/training/cfp_multi_disease_classification/probe/eval.py
+details:
+  summary: "Performs 4-target multi-label retinal disease classification from a color fundus photograph using a frozen RETFound-CFP ViT-L/16 backbone with an MLP multilabel head."
+  input: "A single color fundus photograph (CFP)."
+  output: "Multilabel over [HR, MYA, RVO, ERM] (HR=Hypertensive Retinopathy, MYA=Myopia/Pathological Myopia, RVO=Retinal Vein Occlusion, ERM=Epiretinal Membrane); returns a per-target probability and the set of targets predicted positive."

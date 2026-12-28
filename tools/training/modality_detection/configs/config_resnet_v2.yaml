@@ -1,0 +1,33 @@
+run_tag: modality_detection_resnet_v2_reject
+seed: 42
+
+train_csv:    ${EYEAI_DATA}/datasets/task_datasets/modality_detection/train.csv
+val_csv:      ${EYEAI_DATA}/datasets/task_datasets/modality_detection/val.csv
+id_test_csv:  ${EYEAI_DATA}/datasets/task_datasets/modality_detection/id_test.csv
+ood_test_csv: ${EYEAI_DATA}/datasets/task_datasets/modality_detection/ood_test.csv
+
+arch: resnet50
+imagenet_weights: IMAGENET1K_V2
+num_classes: 5
+
+label_column: target
+path_column: image_path
+source_column: source_dataset
+
+img_size: 224
+randaug_num_ops: 2
+randaug_magnitude: 9
+random_erasing_p: 0.25
+rrc_scale_min: 0.5
+
+batch_size: 128
+num_workers: 16
+max_epochs: 30
+warmup_epochs: 3
+lr: 1.0e-4
+weight_decay: 0.05
+label_smoothing: 0.1
+amp: true
+
+output_root: ${EYEAI_ROOT}/tools/training/modality_detection/outputs
+log_root:    ${EYEAI_ROOT}/tools/training/modality_detection/logs

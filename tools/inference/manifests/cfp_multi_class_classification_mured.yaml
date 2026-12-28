@@ -1,0 +1,58 @@
+tool_name: cfp_multi_class_classification_mured
+modality: CFP
+backbone_id: RETFound-CFP
+pool: cls_patch
+head:
+  type: mlp
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 19
+  dropout: 0.1
+  checkpoint: heads/cfp_multi_class_classification_mured.pt
+output:
+  type: multilabel
+  labels:
+    - diabetic_retinopathy
+    - media_haze
+    - increased_cup_disc_ratio
+    - tessellated_fundus
+    - age_related_macular_degeneration
+    - drusen
+    - myopia
+    - branch_retinal_vein_occlusion
+    - optic_disc_pallor
+    - central_retinal_vein_occlusion
+    - choroidal_neovascularization
+    - retinitis
+    - optic_disc_edema
+    - laser_scars
+    - central_serous_retinopathy
+    - hypertensive_retinopathy
+    - arteriosclerotic_retinopathy
+    - chorioretinitis
+    - normal
+  threshold:
+    diabetic_retinopathy: 0.669205
+    media_haze: 0.760473
+    increased_cup_disc_ratio: 0.548704
+    tessellated_fundus: 0.612136
+    age_related_macular_degeneration: 0.667798
+    drusen: 0.507209
+    myopia: 0.725551
+    branch_retinal_vein_occlusion: 0.673836
+    optic_disc_pallor: 0.694613
+    central_retinal_vein_occlusion: 0.615435
+    choroidal_neovascularization: 0.405331
+    retinitis: 0.698844
+    optic_disc_edema: 0.673729
+    laser_scars: 0.789721
+    central_serous_retinopathy: 0.703753
+    hypertensive_retinopathy: 0.19498
+    arteriosclerotic_retinopathy: 0.468639
+    chorioretinitis: 0.83346
+    normal: 0.730674
+source_eval: tools/training/cfp_multi_class_classification_mured/probe/eval.py
+details:
+  summary: "Performs multi-label retinal disease classification from a color fundus photograph using a frozen RETFound-CFP ViT-L/16 backbone with an MLP multilabel head, trained on the MuReD dataset."
+  input: "A single color fundus photograph (CFP)."
+  output: "Multilabel over [diabetic_retinopathy, media_haze, increased_cup_disc_ratio, tessellated_fundus, age_related_macular_degeneration, drusen, myopia, branch_retinal_vein_occlusion, optic_disc_pallor, central_retinal_vein_occlusion, choroidal_neovascularization, retinitis, optic_disc_edema, laser_scars, central_serous_retinopathy, hypertensive_retinopathy, arteriosclerotic_retinopathy, chorioretinitis, normal]; returns a per-label probability and the set of labels predicted positive."

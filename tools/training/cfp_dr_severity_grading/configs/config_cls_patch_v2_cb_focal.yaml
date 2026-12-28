@@ -1,0 +1,39 @@
+run_tag: severity_v2_cb_focal
+seed: 42
+
+train_csv: ${EYEAI_DATA}/datasets/task_datasets/CFP_DR_severity_grading/train.csv
+val_csv:   ${EYEAI_DATA}/datasets/task_datasets/CFP_DR_severity_grading/val.csv
+test_csv:  ${EYEAI_DATA}/datasets/task_datasets/CFP_DR_severity_grading/test.csv
+
+weights_path: ${EYEAI_ROOT}/upstream/RETFound/weights/RETFound_mae_natureCFP/RETFound_mae_natureCFP.pth
+retfound_repo: ${EYEAI_ROOT}/upstream/RETFound
+img_size: 224
+
+pool: cls_patch
+hidden_dim: 512
+dropout: 0.1
+num_classes: 5
+
+label_column: target
+path_column: image_path
+source_column: source_dataset
+expected_source_names: [BRSET, mBRSET, DDR, EyePACS]
+class_labels: [no_DR, mild, moderate, severe, proliferative]
+
+loss_type: cb_focal
+focal_gamma: 2.0
+
+batch_size: 512
+num_workers: 8
+max_epochs: 30
+lr: 1.0e-3
+weight_decay: 1.0e-4
+warmup_epochs: 1
+patience: 30
+min_delta: 0.001
+amp: true
+
+sensitivity_at_specificity_targets: [0.90, 0.95, 0.99]
+
+output_root: ${EYEAI_ROOT}/tools/training/cfp_dr_severity_grading/outputs
+log_root:    ${EYEAI_ROOT}/tools/training/cfp_dr_severity_grading/logs

@@ -1,0 +1,142 @@
+{
+  "seed": 42,
+  "per_unit": 200,
+  "oversample": 3,
+  "provisional": false,
+  "n_items": 14000,
+  "n_units": 70,
+  "n_distinct_images": 14000,
+  "gate_filtered_out": 18,
+  "cluster_level_by_dataset": {
+    "AREDS_amd_severity_12class": [
+      "eye",
+      "image"
+    ],
+    "AREDS_progression_2yr": [
+      "eye"
+    ],
+    "AREDS_progression_4yr": [
+      "eye",
+      "image"
+    ],
+    "AREDS_progression_6yr": [
+      "eye"
+    ],
+    "AREDS_progression_8yr": [
+      "eye",
+      "image"
+    ],
+    "CFP_DR": [
+      "image"
+    ],
+    "CFP_DR_severity": [
+      "image"
+    ],
+    "CFP_Glaucoma": [
+      "image"
+    ],
+    "FairDomain_SLO": [
+      "image"
+    ],
+    "OCTDL": [
+      "image"
+    ],
+    "OCT_AMD": [
+      "image"
+    ],
+    "OCT_AMD_severity": [
+      "image"
+    ],
+    "OCT_Glaucoma": [
+      "image"
+    ],
+    "RNFLT_Glaucoma": [
+      "image"
+    ],
+    "SLO_AMD": [
+      "image"
+    ],
+    "SLO_AMD_severity": [
+      "image"
+    ],
+    "SLO_DR": [
+      "image"
+    ],
+    "SLO_Glaucoma": [
+      "image"
+    ],
+    "chaksu": [
+      "image"
+    ],
+    "e_ophtha_EX": [
+      "image"
+    ],
+    "g1020": [
+      "image"
+    ],
+    "hei_med": [
+      "image"
+    ],
+    "origa": [
+      "image"
+    ]
+  },
+  "per_scenario": {
+    "C1": 200,
+    "C10": 200,
+    "C11": 200,
+    "C12": 200,
+    "C2": 200,
+    "C3": 200,
+    "C4": 200,
+    "C5": 200,
+    "C6": 200,
+    "C7": 200,
+    "C8": 200,
+    "C9": 200,
+    "D1": 400,
+    "D10": 400,
+    "D11": 400,
+    "D2": 400,
+    "D3": 400,
+    "D4": 400,
+    "D5": 400,
+    "D6": 400,
+    "D7": 600,
+    "D8": 600,
+    "D9": 600,
+    "N1": 200,
+    "N10": 200,
+    "N11": 200,
+    "N12": 200,
+    "N13": 200,
+    "N14": 200,
+    "N15": 200,
+    "N17": 200,
+    "N18": 200,
+    "N19": 200,
+    "N2": 200,
+    "N20": 200,
+    "N21": 200,
+    "N22": 200,
+    "N23": 200,
+    "N24": 200,
+    "N25": 200,
+    "N27": 200,
+    "N28": 200,
+    "N29": 200,
+    "N3": 200,
+    "N30": 200,
+    "N31": 200,
+    "N32": 200,
+    "N33": 200,
+    "N34": 200,
+    "N35": 200,
+    "N4": 200,
+    "N5": 200,
+    "N6": 200,
+    "N7": 200,
+    "N8": 200,
+    "N9": 200
+  }
+}

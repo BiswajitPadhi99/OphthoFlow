@@ -1,0 +1,23 @@
+dataset_name: e_ophtha_ma
+loader_module: dataloader.e_ophtha
+loader_class: EOphthaDataset
+samples_csv: ${EYEAI_DATA}/datasets/segmentation_datasets/e_ophtha/samples_ma.csv
+subset: ma
+task_type: dr_lesion
+prediction_class: 2
+skip_inference: true
+skip_reason: "Microaneurysms have no corresponding class in the public RetSAM lesion head (lesion_s1 classes: 1=hemorrhage, 2=exudate, 3=cotton_wool_spot, 4=drusen). MA cannot be evaluated with this checkpoint."
+
+checkpoint: ${EYEAI_ROOT}/upstream/RetSAM/ckpt/retsam_v1_for_public.ckpt
+retsam_repo: ${EYEAI_ROOT}/upstream/RetSAM
+output_channels: [2, 3, 2, 4, 5]
+image_size: 640
+
+output_root: ${EYEAI_ROOT}/tools/training/retsam_evaluation/results
+
+bootstrap_n: 1000
+bootstrap_seed: 42
+
+paper_table: 11
+paper_linear_dsc: null
+paper_finetune_dsc: null

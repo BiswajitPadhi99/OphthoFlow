@@ -1,0 +1,19 @@
+tool_name: slo_race_classification
+modality: SLO
+backbone_id: RETFound-CFP
+pool: cls_patch
+head:
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 3
+  dropout: 0.1
+  checkpoint: heads/slo_race_classification.pt
+output:
+  type: classification
+  labels: ["asian", "black", "white"]
+  threshold: 0.5
+source_eval: tools/training/slo_race_classification/probe/eval.py
+details:
+  summary: "Predicts self-reported race from an SLO fundus image using a frozen RETFound-CFP ViT-L/16 backbone with an MLP classification head."
+  input: "A single SLO (scanning laser ophthalmoscopy) fundus image."
+  output: "Multi-class classification over [asian, black, white]; returns per-class probabilities and the predicted label."

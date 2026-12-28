@@ -1,0 +1,21 @@
+tool_name: rnflt_sex_classification
+modality: RNFLT
+backbone_id: ResNet-50
+family: resnet
+tool_repo: ${EYEAI_ROOT}/tools/training/rnflt_sex_classification
+checkpoint: heads/rnflt_sex_classification.pt
+in_channels: 3
+img_size: 224
+input_kind: rgb_imagenet
+resize_mode: stretch
+head:
+  out_dim: 1
+output:
+  type: classification
+  labels: ["female", "male"]
+  threshold: 0.5
+source_eval: tools/training/rnflt_sex_classification/probe/eval.py
+details:
+  summary: "Classifies biological sex from an RNFL thickness map using a full-finetune ResNet-50."
+  input: "An RNFL thickness (RNFLT) map rendered as a jet-colormap image."
+  output: "Binary classification over [female, male]; per-class probabilities and predicted label."

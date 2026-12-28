@@ -1,0 +1,22 @@
+dataset_name: hei_med
+loader_module: dataloader.hei_med
+loader_class: HeiMedDataset
+samples_csv: ${EYEAI_DATA}/datasets/segmentation_datasets/hei_med/samples.csv
+task_type: dr_lesion
+prediction_class: 2
+skip_inference: false
+skip_reason: null
+
+checkpoint: ${EYEAI_ROOT}/upstream/RetSAM/ckpt/retsam_v1_for_public.ckpt
+retsam_repo: ${EYEAI_ROOT}/upstream/RetSAM
+output_channels: [2, 3, 2, 4, 5]
+image_size: 640
+
+output_root: ${EYEAI_ROOT}/tools/training/retsam_evaluation/results
+
+bootstrap_n: 1000
+bootstrap_seed: 42
+
+paper_table: 10
+paper_linear_dsc: null
+paper_finetune_dsc: null

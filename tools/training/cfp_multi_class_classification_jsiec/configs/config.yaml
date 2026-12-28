@@ -1,0 +1,77 @@
+run_tag: jsiec_39class_v1
+seed: 42
+
+train_csv: ${EYEAI_DATA}/datasets/cfp_multi_disease_datasets/JSIEC_classification/train.csv
+val_csv:   ${EYEAI_DATA}/datasets/cfp_multi_disease_datasets/JSIEC_classification/val.csv
+test_csv:  ${EYEAI_DATA}/datasets/cfp_multi_disease_datasets/JSIEC_classification/id_test.csv
+
+class_weights_json: ${EYEAI_DATA}/datasets/cfp_multi_disease_datasets/JSIEC_classification/class_weights.json
+
+weights_path: ${EYEAI_ROOT}/upstream/RETFound/weights/RETFound_mae_natureCFP/RETFound_mae_natureCFP.pth
+retfound_repo: ${EYEAI_ROOT}/upstream/RETFound
+img_size: 224
+
+pool: cls_patch
+hidden_dim: 512
+dropout: 0.1
+num_classes: 39
+
+label_column: label_idx
+path_column: image_path
+
+class_labels:
+  - bietti_crystalline_dystrophy
+  - blurred_fundus_no_pdr
+  - blurred_fundus_suspected_pdr
+  - branch_retinal_vein_occlusion
+  - central_retinal_vein_occlusion
+  - central_serous_retinopathy
+  - chorioretinal_atrophy_coloboma
+  - congenital_disc_abnormality
+  - cotton_wool_spots
+  - diabetic_retinopathy_mild
+  - diabetic_retinopathy_moderate_severe
+  - dragged_disc
+  - epiretinal_membrane
+  - fibrosis
+  - fundus_neoplasm
+  - glaucoma
+  - hard_exudates
+  - hypertensive_retinopathy
+  - increased_cup_disc_ratio
+  - laser_scars
+  - macular_hole
+  - maculopathy
+  - myelinated_nerve_fibers
+  - normal
+  - optic_atrophy
+  - optic_disc_edema
+  - pathological_myopia
+  - peripheral_retinal_degeneration_break
+  - preretinal_hemorrhage
+  - proliferative_diabetic_retinopathy
+  - retinal_artery_occlusion
+  - retinitis_pigmentosa
+  - rhegmatogenous_retinal_detachment
+  - silicone_oil_in_eye
+  - tessellated_fundus
+  - tortuous_vessels
+  - vitreous_particles
+  - vogt_koyanagi_harada_disease
+  - yellow_white_spots_flecks
+
+loss_type: weighted_ce
+class_weight_scheme: inverse_frequency
+
+batch_size: 512
+num_workers: 8
+max_epochs: 30
+lr: 1.0e-3
+weight_decay: 1.0e-4
+warmup_epochs: 1
+patience: 30
+min_delta: 0.001
+amp: true
+
+output_root: ${EYEAI_ROOT}/tools/training/cfp_multi_class_classification_jsiec/outputs
+log_root:    ${EYEAI_ROOT}/tools/training/cfp_multi_class_classification_jsiec/logs

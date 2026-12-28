@@ -1,0 +1,287 @@
+{
+  "cfp_amd_binary_classification": [
+    "no_amd",
+    "amd"
+  ],
+  "cfp_amd_severity_grading": [
+    "stage_1_lowest_non_advanced",
+    "stage_2",
+    "stage_3",
+    "stage_4",
+    "stage_5",
+    "stage_6",
+    "stage_7",
+    "stage_8",
+    "stage_9_highest_non_advanced",
+    "stage_10_central_GA",
+    "stage_11_neovascular",
+    "stage_12_neovascular_and_CGA"
+  ],
+  "cfp_dr_classification": [
+    "no_dr",
+    "dr"
+  ],
+  "cfp_dr_severity_grading": [
+    "no_DR",
+    "mild",
+    "moderate",
+    "severe",
+    "proliferative"
+  ],
+  "cfp_ethnicity_classification": [
+    "white",
+    "mixed",
+    "asian",
+    "black",
+    "chinese",
+    "other"
+  ],
+  "cfp_glaucoma_classification": [
+    "non_glaucomatous",
+    "glaucomatous_or_suspect"
+  ],
+  "cfp_multi_class_classification_brset": [
+    "diabetic_retinopathy",
+    "macular_edema",
+    "scar",
+    "choroidal_nevus",
+    "age_related_macular_degeneration",
+    "retinal_vascular_occlusion",
+    "hypertensive_retinopathy",
+    "drusen",
+    "retinal_hemorrhage",
+    "myopic_fundus",
+    "increased_cup_disc_ratio",
+    "normal"
+  ],
+  "cfp_multi_class_classification_jsiec": [
+    "bietti_crystalline_dystrophy",
+    "blurred_fundus_no_pdr",
+    "blurred_fundus_suspected_pdr",
+    "branch_retinal_vein_occlusion",
+    "central_retinal_vein_occlusion",
+    "central_serous_retinopathy",
+    "chorioretinal_atrophy_coloboma",
+    "congenital_disc_abnormality",
+    "cotton_wool_spots",
+    "diabetic_retinopathy_mild",
+    "diabetic_retinopathy_moderate_severe",
+    "dragged_disc",
+    "epiretinal_membrane",
+    "fibrosis",
+    "fundus_neoplasm",
+    "glaucoma",
+    "hard_exudates",
+    "hypertensive_retinopathy",
+    "increased_cup_disc_ratio",
+    "laser_scars",
+    "macular_hole",
+    "maculopathy",
+    "myelinated_nerve_fibers",
+    "normal",
+    "optic_atrophy",
+    "optic_disc_edema",
+    "pathological_myopia",
+    "peripheral_retinal_degeneration_break",
+    "preretinal_hemorrhage",
+    "proliferative_diabetic_retinopathy",
+    "retinal_artery_occlusion",
+    "retinitis_pigmentosa",
+    "rhegmatogenous_retinal_detachment",
+    "silicone_oil_in_eye",
+    "tessellated_fundus",
+    "tortuous_vessels",
+    "vitreous_particles",
+    "vogt_koyanagi_harada_disease",
+    "yellow_white_spots_flecks"
+  ],
+  "cfp_multi_class_classification_mmac": [
+    "normal",
+    "tessellated_fundus",
+    "diffuse_chorioretinal_atrophy",
+    "patchy_chorioretinal_atrophy",
+    "macular_atrophy"
+  ],
+  "cfp_multi_class_classification_mured": [
+    "diabetic_retinopathy",
+    "media_haze",
+    "increased_cup_disc_ratio",
+    "tessellated_fundus",
+    "age_related_macular_degeneration",
+    "drusen",
+    "myopia",
+    "branch_retinal_vein_occlusion",
+    "optic_disc_pallor",
+    "central_retinal_vein_occlusion",
+    "choroidal_neovascularization",
+    "retinitis",
+    "optic_disc_edema",
+    "laser_scars",
+    "central_serous_retinopathy",
+    "hypertensive_retinopathy",
+    "arteriosclerotic_retinopathy",
+    "chorioretinitis",
+    "normal"
+  ],
+  "cfp_multi_class_classification_odir5k": [
+    "age_related_macular_degeneration",
+    "cataract",
+    "diabetic_retinopathy",
+    "glaucoma",
+    "hypertensive_retinopathy",
+    "normal",
+    "other",
+    "pathological_myopia"
+  ],
+  "cfp_multi_class_classification_retina_database": [
+    "diabetic_retinopathy",
+    "macular_edema",
+    "normal",
+    "glaucoma_negative",
+    "glaucoma_suspicious",
+    "glaucoma_definite"
+  ],
+  "cfp_multi_class_classification_rfmid": [
+    "diabetic_retinopathy",
+    "age_related_macular_degeneration",
+    "media_haze",
+    "drusen",
+    "myopia",
+    "branch_retinal_vein_occlusion",
+    "tessellated_fundus",
+    "epiretinal_membrane",
+    "laser_scars",
+    "macular_scar",
+    "central_serous_retinopathy",
+    "increased_cup_disc_ratio",
+    "central_retinal_vein_occlusion",
+    "asteroid_hyalosis",
+    "optic_disc_pallor",
+    "optic_disc_edema",
+    "anterior_ischemic_optic_neuropathy",
+    "parafoveal_telangiectasia",
+    "retinal_traction",
+    "retinitis",
+    "chorioretinitis",
+    "exudation",
+    "retinal_pigment_epithelium_changes",
+    "macular_hole",
+    "normal"
+  ],
+  "cfp_multi_disease_classification": [
+    "HR",
+    "MYA",
+    "RVO",
+    "ERM"
+  ],
+  "cfp_quality_assessment": [
+    "bad_quality",
+    "good_quality"
+  ],
+  "cfp_sex_classification": [
+    "female",
+    "male"
+  ],
+  "cfp_systemic_disease_prognosis_singlebinary": [
+    "copd",
+    "dementia",
+    "esrd",
+    "mi",
+    "parkinsonism",
+    "stroke"
+  ],
+  "modality_detection": [
+    "CFP",
+    "OCT",
+    "SLO",
+    "RNFLT"
+  ],
+  "oct_amd_classification": [
+    "normal",
+    "amd"
+  ],
+  "oct_amd_severity_grading": [
+    "normal",
+    "early_amd",
+    "intermediate_amd",
+    "late_amd"
+  ],
+  "oct_dr_classification": [
+    "non_vtdr",
+    "vtdr"
+  ],
+  "oct_ethnicity_classification": [
+    "white",
+    "mixed",
+    "asian",
+    "black",
+    "chinese",
+    "other"
+  ],
+  "oct_glaucoma_classification": [
+    "no_glaucoma",
+    "glaucoma"
+  ],
+  "oct_multi_disease_classification": [
+    "ERM",
+    "RVO",
+    "VID",
+    "RAO"
+  ],
+  "oct_quality_assessment": [
+    "bad",
+    "good"
+  ],
+  "oct_sex_classification": [
+    "female",
+    "male"
+  ],
+  "oct_systemic_disease_prognosis_singlebinary": [
+    "copd",
+    "dementia",
+    "esrd",
+    "mi",
+    "parkinsonism",
+    "stroke"
+  ],
+  "rnflt_glaucoma_classification": [
+    "no_glaucoma",
+    "referable_glaucoma"
+  ],
+  "rnflt_race_classification": [
+    "asian",
+    "black",
+    "white"
+  ],
+  "rnflt_sex_classification": [
+    "female",
+    "male"
+  ],
+  "slo_amd_classification": [
+    "normal",
+    "amd"
+  ],
+  "slo_amd_severity_grading": [
+    "normal",
+    "early_amd",
+    "intermediate_amd",
+    "late_amd"
+  ],
+  "slo_dr_classification": [
+    "no_dr",
+    "dr"
+  ],
+  "slo_glaucoma_classification": [
+    "no_glaucoma",
+    "glaucoma"
+  ],
+  "slo_race_classification": [
+    "asian",
+    "black",
+    "white"
+  ],
+  "slo_sex_classification": [
+    "female",
+    "male"
+  ]
+}

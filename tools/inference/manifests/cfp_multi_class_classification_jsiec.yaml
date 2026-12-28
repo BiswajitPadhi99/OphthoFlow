@@ -1,0 +1,58 @@
+tool_name: cfp_multi_class_classification_jsiec
+modality: CFP
+backbone_id: RETFound-CFP
+pool: cls_patch
+head:
+  type: mlp
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 39
+  dropout: 0.1
+  checkpoint: heads/cfp_multi_class_classification_jsiec.pt
+output:
+  type: classification
+  labels:
+    - bietti_crystalline_dystrophy
+    - blurred_fundus_no_pdr
+    - blurred_fundus_suspected_pdr
+    - branch_retinal_vein_occlusion
+    - central_retinal_vein_occlusion
+    - central_serous_retinopathy
+    - chorioretinal_atrophy_coloboma
+    - congenital_disc_abnormality
+    - cotton_wool_spots
+    - diabetic_retinopathy_mild
+    - diabetic_retinopathy_moderate_severe
+    - dragged_disc
+    - epiretinal_membrane
+    - fibrosis
+    - fundus_neoplasm
+    - glaucoma
+    - hard_exudates
+    - hypertensive_retinopathy
+    - increased_cup_disc_ratio
+    - laser_scars
+    - macular_hole
+    - maculopathy
+    - myelinated_nerve_fibers
+    - normal
+    - optic_atrophy
+    - optic_disc_edema
+    - pathological_myopia
+    - peripheral_retinal_degeneration_break
+    - preretinal_hemorrhage
+    - proliferative_diabetic_retinopathy
+    - retinal_artery_occlusion
+    - retinitis_pigmentosa
+    - rhegmatogenous_retinal_detachment
+    - silicone_oil_in_eye
+    - tessellated_fundus
+    - tortuous_vessels
+    - vitreous_particles
+    - vogt_koyanagi_harada_disease
+    - yellow_white_spots_flecks
+source_eval: tools/training/cfp_multi_class_classification_jsiec/probe/eval.py
+details:
+  summary: "Classifies a color fundus photograph into one of 39 retinal disease categories using a frozen RETFound-CFP ViT-L/16 backbone with an MLP classification head, trained on the JSIEC dataset."
+  input: "A single color fundus photograph (CFP)."
+  output: "39-class single-label classification over [bietti_crystalline_dystrophy, blurred_fundus_no_pdr, blurred_fundus_suspected_pdr, branch_retinal_vein_occlusion, central_retinal_vein_occlusion, central_serous_retinopathy, chorioretinal_atrophy_coloboma, congenital_disc_abnormality, cotton_wool_spots, diabetic_retinopathy_mild, diabetic_retinopathy_moderate_severe, dragged_disc, epiretinal_membrane, fibrosis, fundus_neoplasm, glaucoma, hard_exudates, hypertensive_retinopathy, increased_cup_disc_ratio, laser_scars, macular_hole, maculopathy, myelinated_nerve_fibers, normal, optic_atrophy, optic_disc_edema, pathological_myopia, peripheral_retinal_degeneration_break, preretinal_hemorrhage, proliferative_diabetic_retinopathy, retinal_artery_occlusion, retinitis_pigmentosa, rhegmatogenous_retinal_detachment, silicone_oil_in_eye, tessellated_fundus, tortuous_vessels, vitreous_particles, vogt_koyanagi_harada_disease, yellow_white_spots_flecks]; returns per-class probabilities and the predicted label."

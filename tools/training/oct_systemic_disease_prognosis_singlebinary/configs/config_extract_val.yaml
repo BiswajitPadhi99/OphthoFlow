@@ -1,0 +1,18 @@
+seed: 42
+
+val_csv: ${EYEAI_DATA}/datasets/UKB/systemic_disease_prognosis/oct/val.csv
+
+weights_path: ${EYEAI_ROOT}/upstream/RETFound/weights/RETFound_mae_natureOCT/RETFound_mae_natureOCT.pth
+retfound_repo: ${EYEAI_ROOT}/upstream/RETFound
+img_size: 224
+
+pool: cls_patch
+path_column: filepath
+
+
+batch_size: 256
+num_workers: 8
+amp: true
+
+cache_root: ${EYEAI_ROOT}/tools/training/oct_systemic_disease_prognosis_singlebinary/outputs/val_features
+log_root:   ${EYEAI_ROOT}/tools/training/oct_systemic_disease_prognosis_singlebinary/logs

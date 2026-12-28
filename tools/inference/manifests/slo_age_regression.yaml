@@ -1,0 +1,21 @@
+tool_name: slo_age_regression
+modality: SLO
+backbone_id: RETFound-CFP
+pool: cls_patch
+head:
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 1
+  dropout: 0.1
+  checkpoint: heads/slo_age_regression.pt
+output:
+  type: regression
+  unit: years
+  denorm:
+    mean: 61.08272
+    std: 16.23920956069371
+source_eval: tools/training/slo_age_regression/probe/eval.py
+details:
+  summary: "Estimates age from an SLO fundus image using a frozen RETFound-CFP ViT-L/16 backbone with an MLP regression head."
+  input: "A single SLO (scanning laser ophthalmoscopy) fundus image."
+  output: "Regression: predicted age in years."

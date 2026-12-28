@@ -1,0 +1,41 @@
+run_tag: rnflt_age_resnet_png_mse_v1
+seed: 42
+
+task_type: regression
+num_classes: 1
+monitor: mae
+loss_type: mse
+
+train_csv: ${EYEAI_DATA}/datasets/task_datasets/RNFLT_age_regression/train.csv
+val_csv:   ${EYEAI_DATA}/datasets/task_datasets/RNFLT_age_regression/val.csv
+test_csv:  ${EYEAI_DATA}/datasets/task_datasets/RNFLT_age_regression/test.csv
+
+arch: resnet50
+imagenet_weights: IMAGENET1K_V2
+in_channels: 3
+
+label_column: target
+path_column: image_path
+source_column: source_dataset
+expected_source_names: [Harvard_GF]
+
+img_size: 224
+
+hflip_prob: 0.5
+affine: true
+degrees: 15.0
+translate: 0.1
+scale: [0.9, 1.1]
+
+batch_size: 64
+num_workers: 8
+max_epochs: 40
+lr: 5.0e-5
+weight_decay: 0.0
+adam_betas: [0.0, 0.1]
+step_size: 30
+gamma: 0.1
+amp: false
+
+output_root: ${EYEAI_ROOT}/tools/training/rnflt_age_regression/outputs
+log_root:    ${EYEAI_ROOT}/tools/training/rnflt_age_regression/logs

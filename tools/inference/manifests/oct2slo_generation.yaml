@@ -1,0 +1,26 @@
+tool_name: oct2slo_generation
+modality: OCT
+backbone_id: pix2pix
+family: gan
+env: ${EYEAI_ENVS}/ophthoflow/bin/python
+tool_repo: ${EYEAI_ROOT}/tools/training/oct2slo_generation
+pix2pix_repo: ${EYEAI_ROOT}/upstream/pytorch-CycleGAN-and-pix2pix
+run_tag: oct2slo_p2p_v1
+direction: AtoB
+netG: unet_256
+norm: batch
+load_size: 256
+checkpoint: heads/oct2slo_generation.pth
+output:
+  type: oct2slo_generation
+  target_modality: SLO
+capability:
+  arch: pix2pix
+  resolution: 256
+  best_epoch: 175
+  test_metrics: {LPIPS: 0.494, SSIM: 0.314, PSNR: 15.5, FID: 48.3}
+source_eval: tools/training/oct2slo_generation/probe/eval.py
+details:
+  summary: "Generates a synthetic SLO fundus image from an OCT image using a pix2pix image-to-image translation model."
+  input: "A single OCT image."
+  output: "A synthesized SLO fundus image (PNG + raw .npy array)."

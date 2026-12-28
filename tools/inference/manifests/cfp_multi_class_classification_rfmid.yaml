@@ -1,0 +1,70 @@
+tool_name: cfp_multi_class_classification_rfmid
+modality: CFP
+backbone_id: RETFound-CFP
+pool: cls_patch
+head:
+  type: mlp
+  in_dim: 2048
+  hidden_dim: 512
+  out_dim: 25
+  dropout: 0.1
+  checkpoint: heads/cfp_multi_class_classification_rfmid.pt
+output:
+  type: multilabel
+  labels:
+    - diabetic_retinopathy
+    - age_related_macular_degeneration
+    - media_haze
+    - drusen
+    - myopia
+    - branch_retinal_vein_occlusion
+    - tessellated_fundus
+    - epiretinal_membrane
+    - laser_scars
+    - macular_scar
+    - central_serous_retinopathy
+    - increased_cup_disc_ratio
+    - central_retinal_vein_occlusion
+    - asteroid_hyalosis
+    - optic_disc_pallor
+    - optic_disc_edema
+    - anterior_ischemic_optic_neuropathy
+    - parafoveal_telangiectasia
+    - retinal_traction
+    - retinitis
+    - chorioretinitis
+    - exudation
+    - retinal_pigment_epithelium_changes
+    - macular_hole
+    - normal
+  threshold:
+    diabetic_retinopathy: 0.922062
+    age_related_macular_degeneration: 0.812719
+    media_haze: 0.393152
+    drusen: 0.627609
+    myopia: 0.921216
+    branch_retinal_vein_occlusion: 0.92164
+    tessellated_fundus: 0.889529
+    epiretinal_membrane: 0.303629
+    laser_scars: 0.90813
+    macular_scar: 0.132852
+    central_serous_retinopathy: 0.478666
+    increased_cup_disc_ratio: 0.694095
+    central_retinal_vein_occlusion: 0.941331
+    asteroid_hyalosis: 0.924415
+    optic_disc_pallor: 0.720467
+    optic_disc_edema: 0.758689
+    anterior_ischemic_optic_neuropathy: 0.73659
+    parafoveal_telangiectasia: 0.860604
+    retinal_traction: 0.973342
+    retinitis: 0.504665
+    chorioretinitis: 0.494438
+    exudation: 0.4542
+    retinal_pigment_epithelium_changes: 0.349644
+    macular_hole: 0.492669
+    normal: 0.594963
+source_eval: tools/training/cfp_multi_class_classification_rfmid/probe/eval.py
+details:
+  summary: "Performs multi-label retinal disease classification from a color fundus photograph using a frozen RETFound-CFP ViT-L/16 backbone with an MLP multilabel head, trained on the RFMiD dataset."
+  input: "A single color fundus photograph (CFP)."
+  output: "Multilabel over [diabetic_retinopathy, age_related_macular_degeneration, media_haze, drusen, myopia, branch_retinal_vein_occlusion, tessellated_fundus, epiretinal_membrane, laser_scars, macular_scar, central_serous_retinopathy, increased_cup_disc_ratio, central_retinal_vein_occlusion, asteroid_hyalosis, optic_disc_pallor, optic_disc_edema, anterior_ischemic_optic_neuropathy, parafoveal_telangiectasia, retinal_traction, retinitis, chorioretinitis, exudation, retinal_pigment_epithelium_changes, macular_hole, normal]; returns a per-label probability and the set of labels predicted positive."

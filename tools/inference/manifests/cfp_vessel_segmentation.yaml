@@ -1,0 +1,22 @@
+tool_name: cfp_vessel_segmentation
+modality: CFP
+backbone_id: Swin-UNETR
+family: seg
+env: ${EYEAI_ENVS}/ophthoflow/bin/python
+model_type: retsam_zeroshot
+tool_repo: ${EYEAI_ROOT}/tools/training/retsam_evaluation
+retsam_repo: ${EYEAI_ROOT}/upstream/RetSAM
+checkpoint: ${EYEAI_ROOT}/upstream/RetSAM/ckpt/retsam_v1_for_public.ckpt
+output_channels: [2, 3, 2, 4, 5]
+seg_task: vessel
+output:
+  type: vessel_segmentation
+  classes: {0: background, 1: vessel}
+reliability:
+  model: RetSAM-zeroshot
+  note: "zero-shot; mask reliable to show, density coarse"
+source_eval: tools/training/retsam_evaluation/inference/run_inference.py
+details:
+  summary: "Segments retinal blood vessels from a color fundus photograph using a zero-shot RetSAM model."
+  input: "A single color fundus photograph (CFP)."
+  output: "A binary vessel mask (classes: background, vessel) saved as .npy plus a color overlay PNG, and derived scalars: FOV-normalized vessel density and per-quadrant vessel densities."

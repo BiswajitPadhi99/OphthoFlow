@@ -1,0 +1,26 @@
+tool_name: cfp2oct_generation
+modality: CFP
+backbone_id: pix2pix
+family: gan
+env: ${EYEAI_ENVS}/ophthoflow/bin/python
+tool_repo: ${EYEAI_ROOT}/tools/training/cfp2oct_generation
+pix2pix_repo: ${EYEAI_ROOT}/upstream/pytorch-CycleGAN-and-pix2pix
+run_tag: cfp2oct_p2p_v1
+direction: AtoB
+netG: unet_256
+norm: batch
+load_size: 256
+checkpoint: heads/cfp2oct_generation.pth
+output:
+  type: cfp2oct_generation
+  target_modality: OCT
+capability:
+  arch: pix2pix
+  resolution: 256
+  best_epoch: 20
+  test_metrics: {LPIPS: 0.268, SSIM: 0.429, PSNR: 18.39, FID: 11.39}
+source_eval: tools/training/cfp2oct_generation/probe/eval.py
+details:
+  summary: "Generates a synthetic OCT image from a color fundus photograph using a pix2pix image-to-image translation model."
+  input: "A single color fundus photograph (CFP)."
+  output: "A synthesized OCT image, saved as a PNG and a raw .npy array."

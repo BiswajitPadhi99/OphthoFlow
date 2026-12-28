@@ -1,0 +1,30 @@
+run_tag: dryrun
+seed: 42
+
+train_csv: ${EYEAI_DATA}/datasets/UKB/sex/oct/train.csv
+val_csv:   ${EYEAI_DATA}/datasets/UKB/sex/oct/val.csv
+test_csv:  ${EYEAI_DATA}/datasets/UKB/sex/oct/id_test.csv
+
+weights_path: ${EYEAI_ROOT}/upstream/RETFound/weights/RETFound_mae_natureOCT/RETFound_mae_natureOCT.pth
+retfound_repo: ${EYEAI_ROOT}/upstream/RETFound
+img_size: 224
+
+pool: cls_patch
+hidden_dim: 512
+dropout: 0.1
+
+train_subset_n: 200
+val_subset_n: 200
+
+batch_size: 64
+num_workers: 4
+max_epochs: 1
+lr: 1.0e-3
+weight_decay: 1.0e-4
+warmup_epochs: 1
+patience: 1
+min_delta: 0.001
+amp: true
+
+output_root: ${EYEAI_ROOT}/tools/training/oct_sex_classification/outputs
+log_root:    ${EYEAI_ROOT}/tools/training/oct_sex_classification/logs

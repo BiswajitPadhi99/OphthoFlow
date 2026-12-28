@@ -1,0 +1,100 @@
+{
+  "backend": "<host>:8951",
+  "n_registered": 50,
+  "groups": {
+    "basic_meta": [
+      "cfp_quality_assessment",
+      "modality_detection",
+      "oct_quality_assessment"
+    ],
+    "generation": [
+      "cfp2oct_generation",
+      "oct2cfp_generation",
+      "oct2rnflt_generation",
+      "oct2slo_generation",
+      "slo2oct_generation"
+    ],
+    "segmentation": [
+      "cfp_cup_disc_segmentation",
+      "cfp_dr_lesion_segmentation",
+      "cfp_vessel_segmentation",
+      "slo_od_oc_segmentation"
+    ],
+    "progression": [
+      "cfp_amd_progression_cox"
+    ],
+    "systemic": [
+      "cfp_systemic_disease_prognosis_singlebinary",
+      "oct_systemic_disease_prognosis_singlebinary"
+    ],
+    "grading": [
+      "cfp_amd_severity_grading",
+      "cfp_dr_severity_grading",
+      "cfp_multi_class_classification_mmac",
+      "oct_amd_severity_grading",
+      "slo_amd_severity_grading"
+    ],
+    "demographics": [
+      "cfp_age_regression",
+      "cfp_ethnicity_classification",
+      "cfp_sex_classification",
+      "oct_age_regression",
+      "oct_ethnicity_classification",
+      "oct_sex_classification",
+      "rnflt_age_regression",
+      "rnflt_race_classification",
+      "rnflt_sex_classification",
+      "slo_age_regression",
+      "slo_race_classification",
+      "slo_sex_classification"
+    ],
+    "diagnosis_panel": [
+      "cfp_multi_class_classification_brset",
+      "cfp_multi_class_classification_jsiec",
+      "cfp_multi_class_classification_mured",
+      "cfp_multi_class_classification_odir5k",
+      "cfp_multi_class_classification_retina_database",
+      "cfp_multi_class_classification_rfmid",
+      "cfp_multi_disease_classification",
+      "oct_multi_disease_classification"
+    ],
+    "diagnosis_core": [
+      "cfp_amd_binary_classification",
+      "cfp_dr_classification",
+      "cfp_glaucoma_classification",
+      "oct_amd_classification",
+      "oct_dr_classification",
+      "oct_glaucoma_classification",
+      "rnflt_glaucoma_classification",
+      "slo_amd_classification",
+      "slo_dr_classification",
+      "slo_glaucoma_classification"
+    ]
+  },
+  "n_ablatable_tools": 42,
+  "group_content": {
+    "diagnosis_core": [
+      "diagnosis_binary"
+    ],
+    "diagnosis_panel": [
+      "diagnosis_multiclass"
+    ],
+    "grading": [
+      "severity"
+    ],
+    "progression": [
+      "progression"
+    ],
+    "systemic": [
+      "systemic"
+    ],
+    "demographics": [
+      "demographic"
+    ],
+    "segmentation": [
+      "anat_quant_cupdisc",
+      "anat_quant_lesion"
+    ],
+    "rag": null
+  }
+}
